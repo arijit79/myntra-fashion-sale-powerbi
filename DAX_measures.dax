@@ -1,0 +1,16 @@
+// Myntra Fashion Sale Discount and Conversion Analysis
+// Font used on dashboard preview: Arial style clean sans
+// Honest note: no .pbix file is included. Recreate in Power BI Desktop from the cleaned CSV using these measures.
+Total Value = SUM ( Data[order_value_inr] )
+Average Value = AVERAGE ( Data[order_value_inr] )
+Median Value = MEDIAN ( Data[order_value_inr] )
+Record Count = COUNTROWS ( Data )
+Flag Rate % = DIVIDE ( SUM ( Data[order_converted] ), COUNTROWS ( Data ) ) * 100
+Average Secondary = AVERAGE ( Data[discount_percent] )
+Top Category Share % =
+VAR TopTotal = MAXX ( VALUES ( Data[fashion_category] ), CALCULATE ( SUM ( Data[order_value_inr] ) ) )
+RETURN DIVIDE ( TopTotal, CALCULATE ( SUM ( Data[order_value_inr] ), ALL ( Data ) ) ) * 100
+Monthly Growth % =
+VAR CurrentMonth = [Total Value]
+VAR PreviousMonth = CALCULATE ( [Total Value], DATEADD ( Data[date], -1, MONTH ) )
+RETURN DIVIDE ( CurrentMonth - PreviousMonth, PreviousMonth ) * 100
