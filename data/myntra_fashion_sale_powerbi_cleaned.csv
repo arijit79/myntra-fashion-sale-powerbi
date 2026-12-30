@@ -1,0 +1,2401 @@
+record_id,date,fashion_category,sale_event,order_value_inr,discount_percent,order_converted,rating
+1,2025-01-01,Women Ethnic,Big Fashion Festival,272.65,36.58,0,5.0
+2,2025-01-01,Men Casual,Regular Day,3341.42,57.65,0,5.0
+3,2025-01-01,Accessories,Regular Day,6027.72,42.31,1,3.5
+4,2025-01-01,Accessories,Regular Day,9069.87,58.92,0,3.2
+5,2025-01-01,Footwear,Regular Day,3773.29,27.2,0,3.8
+6,2025-01-01,Men Casual,Weekend Sale,4399.99,63.95,0,2.8
+7,2025-01-01,Footwear,Big Fashion Festival,6493.55,37.02,1,4.1
+8,2025-01-02,Accessories,Weekend Sale,4813.33,46.7,0,4.1
+9,2025-01-02,Accessories,Big Fashion Festival,4018.64,59.72,0,4.7
+10,2025-01-02,Beauty,End of Reason Sale,7409.06,59.38,0,4.4
+11,2025-01-02,Women Ethnic,Regular Day,4219.9,42.06,0,3.8
+12,2025-01-03,Women Ethnic,Weekend Sale,2839.58,36.52,0,4.3
+13,2025-01-03,Women Ethnic,Regular Day,1601.94,56.09,1,4.2
+14,2025-01-03,Beauty,End of Reason Sale,2809.09,8.9,0,3.9
+15,2025-01-03,Women Ethnic,End of Reason Sale,2249.67,30.03,0,3.7
+16,2025-01-03,Kids Fashion,End of Reason Sale,8477.38,70.85,1,4.2
+17,2025-01-03,Kids Fashion,Weekend Sale,9198.85,65.96,0,3.3
+18,2025-01-03,Men Casual,End of Reason Sale,4393.3,48.45,1,4.7
+19,2025-01-04,Accessories,Regular Day,2962.29,14.49,0,3.6
+20,2025-01-04,Footwear,Weekend Sale,5689.32,40.84,0,3.4
+21,2025-01-04,Accessories,Regular Day,8836.2,52.95,1,4.0
+22,2025-01-04,Women Ethnic,End of Reason Sale,3076.19,21.43,1,4.7
+23,2025-01-04,Footwear,Big Fashion Festival,5097.9,42.76,0,4.3
+24,2025-01-04,Men Casual,Weekend Sale,4538.04,26.85,0,5.0
+25,2025-01-04,Men Casual,Big Fashion Festival,5235.8,63.27,0,3.7
+26,2025-01-04,Women Ethnic,Weekend Sale,1613.72,39.7,1,3.8
+27,2025-01-04,Kids Fashion,Big Fashion Festival,4559.15,69.35,1,3.3
+28,2025-01-04,Footwear,End of Reason Sale,6581.16,23.89,0,3.7
+29,2025-01-04,Women Ethnic,Weekend Sale,2616.28,20.59,0,3.9
+30,2025-01-05,Men Casual,Regular Day,2908.66,41.72,1,4.3
+31,2025-01-05,Footwear,End of Reason Sale,7686.35,39.36,0,4.1
+32,2025-01-05,Accessories,Weekend Sale,5983.57,34.41,0,4.4
+33,2025-01-05,Women Ethnic,Big Fashion Festival,2862.98,34.64,0,4.0
+34,2025-01-05,Footwear,End of Reason Sale,4321.24,9.39,1,4.9
+35,2025-01-05,Men Casual,Weekend Sale,1576.58,60.25,0,3.6
+36,2025-01-05,Kids Fashion,Big Fashion Festival,7528.06,62.34,0,4.6
+37,2025-01-06,Women Ethnic,Regular Day,2615.57,36.15,0,3.2
+38,2025-01-06,Men Casual,Regular Day,6092.46,54.85,0,3.7
+39,2025-01-06,Women Ethnic,End of Reason Sale,2064.45,26.87,0,3.9
+40,2025-01-06,Beauty,Regular Day,3824.89,12.89,0,4.1
+41,2025-01-07,Accessories,End of Reason Sale,725.33,32.4,1,4.2
+42,2025-01-07,Women Ethnic,Big Fashion Festival,1982.21,29.04,1,4.7
+43,2025-01-07,Men Casual,End of Reason Sale,4510.68,31.75,0,3.6
+44,2025-01-07,Footwear,Weekend Sale,3426.37,59.08,0,4.7
+45,2025-01-07,Kids Fashion,Big Fashion Festival,3288.33,17.93,1,4.4
+46,2025-01-07,Kids Fashion,Regular Day,3657.01,45.57,0,4.1
+47,2025-01-07,Accessories,Weekend Sale,3625.32,11.23,0,4.0
+48,2025-01-07,Accessories,End of Reason Sale,3531.27,53.37,1,5.0
+49,2025-01-07,Kids Fashion,Big Fashion Festival,9198.85,64.05,1,2.9
+50,2025-01-08,Women Ethnic,Weekend Sale,3002.18,56.14,1,4.2
+51,2025-01-08,Kids Fashion,End of Reason Sale,9198.85,42.52,0,4.5
+52,2025-01-08,Women Ethnic,End of Reason Sale,2452.3,5.9,1,3.6
+53,2025-01-08,Women Ethnic,Weekend Sale,3475.12,33.18,0,4.6
+54,2025-01-08,Men Casual,End of Reason Sale,1674.1,45.45,0,3.3
+55,2025-01-08,Women Ethnic,End of Reason Sale,1360.36,19.34,0,3.9
+56,2025-01-08,Women Ethnic,Big Fashion Festival,3438.68,39.81,0,4.1
+57,2025-01-09,Kids Fashion,Weekend Sale,5889.36,48.56,0,4.0
+58,2025-01-09,Footwear,Big Fashion Festival,5208.05,78.14,0,2.9
+59,2025-01-09,Kids Fashion,Regular Day,8475.92,43.61,0,3.7
+60,2025-01-10,Men Casual,End of Reason Sale,4551.16,29.8,0,3.6
+61,2025-01-10,Footwear,Big Fashion Festival,3352.82,35.1,1,4.1
+62,2025-01-10,Beauty,Weekend Sale,3939.4,21.7,0,3.5
+63,2025-01-10,Kids Fashion,Big Fashion Festival,6146.83,49.78,1,4.7
+64,2025-01-10,Beauty,Weekend Sale,5584.96,45.96,1,4.1
+65,2025-01-10,Women Ethnic,Big Fashion Festival,3481.75,20.28,0,3.4
+66,2025-01-10,Footwear,Regular Day,3801.31,37.08,1,4.4
+67,2025-01-10,Beauty,Big Fashion Festival,4293.46,22.47,0,3.4
+68,2025-01-11,Men Casual,End of Reason Sale,4585.37,20.84,1,4.1
+69,2025-01-11,Beauty,End of Reason Sale,6633.96,71.73,1,4.3
+70,2025-01-11,Accessories,Regular Day,7291.62,55.99,1,5.0
+71,2025-01-11,Kids Fashion,Weekend Sale,6209.27,39.3,1,3.7
+72,2025-01-11,Women Ethnic,End of Reason Sale,4193.78,45.57,0,3.6
+73,2025-01-11,Beauty,End of Reason Sale,6585.11,26.33,1,3.1
+74,2025-01-11,Accessories,Weekend Sale,4720.13,26.88,1,3.9
+75,2025-01-11,Footwear,Regular Day,3756.6,15.87,1,4.1
+76,2025-01-11,Footwear,Big Fashion Festival,5504.28,34.33,0,2.2
+77,2025-01-12,Footwear,Regular Day,6508.14,21.26,1,2.5
+78,2025-01-12,Accessories,Big Fashion Festival,5968.18,50.94,0,3.3
+79,2025-01-12,Kids Fashion,Weekend Sale,9198.85,54.39,0,3.5
+80,2025-01-12,Footwear,Weekend Sale,4073.73,29.39,0,2.5
+81,2025-01-12,Women Ethnic,Big Fashion Festival,2734.18,44.26,1,4.6
+82,2025-01-12,Footwear,Regular Day,8227.5,66.31,0,4.7
+83,2025-01-12,Beauty,Weekend Sale,4294.96,26.13,0,3.9
+84,2025-01-12,Women Ethnic,End of Reason Sale,3912.25,30.66,1,3.5
+85,2025-01-12,Women Ethnic,End of Reason Sale,4338.91,41.67,0,5.0
+86,2025-01-13,Men Casual,End of Reason Sale,6435.28,44.35,0,4.3
+87,2025-01-13,Beauty,Big Fashion Festival,4528.69,46.06,0,3.2
+88,2025-01-13,Accessories,Regular Day,6004.34,29.8,0,3.0
+89,2025-01-13,Footwear,Weekend Sale,4355.92,29.01,0,4.0
+90,2025-01-14,Beauty,Big Fashion Festival,3777.61,38.27,0,3.8
+91,2025-01-14,Women Ethnic,Weekend Sale,4493.33,25.17,1,3.8
+92,2025-01-14,Footwear,Weekend Sale,4300.36,29.22,0,4.0
+93,2025-01-14,Kids Fashion,Big Fashion Festival,5166.01,42.91,1,2.6
+94,2025-01-14,Women Ethnic,Weekend Sale,3695.41,29.92,1,4.1
+95,2025-01-14,Beauty,Regular Day,5041.35,32.06,0,3.7
+96,2025-01-14,Beauty,Big Fashion Festival,1777.82,31.4,0,4.6
+97,2025-01-14,Kids Fashion,Big Fashion Festival,6050.98,37.7,0,3.3
+98,2025-01-15,Beauty,Big Fashion Festival,6035.8,45.84,1,5.0
+99,2025-01-15,Men Casual,Regular Day,5117.63,61.95,0,3.8
+100,2025-01-15,Kids Fashion,Weekend Sale,9198.85,39.68,1,3.7
+101,2025-01-15,Women Ethnic,Regular Day,1649.62,38.09,0,3.7
+102,2025-01-15,Footwear,End of Reason Sale,4527.91,58.95,0,4.3
+103,2025-01-15,Women Ethnic,End of Reason Sale,2769.54,45.7,0,2.8
+104,2025-01-15,Men Casual,Big Fashion Festival,3691.43,14.98,1,4.2
+105,2025-01-15,Men Casual,Big Fashion Festival,5131.26,39.12,0,3.4
+106,2025-01-16,Footwear,Weekend Sale,4814.2,37.48,1,4.5
+107,2025-01-16,Beauty,Regular Day,5620.07,24.12,0,4.2
+108,2025-01-16,Women Ethnic,Big Fashion Festival,2599.64,15.53,0,4.6
+109,2025-01-16,Women Ethnic,Regular Day,3264.33,15.22,1,4.3
+110,2025-01-17,Footwear,Weekend Sale,9176.85,24.36,1,3.6
+111,2025-01-17,Accessories,Weekend Sale,4296.8,17.78,1,4.7
+112,2025-01-17,Kids Fashion,Weekend Sale,8423.88,81.06,1,4.5
+113,2025-01-17,Kids Fashion,End of Reason Sale,8598.2,48.49,0,4.4
+114,2025-01-17,Footwear,Regular Day,6000.69,29.97,0,4.2
+115,2025-01-18,Footwear,Regular Day,4342.95,56.59,1,3.6
+116,2025-01-18,Women Ethnic,Weekend Sale,1644.24,30.58,1,5.0
+117,2025-01-18,Footwear,End of Reason Sale,3477.58,27.41,0,3.9
+118,2025-01-18,Accessories,Regular Day,8855.43,75.65,1,5.0
+119,2025-01-18,Accessories,End of Reason Sale,6754.36,61.88,0,4.4
+120,2025-01-18,Beauty,Big Fashion Festival,6793.44,55.49,0,4.1
+121,2025-01-18,Men Casual,Big Fashion Festival,4577.17,19.5,0,4.8
+122,2025-01-18,Footwear,Regular Day,4992.52,44.13,0,5.0
+123,2025-01-18,Women Ethnic,Big Fashion Festival,4504.0,65.87,0,4.4
+124,2025-01-19,Accessories,Regular Day,6981.53,39.66,1,3.9
+125,2025-01-19,Accessories,Weekend Sale,7867.88,67.17,0,3.6
+126,2025-01-19,Kids Fashion,End of Reason Sale,5952.83,48.98,0,4.4
+127,2025-01-19,Beauty,End of Reason Sale,4724.3,55.51,0,4.9
+128,2025-01-19,Kids Fashion,Big Fashion Festival,8912.89,61.37,0,3.2
+129,2025-01-20,Men Casual,End of Reason Sale,1255.98,33.94,0,3.0
+130,2025-01-20,Kids Fashion,Big Fashion Festival,7848.81,33.89,0,4.6
+131,2025-01-20,Accessories,Big Fashion Festival,6926.02,38.38,0,3.9
+132,2025-01-20,Footwear,Weekend Sale,3044.15,21.2,1,4.3
+133,2025-01-21,Accessories,Regular Day,7888.73,38.66,0,3.7
+134,2025-01-21,Beauty,End of Reason Sale,5224.2,41.22,1,3.9
+135,2025-01-21,Footwear,Weekend Sale,4477.14,32.74,0,4.7
+136,2025-01-21,Kids Fashion,Weekend Sale,7982.8,30.5,1,3.5
+137,2025-01-21,Accessories,Regular Day,9198.85,74.27,1,5.0
+138,2025-01-21,Women Ethnic,Regular Day,2121.4,11.35,0,4.1
+139,2025-01-21,Footwear,End of Reason Sale,3832.15,37.1,0,5.0
+140,2025-01-21,Kids Fashion,End of Reason Sale,5395.05,52.14,0,3.7
+141,2025-01-22,Footwear,Regular Day,4880.96,48.38,1,4.4
+142,2025-01-22,Beauty,Weekend Sale,5686.48,66.25,0,4.0
+143,2025-01-22,Women Ethnic,Weekend Sale,3492.31,46.49,0,3.8
+144,2025-01-22,Women Ethnic,Weekend Sale,2806.23,15.19,1,3.4
+145,2025-01-22,Women Ethnic,Regular Day,2981.81,45.14,0,3.4
+146,2025-01-22,Women Ethnic,Regular Day,3224.15,47.18,0,3.0
+147,2025-01-22,Men Casual,Weekend Sale,2828.47,23.32,0,4.3
+148,2025-01-22,Men Casual,Weekend Sale,3786.81,46.32,0,4.8
+149,2025-01-24,Kids Fashion,End of Reason Sale,8926.76,55.64,1,3.9
+150,2025-01-24,Footwear,Regular Day,3188.45,30.48,0,3.7
+151,2025-01-24,Kids Fashion,Regular Day,4876.24,39.43,1,4.2
+152,2025-01-24,Accessories,Big Fashion Festival,5006.22,40.5,1,5.0
+153,2025-01-24,Footwear,End of Reason Sale,4305.75,37.26,1,3.6
+154,2025-01-24,Women Ethnic,Regular Day,3254.88,22.73,0,3.9
+155,2025-01-24,Accessories,Weekend Sale,7737.27,44.45,1,3.7
+156,2025-01-24,Footwear,Regular Day,3164.24,19.02,0,2.7
+157,2025-01-24,Men Casual,Regular Day,3864.97,48.82,0,4.0
+158,2025-01-24,Footwear,Weekend Sale,4591.41,23.63,0,4.6
+159,2025-01-24,Women Ethnic,Weekend Sale,3439.53,37.17,0,4.3
+160,2025-01-25,Men Casual,Regular Day,4187.85,35.62,1,4.7
+161,2025-01-25,Kids Fashion,Big Fashion Festival,3936.36,41.82,1,3.8
+162,2025-01-25,Footwear,Big Fashion Festival,3310.02,56.22,1,3.3
+163,2025-01-25,Kids Fashion,Big Fashion Festival,6161.46,20.85,1,4.3
+164,2025-01-25,Beauty,Weekend Sale,5484.24,32.92,0,3.0
+165,2025-01-25,Accessories,Big Fashion Festival,5377.87,53.04,0,4.2
+166,2025-01-25,Accessories,Regular Day,4768.73,13.72,1,3.5
+167,2025-01-26,Kids Fashion,Weekend Sale,2387.41,14.4,0,3.4
+168,2025-01-26,Accessories,Big Fashion Festival,5291.16,26.32,0,4.6
+169,2025-01-26,Women Ethnic,Regular Day,4208.9,42.76,0,4.5
+170,2025-01-27,Women Ethnic,Regular Day,4066.79,68.09,1,4.7
+171,2025-01-27,Footwear,End of Reason Sale,3035.69,10.89,0,3.8
+172,2025-01-27,Kids Fashion,Big Fashion Festival,3086.06,26.84,0,4.4
+173,2025-01-27,Men Casual,End of Reason Sale,5817.01,82.5,1,4.6
+174,2025-01-27,Accessories,End of Reason Sale,3720.91,35.8,0,3.7
+175,2025-01-27,Beauty,Big Fashion Festival,2828.39,0.0,0,4.5
+176,2025-01-27,Men Casual,Regular Day,7036.91,8.51,0,3.3
+177,2025-01-28,Footwear,Regular Day,3100.95,21.22,1,3.6
+178,2025-01-28,Accessories,Big Fashion Festival,7144.17,35.1,0,4.8
+179,2025-01-28,Kids Fashion,Big Fashion Festival,5331.93,82.5,0,3.2
+180,2025-01-28,Accessories,Big Fashion Festival,9198.85,41.28,1,4.2
+181,2025-01-29,Beauty,End of Reason Sale,4589.57,35.54,0,3.3
+182,2025-01-29,Women Ethnic,Regular Day,5606.72,43.64,1,4.6
+183,2025-01-29,Women Ethnic,Big Fashion Festival,2712.6,12.65,1,4.5
+184,2025-01-30,Accessories,End of Reason Sale,2500.25,32.75,0,4.4
+185,2025-01-30,Accessories,Weekend Sale,3461.85,43.03,1,4.4
+186,2025-01-30,Accessories,Weekend Sale,7396.67,49.18,0,4.7
+187,2025-01-30,Accessories,End of Reason Sale,5833.08,44.46,0,3.0
+188,2025-01-31,Kids Fashion,Regular Day,8052.49,65.68,0,4.8
+189,2025-01-31,Accessories,Weekend Sale,5628.87,43.58,0,3.0
+190,2025-02-01,Footwear,Weekend Sale,5131.41,24.1,0,3.3
+191,2025-02-01,Kids Fashion,Weekend Sale,8413.73,37.07,0,4.9
+192,2025-02-01,Beauty,Regular Day,4011.5,13.81,0,4.4
+193,2025-02-01,Women Ethnic,Weekend Sale,4076.5,23.91,0,4.3
+194,2025-02-01,Women Ethnic,Regular Day,3106.14,29.21,0,4.5
+195,2025-02-01,Accessories,End of Reason Sale,6239.87,29.12,0,3.1
+196,2025-02-01,Men Casual,Big Fashion Festival,2744.14,34.14,0,4.5
+197,2025-02-01,Footwear,Big Fashion Festival,3623.04,23.08,0,2.4
+198,2025-02-02,Beauty,End of Reason Sale,2610.7,28.21,0,4.0
+199,2025-02-02,Kids Fashion,Weekend Sale,5723.85,61.38,0,3.0
+200,2025-02-02,Beauty,Regular Day,4827.12,49.14,1,3.3
+201,2025-02-02,Kids Fashion,Weekend Sale,8997.71,82.5,0,3.6
+202,2025-02-02,Footwear,Regular Day,6011.25,32.19,0,3.2
+203,2025-02-02,Accessories,End of Reason Sale,6452.98,55.05,0,3.6
+204,2025-02-02,Women Ethnic,End of Reason Sale,3487.67,43.56,0,3.6
+205,2025-02-03,Accessories,Weekend Sale,5793.39,49.04,1,5.0
+206,2025-02-03,Women Ethnic,End of Reason Sale,1299.29,36.41,1,4.9
+207,2025-02-03,Footwear,Weekend Sale,4274.94,31.53,1,5.0
+208,2025-02-03,Footwear,Weekend Sale,6057.8,31.46,0,4.6
+209,2025-02-03,Beauty,Big Fashion Festival,8264.31,38.75,1,3.9
+210,2025-02-03,Accessories,Regular Day,3357.74,2.62,0,4.1
+211,2025-02-04,Women Ethnic,Weekend Sale,2366.45,9.75,1,4.9
+212,2025-02-04,Women Ethnic,End of Reason Sale,3889.66,57.17,0,3.0
+213,2025-02-04,Accessories,Weekend Sale,6949.86,32.43,1,4.8
+214,2025-02-04,Women Ethnic,Big Fashion Festival,4626.75,69.38,0,4.5
+215,2025-02-04,Kids Fashion,Weekend Sale,7591.03,71.33,1,4.6
+216,2025-02-04,Footwear,End of Reason Sale,4316.35,32.04,0,3.9
+217,2025-02-05,Footwear,End of Reason Sale,1501.21,21.15,1,3.2
+218,2025-02-05,Women Ethnic,Regular Day,2503.24,0.0,0,3.4
+219,2025-02-05,Men Casual,Weekend Sale,2251.29,40.4,0,3.7
+220,2025-02-05,Beauty,Big Fashion Festival,9198.85,82.5,0,4.1
+221,2025-02-06,Beauty,Weekend Sale,6402.4,50.14,0,3.2
+222,2025-02-06,Kids Fashion,Regular Day,4122.63,30.39,0,3.3
+223,2025-02-06,Kids Fashion,Regular Day,4471.95,45.0,1,4.2
+224,2025-02-06,Men Casual,Big Fashion Festival,2915.98,25.58,0,4.6
+225,2025-02-06,Accessories,End of Reason Sale,5594.78,62.26,1,3.3
+226,2025-02-06,Men Casual,Big Fashion Festival,5082.9,42.45,0,4.4
+227,2025-02-06,Beauty,End of Reason Sale,3000.57,37.81,0,4.7
+228,2025-02-07,Accessories,Regular Day,7318.06,53.42,1,3.8
+229,2025-02-07,Women Ethnic,End of Reason Sale,3676.11,31.79,1,4.5
+230,2025-02-07,Accessories,Big Fashion Festival,4697.77,30.94,0,4.5
+231,2025-02-07,Women Ethnic,Weekend Sale,1365.72,39.61,0,4.4
+232,2025-02-07,Footwear,Big Fashion Festival,5594.59,21.97,0,4.1
+233,2025-02-08,Women Ethnic,Regular Day,3636.14,30.81,0,3.3
+234,2025-02-08,Footwear,Weekend Sale,6038.75,19.17,0,2.7
+235,2025-02-08,Women Ethnic,Regular Day,3288.9,55.46,0,3.7
+236,2025-02-08,Women Ethnic,Regular Day,1374.48,0.0,0,3.9
+237,2025-02-08,Kids Fashion,Big Fashion Festival,9198.85,44.37,1,3.6
+238,2025-02-08,Women Ethnic,Regular Day,2769.03,35.78,0,3.9
+239,2025-02-09,Kids Fashion,End of Reason Sale,6405.93,45.84,1,3.9
+240,2025-02-09,Accessories,Big Fashion Festival,3909.25,35.34,0,4.5
+241,2025-02-09,Accessories,Regular Day,7662.65,53.2,0,2.6
+242,2025-02-09,Accessories,Weekend Sale,7525.28,45.87,0,4.6
+243,2025-02-10,Beauty,Regular Day,4285.53,50.66,0,3.4
+244,2025-02-10,Accessories,Weekend Sale,3891.14,46.62,0,4.3
+245,2025-02-10,Women Ethnic,Weekend Sale,2573.78,26.85,1,4.7
+246,2025-02-10,Kids Fashion,Weekend Sale,8399.88,48.53,0,4.8
+247,2025-02-10,Beauty,Weekend Sale,2782.07,21.42,1,4.9
+248,2025-02-10,Footwear,Weekend Sale,4966.7,29.05,0,3.6
+249,2025-02-10,Women Ethnic,Weekend Sale,2814.69,0.0,0,3.2
+250,2025-02-10,Women Ethnic,Regular Day,3508.64,28.95,0,4.5
+251,2025-02-11,Accessories,Big Fashion Festival,2691.12,50.4,0,3.4
+252,2025-02-11,Kids Fashion,End of Reason Sale,2065.5,61.65,0,3.9
+253,2025-02-11,Men Casual,Regular Day,3421.2,34.52,0,3.7
+254,2025-02-11,Beauty,End of Reason Sale,2615.55,47.71,0,3.4
+255,2025-02-12,Footwear,Regular Day,5323.02,25.11,1,5.0
+256,2025-02-12,Women Ethnic,Big Fashion Festival,2609.92,31.41,1,3.8
+257,2025-02-12,Accessories,Weekend Sale,3877.75,46.08,1,4.6
+258,2025-02-12,Women Ethnic,End of Reason Sale,3580.62,42.94,1,3.1
+259,2025-02-12,Kids Fashion,Regular Day,3450.43,14.73,0,4.6
+260,2025-02-12,Kids Fashion,Big Fashion Festival,6453.59,82.5,1,5.0
+261,2025-02-12,Footwear,End of Reason Sale,2073.35,63.27,1,3.3
+262,2025-02-12,Footwear,End of Reason Sale,5338.28,64.94,0,3.9
+263,2025-02-12,Men Casual,End of Reason Sale,4483.52,46.56,0,4.0
+264,2025-02-12,Beauty,Regular Day,5322.41,41.75,1,3.9
+265,2025-02-12,Women Ethnic,End of Reason Sale,2036.6,34.54,0,4.1
+266,2025-02-13,Footwear,Regular Day,3654.79,58.35,1,3.9
+267,2025-02-13,Women Ethnic,Weekend Sale,348.49,37.28,0,4.0
+268,2025-02-13,Men Casual,Weekend Sale,4143.18,57.58,1,4.4
+269,2025-02-13,Women Ethnic,End of Reason Sale,3894.83,52.87,0,2.6
+270,2025-02-13,Men Casual,End of Reason Sale,5484.48,33.07,0,4.4
+271,2025-02-13,Kids Fashion,End of Reason Sale,4410.4,22.76,0,3.3
+272,2025-02-13,Kids Fashion,Weekend Sale,9198.85,54.36,0,4.1
+273,2025-02-14,Kids Fashion,Weekend Sale,7532.48,48.82,0,4.1
+274,2025-02-14,Women Ethnic,End of Reason Sale,5158.63,43.25,1,4.3
+275,2025-02-14,Women Ethnic,End of Reason Sale,3856.05,39.05,0,4.1
+276,2025-02-14,Men Casual,Regular Day,6210.94,10.91,0,4.6
+277,2025-02-15,Beauty,Regular Day,219.45,0.72,0,4.4
+278,2025-02-15,Kids Fashion,End of Reason Sale,7501.46,59.44,0,4.6
+279,2025-02-15,Beauty,Weekend Sale,8876.9,12.82,1,4.1
+280,2025-02-15,Women Ethnic,Big Fashion Festival,3034.91,45.99,1,4.0
+281,2025-02-15,Accessories,Weekend Sale,3862.85,32.39,0,4.6
+282,2025-02-16,Men Casual,Big Fashion Festival,3388.15,51.87,0,4.4
+283,2025-02-16,Women Ethnic,End of Reason Sale,3168.63,10.38,1,4.4
+284,2025-02-16,Kids Fashion,Weekend Sale,3708.03,26.44,0,5.0
+285,2025-02-16,Footwear,Weekend Sale,4424.45,35.0,0,4.4
+286,2025-02-17,Beauty,Big Fashion Festival,5187.0,21.46,0,4.1
+287,2025-02-17,Footwear,End of Reason Sale,3454.99,21.29,0,3.4
+288,2025-02-17,Women Ethnic,Regular Day,3698.41,14.17,1,4.3
+289,2025-02-17,Accessories,Weekend Sale,4977.35,63.41,0,3.4
+290,2025-02-17,Women Ethnic,Weekend Sale,2161.82,9.7,0,3.9
+291,2025-02-17,Footwear,Weekend Sale,3611.49,6.88,0,4.0
+292,2025-02-17,Footwear,End of Reason Sale,4190.46,13.42,0,4.8
+293,2025-02-17,Kids Fashion,Regular Day,9198.85,37.72,1,4.3
+294,2025-02-17,Beauty,Weekend Sale,4099.42,39.52,1,2.7
+295,2025-02-18,Women Ethnic,Big Fashion Festival,2718.83,30.95,1,4.6
+296,2025-02-18,Beauty,Regular Day,5722.37,48.0,0,3.7
+297,2025-02-18,Men Casual,End of Reason Sale,3781.04,44.14,0,4.4
+298,2025-02-18,Women Ethnic,Weekend Sale,3799.97,50.11,0,3.6
+299,2025-02-18,Accessories,Big Fashion Festival,2477.69,49.87,0,5.0
+300,2025-02-18,Beauty,Regular Day,3547.06,56.94,1,4.2
+301,2025-02-19,Kids Fashion,End of Reason Sale,5316.05,79.05,1,4.0
+302,2025-02-19,Beauty,Regular Day,3567.66,42.5,0,4.3
+303,2025-02-19,Footwear,Regular Day,5429.41,19.5,1,4.0
+304,2025-02-19,Women Ethnic,Weekend Sale,4904.01,25.35,0,3.5
+305,2025-02-19,Women Ethnic,End of Reason Sale,2337.6,23.25,0,3.9
+306,2025-02-19,Beauty,Regular Day,4260.41,0.0,0,4.8
+307,2025-02-19,Footwear,Regular Day,3130.3,16.89,1,4.0
+308,2025-02-20,Women Ethnic,End of Reason Sale,2783.26,4.55,0,3.2
+309,2025-02-20,Women Ethnic,Weekend Sale,2427.32,0.0,0,3.0
+310,2025-02-20,Accessories,End of Reason Sale,7164.68,32.92,0,4.3
+311,2025-02-20,Kids Fashion,Regular Day,7673.34,38.87,1,4.4
+312,2025-02-20,Footwear,Big Fashion Festival,2701.85,43.66,1,5.0
+313,2025-02-20,Accessories,Regular Day,6336.26,39.32,0,3.9
+314,2025-02-20,Footwear,Weekend Sale,2190.97,30.95,0,4.8
+315,2025-02-20,Kids Fashion,Regular Day,6246.9,32.31,1,4.0
+316,2025-02-21,Beauty,Regular Day,1206.12,32.95,0,3.6
+317,2025-02-21,Beauty,End of Reason Sale,5112.47,19.73,0,3.4
+318,2025-02-21,Beauty,Big Fashion Festival,3400.42,33.42,1,4.3
+319,2025-02-21,Footwear,Regular Day,7318.95,42.94,0,4.1
+320,2025-02-21,Kids Fashion,End of Reason Sale,8850.91,43.85,1,4.7
+321,2025-02-21,Men Casual,Regular Day,1964.85,37.45,1,4.8
+322,2025-02-22,Beauty,Weekend Sale,4802.6,28.55,0,3.4
+323,2025-02-22,Women Ethnic,End of Reason Sale,1651.44,46.52,0,3.9
+324,2025-02-22,Kids Fashion,Weekend Sale,9011.57,72.8,0,4.5
+325,2025-02-22,Accessories,Big Fashion Festival,5771.74,66.7,1,3.6
+326,2025-02-22,Footwear,End of Reason Sale,4123.13,34.12,0,4.0
+327,2025-02-23,Kids Fashion,Regular Day,7073.68,31.62,1,5.0
+328,2025-02-23,Beauty,Big Fashion Festival,6445.11,80.25,0,4.4
+329,2025-02-23,Accessories,End of Reason Sale,6755.31,12.01,0,3.2
+330,2025-02-23,Women Ethnic,Big Fashion Festival,3368.51,31.4,1,4.7
+331,2025-02-23,Women Ethnic,Big Fashion Festival,3357.67,48.08,0,3.5
+332,2025-02-23,Beauty,Big Fashion Festival,3754.82,39.12,0,4.0
+333,2025-02-23,Accessories,Big Fashion Festival,6485.71,32.71,0,2.4
+334,2025-02-23,Beauty,Weekend Sale,3681.09,16.83,0,4.0
+335,2025-02-23,Kids Fashion,Regular Day,3963.77,17.89,0,3.6
+336,2025-02-23,Accessories,Regular Day,6165.35,80.25,0,4.5
+337,2025-02-24,Men Casual,End of Reason Sale,3170.14,7.05,0,3.2
+338,2025-02-24,Women Ethnic,End of Reason Sale,3281.44,45.2,1,3.4
+339,2025-02-24,Footwear,Big Fashion Festival,2769.61,28.74,0,3.9
+340,2025-02-24,Footwear,End of Reason Sale,5220.99,27.21,0,3.8
+341,2025-02-24,Beauty,Regular Day,5269.26,63.53,1,4.1
+342,2025-02-24,Men Casual,Big Fashion Festival,1475.59,47.3,1,3.1
+343,2025-02-24,Kids Fashion,End of Reason Sale,4787.07,17.71,1,3.1
+344,2025-02-24,Women Ethnic,Big Fashion Festival,4179.12,60.93,0,4.1
+345,2025-02-24,Accessories,Regular Day,4577.11,16.78,0,3.3
+346,2025-02-24,Women Ethnic,Weekend Sale,1960.75,41.66,1,4.2
+347,2025-02-24,Beauty,Regular Day,3972.31,21.11,0,3.6
+348,2025-02-25,Accessories,Weekend Sale,6477.11,35.14,1,4.1
+349,2025-02-25,Accessories,End of Reason Sale,5488.18,14.37,1,4.3
+350,2025-02-25,Footwear,Big Fashion Festival,6616.04,52.93,1,3.5
+351,2025-02-25,Footwear,Weekend Sale,3441.71,20.48,0,3.9
+352,2025-02-26,Men Casual,End of Reason Sale,5676.64,65.08,1,3.8
+353,2025-02-26,Men Casual,Regular Day,3983.26,36.72,1,4.6
+354,2025-02-26,Beauty,Weekend Sale,7819.36,26.72,0,3.9
+355,2025-02-26,Women Ethnic,Regular Day,2446.18,20.57,1,3.2
+356,2025-02-26,Beauty,Weekend Sale,7388.3,34.87,0,3.3
+357,2025-02-26,Footwear,End of Reason Sale,2255.95,63.28,0,4.5
+358,2025-02-27,Footwear,End of Reason Sale,6277.59,75.52,0,4.4
+359,2025-02-27,Kids Fashion,Big Fashion Festival,5007.59,31.98,1,3.9
+360,2025-02-27,Women Ethnic,Regular Day,2549.29,42.99,0,4.0
+361,2025-02-27,Kids Fashion,Regular Day,3166.48,32.24,1,3.3
+362,2025-02-27,Footwear,Big Fashion Festival,3585.81,9.59,0,3.9
+363,2025-02-28,Footwear,End of Reason Sale,4941.99,47.09,0,5.0
+364,2025-02-28,Women Ethnic,End of Reason Sale,1776.97,40.04,0,4.0
+365,2025-02-28,Accessories,Weekend Sale,5287.62,56.64,1,4.2
+366,2025-02-28,Kids Fashion,Regular Day,6196.98,55.65,0,4.2
+367,2025-02-28,Beauty,Big Fashion Festival,5347.76,50.39,0,3.6
+368,2025-03-01,Footwear,Big Fashion Festival,3593.02,34.82,0,3.9
+369,2025-03-01,Women Ethnic,End of Reason Sale,2592.22,42.18,0,4.8
+370,2025-03-01,Kids Fashion,Regular Day,5220.13,50.52,0,3.2
+371,2025-03-01,Men Casual,End of Reason Sale,2827.72,39.74,0,4.1
+372,2025-03-01,Beauty,End of Reason Sale,2453.03,44.08,1,5.0
+373,2025-03-01,Kids Fashion,Weekend Sale,6004.29,34.09,0,3.3
+374,2025-03-01,Accessories,Weekend Sale,5250.96,1.71,0,3.8
+375,2025-03-01,Beauty,Big Fashion Festival,3967.5,26.01,1,5.0
+376,2025-03-01,Women Ethnic,Regular Day,3947.32,52.96,0,4.4
+377,2025-03-02,Footwear,Regular Day,5806.25,48.74,0,4.5
+378,2025-03-02,Beauty,Big Fashion Festival,7365.99,43.11,0,3.4
+379,2025-03-02,Women Ethnic,Big Fashion Festival,2297.5,46.11,1,3.3
+380,2025-03-02,Women Ethnic,Weekend Sale,2550.51,35.41,0,3.8
+381,2025-03-02,Kids Fashion,Big Fashion Festival,5902.71,33.88,0,4.3
+382,2025-03-02,Footwear,End of Reason Sale,3485.58,38.5,0,4.1
+383,2025-03-02,Accessories,Regular Day,6129.29,46.29,0,5.0
+384,2025-03-03,Beauty,Regular Day,5252.24,30.08,0,4.0
+385,2025-03-03,Women Ethnic,Big Fashion Festival,3438.35,52.15,0,2.8
+386,2025-03-03,Accessories,End of Reason Sale,5913.14,30.5,0,2.9
+387,2025-03-03,Kids Fashion,Big Fashion Festival,7071.86,36.9,1,4.2
+388,2025-03-03,Accessories,Regular Day,4557.51,47.33,1,4.0
+389,2025-03-03,Kids Fashion,Big Fashion Festival,4621.12,33.85,0,5.0
+390,2025-03-03,Women Ethnic,Big Fashion Festival,4171.54,24.6,0,3.8
+391,2025-03-03,Accessories,End of Reason Sale,5769.8,43.24,0,4.0
+392,2025-03-03,Footwear,Regular Day,5087.15,36.45,1,4.2
+393,2025-03-03,Accessories,End of Reason Sale,6147.94,55.83,0,3.4
+394,2025-03-04,Men Casual,End of Reason Sale,2905.33,12.67,1,3.9
+395,2025-03-04,Beauty,End of Reason Sale,4433.08,38.77,0,2.6
+396,2025-03-04,Footwear,Regular Day,2767.3,40.01,0,3.9
+397,2025-03-04,Men Casual,Big Fashion Festival,3210.79,31.4,1,3.2
+398,2025-03-04,Men Casual,End of Reason Sale,4989.95,66.69,1,4.1
+399,2025-03-04,Women Ethnic,Weekend Sale,4051.75,41.94,0,4.0
+400,2025-03-04,Kids Fashion,Weekend Sale,6404.48,39.48,1,3.3
+401,2025-03-04,Women Ethnic,Regular Day,3049.76,45.14,0,4.2
+402,2025-03-05,Beauty,Regular Day,7582.92,34.39,0,4.0
+403,2025-03-05,Men Casual,End of Reason Sale,3284.34,35.33,0,5.0
+404,2025-03-05,Kids Fashion,Regular Day,4709.75,27.99,0,3.8
+405,2025-03-05,Beauty,Regular Day,5746.04,52.07,0,3.6
+406,2025-03-05,Beauty,End of Reason Sale,7276.71,27.51,0,4.8
+407,2025-03-05,Kids Fashion,End of Reason Sale,6514.71,23.92,1,4.7
+408,2025-03-06,Footwear,End of Reason Sale,219.45,52.24,0,3.2
+409,2025-03-06,Footwear,Weekend Sale,4927.43,0.53,0,3.2
+410,2025-03-06,Men Casual,End of Reason Sale,2991.72,13.09,0,3.5
+411,2025-03-06,Kids Fashion,Weekend Sale,7736.59,71.8,0,4.3
+412,2025-03-07,Beauty,Regular Day,5026.11,41.82,1,4.9
+413,2025-03-07,Women Ethnic,Big Fashion Festival,2103.81,47.32,0,4.4
+414,2025-03-07,Accessories,Big Fashion Festival,5561.05,41.34,0,5.0
+415,2025-03-07,Kids Fashion,Big Fashion Festival,8660.9,41.92,1,2.9
+416,2025-03-07,Women Ethnic,Regular Day,3819.62,30.9,0,4.7
+417,2025-03-07,Beauty,Big Fashion Festival,4342.62,21.33,1,3.1
+418,2025-03-07,Women Ethnic,Big Fashion Festival,4984.17,32.94,0,3.6
+419,2025-03-07,Accessories,Weekend Sale,9198.85,29.4,0,3.1
+420,2025-03-07,Women Ethnic,Big Fashion Festival,2785.25,15.67,0,5.0
+421,2025-03-08,Kids Fashion,Big Fashion Festival,9198.85,46.39,0,3.7
+422,2025-03-08,Footwear,Regular Day,2831.09,52.18,0,5.0
+423,2025-03-08,Footwear,Regular Day,5107.28,41.79,0,3.2
+424,2025-03-08,Footwear,Big Fashion Festival,2848.2,34.94,1,4.6
+425,2025-03-08,Women Ethnic,End of Reason Sale,3379.88,33.16,0,4.0
+426,2025-03-08,Accessories,Regular Day,6666.55,32.14,0,3.3
+427,2025-03-08,Accessories,Weekend Sale,5211.69,16.9,1,4.0
+428,2025-03-08,Women Ethnic,Big Fashion Festival,1474.97,34.32,0,2.6
+429,2025-03-08,Beauty,Big Fashion Festival,5006.54,38.82,0,3.5
+430,2025-03-08,Beauty,Weekend Sale,2407.73,40.54,1,4.1
+431,2025-03-09,Beauty,Weekend Sale,3277.03,36.94,1,3.2
+432,2025-03-09,Kids Fashion,Big Fashion Festival,5063.19,49.42,0,3.3
+433,2025-03-09,Accessories,Big Fashion Festival,7000.39,66.82,1,4.9
+434,2025-03-09,Accessories,Regular Day,4779.11,32.09,0,3.9
+435,2025-03-09,Footwear,Regular Day,4992.03,35.66,0,4.3
+436,2025-03-09,Men Casual,Regular Day,3820.06,45.22,0,3.8
+437,2025-03-09,Men Casual,Big Fashion Festival,5357.7,44.29,1,3.4
+438,2025-03-09,Kids Fashion,End of Reason Sale,6477.23,33.25,0,4.4
+439,2025-03-10,Footwear,Regular Day,4514.79,50.03,0,4.6
+440,2025-03-10,Footwear,Weekend Sale,4035.97,54.87,0,4.6
+441,2025-03-10,Women Ethnic,End of Reason Sale,4023.96,35.11,0,4.4
+442,2025-03-10,Men Casual,End of Reason Sale,6152.49,36.22,1,4.0
+443,2025-03-11,Kids Fashion,Weekend Sale,9198.85,74.5,0,3.6
+444,2025-03-11,Women Ethnic,End of Reason Sale,1668.38,0.0,0,3.5
+445,2025-03-11,Kids Fashion,Weekend Sale,9198.85,47.09,1,4.1
+446,2025-03-11,Men Casual,Weekend Sale,1929.0,31.19,0,3.8
+447,2025-03-11,Accessories,End of Reason Sale,7658.78,80.69,0,3.4
+448,2025-03-11,Men Casual,Regular Day,2590.09,31.6,0,3.4
+449,2025-03-11,Men Casual,Big Fashion Festival,5183.14,47.17,0,3.6
+450,2025-03-11,Kids Fashion,Weekend Sale,5987.63,51.53,0,2.9
+451,2025-03-11,Kids Fashion,Big Fashion Festival,7986.05,45.63,1,3.4
+452,2025-03-11,Kids Fashion,Big Fashion Festival,7777.1,48.72,0,4.4
+453,2025-03-11,Kids Fashion,Regular Day,8160.23,43.62,0,2.7
+454,2025-03-11,Accessories,Weekend Sale,4884.57,33.54,0,2.8
+455,2025-03-12,Beauty,End of Reason Sale,6781.96,28.47,0,4.2
+456,2025-03-12,Accessories,Weekend Sale,8872.78,38.92,0,4.9
+457,2025-03-12,Accessories,Weekend Sale,5499.01,25.38,0,3.8
+458,2025-03-12,Footwear,Regular Day,2915.72,9.81,1,4.9
+459,2025-03-12,Women Ethnic,End of Reason Sale,3233.59,14.04,1,4.6
+460,2025-03-12,Accessories,Regular Day,3685.77,15.1,1,3.3
+461,2025-03-13,Footwear,Regular Day,4997.27,31.11,0,4.4
+462,2025-03-13,Accessories,Weekend Sale,5291.28,39.64,1,4.0
+463,2025-03-13,Accessories,End of Reason Sale,8834.5,44.41,0,3.6
+464,2025-03-13,Footwear,Big Fashion Festival,3641.89,38.41,0,3.7
+465,2025-03-13,Beauty,End of Reason Sale,6749.84,35.74,0,3.0
+466,2025-03-13,Kids Fashion,Regular Day,6530.05,39.94,1,3.8
+467,2025-03-13,Women Ethnic,Weekend Sale,2763.72,19.1,0,4.3
+468,2025-03-13,Kids Fashion,Regular Day,6964.0,77.83,1,5.0
+469,2025-03-13,Beauty,End of Reason Sale,4110.57,16.99,1,5.0
+470,2025-03-13,Beauty,Big Fashion Festival,6866.35,62.56,1,4.1
+471,2025-03-13,Women Ethnic,End of Reason Sale,2803.45,29.27,0,3.0
+472,2025-03-13,Accessories,Weekend Sale,4595.61,44.46,0,3.5
+473,2025-03-13,Accessories,Big Fashion Festival,4179.37,29.98,0,4.4
+474,2025-03-14,Kids Fashion,Regular Day,7489.9,48.8,1,3.3
+475,2025-03-14,Women Ethnic,Big Fashion Festival,2701.24,23.76,0,4.0
+476,2025-03-14,Accessories,Big Fashion Festival,5636.52,31.57,0,3.7
+477,2025-03-14,Beauty,Big Fashion Festival,6192.04,63.76,0,3.6
+478,2025-03-14,Kids Fashion,End of Reason Sale,3874.58,26.83,0,3.4
+479,2025-03-14,Footwear,Weekend Sale,5032.36,33.46,0,3.6
+480,2025-03-14,Women Ethnic,Regular Day,4350.97,45.18,1,4.9
+481,2025-03-14,Accessories,Big Fashion Festival,7966.37,75.23,0,3.8
+482,2025-03-14,Men Casual,Regular Day,4904.89,64.8,1,3.9
+483,2025-03-14,Women Ethnic,Weekend Sale,2626.12,54.2,0,4.0
+484,2025-03-15,Footwear,Big Fashion Festival,5036.75,46.46,0,4.0
+485,2025-03-15,Kids Fashion,Weekend Sale,9198.85,53.96,0,2.8
+486,2025-03-15,Men Casual,End of Reason Sale,3763.75,11.82,0,3.6
+487,2025-03-16,Beauty,End of Reason Sale,6058.82,26.73,0,3.7
+488,2025-03-16,Footwear,Big Fashion Festival,4322.17,25.93,0,4.6
+489,2025-03-16,Footwear,End of Reason Sale,6164.16,41.28,0,3.4
+490,2025-03-16,Kids Fashion,Regular Day,7177.4,17.6,1,5.0
+491,2025-03-16,Beauty,Weekend Sale,4041.12,36.54,0,5.0
+492,2025-03-16,Beauty,Regular Day,4982.27,32.91,0,5.0
+493,2025-03-16,Footwear,End of Reason Sale,5580.9,28.68,0,4.3
+494,2025-03-16,Kids Fashion,Big Fashion Festival,4764.37,35.42,0,4.2
+495,2025-03-17,Women Ethnic,Regular Day,1314.69,40.13,0,4.1
+496,2025-03-17,Accessories,End of Reason Sale,7622.31,12.25,0,3.8
+497,2025-03-17,Women Ethnic,End of Reason Sale,3456.66,5.58,0,4.5
+498,2025-03-17,Accessories,Regular Day,8003.71,43.7,1,3.9
+499,2025-03-17,Footwear,End of Reason Sale,3690.68,60.37,0,3.3
+500,2025-03-18,Women Ethnic,Big Fashion Festival,1010.27,16.35,1,4.7
+501,2025-03-18,Kids Fashion,Regular Day,470.81,23.7,0,5.0
+502,2025-03-18,Footwear,End of Reason Sale,3736.86,27.42,1,3.4
+503,2025-03-18,Men Casual,Regular Day,2713.55,19.62,0,3.9
+504,2025-03-18,Women Ethnic,Weekend Sale,2733.0,32.37,0,4.0
+505,2025-03-18,Women Ethnic,Regular Day,3098.17,46.76,0,3.4
+506,2025-03-19,Kids Fashion,Weekend Sale,3878.07,47.4,0,4.1
+507,2025-03-19,Women Ethnic,End of Reason Sale,3477.61,16.68,0,4.4
+508,2025-03-19,Kids Fashion,Big Fashion Festival,9198.85,32.72,0,5.0
+509,2025-03-19,Kids Fashion,Big Fashion Festival,7971.43,58.75,0,3.9
+510,2025-03-19,Kids Fashion,Regular Day,3989.75,33.12,1,5.0
+511,2025-03-19,Beauty,Regular Day,6541.77,49.95,0,3.4
+512,2025-03-19,Kids Fashion,Big Fashion Festival,9198.85,57.18,0,3.8
+513,2025-03-19,Men Casual,Regular Day,4081.8,14.74,0,3.8
+514,2025-03-20,Kids Fashion,Big Fashion Festival,1984.47,42.24,0,3.1
+515,2025-03-20,Women Ethnic,End of Reason Sale,4296.89,53.52,0,4.1
+516,2025-03-20,Kids Fashion,Weekend Sale,6985.57,41.51,0,3.5
+517,2025-03-20,Kids Fashion,Big Fashion Festival,6957.25,45.0,0,4.0
+518,2025-03-20,Women Ethnic,Big Fashion Festival,2775.02,50.51,0,4.2
+519,2025-03-20,Kids Fashion,Regular Day,9198.85,40.94,1,4.3
+520,2025-03-21,Beauty,Regular Day,8379.63,33.84,0,3.4
+521,2025-03-21,Beauty,Big Fashion Festival,5566.83,33.41,0,4.3
+522,2025-03-21,Beauty,Weekend Sale,6415.67,70.24,0,4.3
+523,2025-03-21,Kids Fashion,Regular Day,4064.68,54.2,1,4.0
+524,2025-03-21,Footwear,Big Fashion Festival,7656.91,47.61,1,4.1
+525,2025-03-21,Accessories,Regular Day,7435.46,55.23,0,3.7
+526,2025-03-21,Women Ethnic,Big Fashion Festival,4301.66,35.87,0,4.3
+527,2025-03-21,Women Ethnic,Regular Day,1727.66,47.1,0,3.3
+528,2025-03-21,Women Ethnic,End of Reason Sale,2239.87,13.76,1,4.6
+529,2025-03-21,Kids Fashion,Big Fashion Festival,7095.41,42.94,0,3.7
+530,2025-03-21,Men Casual,Big Fashion Festival,5519.84,65.31,1,5.0
+531,2025-03-21,Men Casual,Regular Day,3435.68,31.1,1,3.2
+532,2025-03-22,Men Casual,End of Reason Sale,6633.13,29.47,1,3.4
+533,2025-03-22,Women Ethnic,Weekend Sale,1786.76,39.1,0,4.4
+534,2025-03-22,Women Ethnic,Big Fashion Festival,3893.91,25.94,1,3.7
+535,2025-03-22,Kids Fashion,Regular Day,2455.56,37.62,0,3.8
+536,2025-03-22,Kids Fashion,Regular Day,4975.27,55.3,1,4.1
+537,2025-03-22,Men Casual,End of Reason Sale,5433.06,66.68,0,3.4
+538,2025-03-22,Women Ethnic,Regular Day,3395.79,11.41,0,3.9
+539,2025-03-22,Accessories,Weekend Sale,3534.47,32.3,0,3.4
+540,2025-03-22,Accessories,End of Reason Sale,6822.32,40.97,1,4.2
+541,2025-03-22,Kids Fashion,Weekend Sale,5961.32,61.19,1,3.5
+542,2025-03-23,Accessories,Big Fashion Festival,6342.05,42.84,1,2.6
+543,2025-03-23,Kids Fashion,End of Reason Sale,7014.61,37.58,0,3.4
+544,2025-03-23,Men Casual,Regular Day,5361.85,52.03,0,3.7
+545,2025-03-23,Kids Fashion,End of Reason Sale,7640.37,25.49,0,3.7
+546,2025-03-23,Accessories,Regular Day,2452.44,10.36,0,4.3
+547,2025-03-23,Footwear,End of Reason Sale,4272.22,38.64,0,3.6
+548,2025-03-24,Women Ethnic,Regular Day,4090.08,59.06,0,4.7
+549,2025-03-24,Accessories,Regular Day,6698.49,66.15,1,2.6
+550,2025-03-24,Women Ethnic,Weekend Sale,3018.54,0.0,1,5.0
+551,2025-03-24,Men Casual,Regular Day,3506.42,36.6,0,3.6
+552,2025-03-24,Men Casual,Regular Day,4696.79,60.47,0,4.3
+553,2025-03-24,Footwear,Weekend Sale,5008.89,34.37,0,4.5
+554,2025-03-24,Women Ethnic,Big Fashion Festival,3719.75,0.0,0,3.1
+555,2025-03-25,Kids Fashion,Big Fashion Festival,5836.81,17.75,0,3.2
+556,2025-03-25,Men Casual,Big Fashion Festival,3473.38,74.49,0,2.8
+557,2025-03-25,Kids Fashion,Big Fashion Festival,8776.53,54.68,1,3.8
+558,2025-03-25,Footwear,Big Fashion Festival,5733.94,20.7,0,4.6
+559,2025-03-25,Men Casual,Regular Day,3591.29,56.63,0,2.9
+560,2025-03-25,Footwear,Weekend Sale,5105.1,16.33,0,3.4
+561,2025-03-25,Men Casual,Regular Day,4324.55,21.81,1,3.2
+562,2025-03-25,Women Ethnic,End of Reason Sale,2735.9,19.55,0,4.4
+563,2025-03-25,Accessories,Weekend Sale,7102.12,35.53,0,4.0
+564,2025-03-26,Beauty,End of Reason Sale,3252.71,17.53,0,3.9
+565,2025-03-26,Kids Fashion,End of Reason Sale,9198.85,71.89,0,3.4
+566,2025-03-26,Footwear,End of Reason Sale,5490.99,43.58,1,5.0
+567,2025-03-26,Men Casual,Regular Day,6618.79,31.35,0,3.1
+568,2025-03-26,Kids Fashion,Regular Day,9198.85,55.21,1,4.0
+569,2025-03-26,Men Casual,Regular Day,3575.91,18.61,0,3.8
+570,2025-03-26,Beauty,End of Reason Sale,4491.94,44.3,1,4.0
+571,2025-03-26,Kids Fashion,Weekend Sale,8806.3,65.14,0,4.1
+572,2025-03-26,Men Casual,End of Reason Sale,4321.98,29.81,0,3.4
+573,2025-03-26,Footwear,Weekend Sale,2965.03,35.88,1,4.7
+574,2025-03-27,Kids Fashion,Regular Day,4367.48,39.71,0,4.8
+575,2025-03-27,Beauty,Regular Day,7107.12,40.37,0,3.4
+576,2025-03-27,Men Casual,End of Reason Sale,2275.43,9.08,0,3.8
+577,2025-03-28,Accessories,Big Fashion Festival,7357.21,49.21,0,5.0
+578,2025-03-28,Accessories,End of Reason Sale,6442.86,46.27,1,4.0
+579,2025-03-28,Beauty,Regular Day,7450.21,21.03,0,3.9
+580,2025-03-28,Men Casual,Regular Day,2417.33,38.27,0,3.7
+581,2025-03-28,Beauty,Regular Day,3042.79,23.61,0,3.7
+582,2025-03-28,Accessories,Regular Day,8760.47,40.31,1,4.6
+583,2025-03-29,Women Ethnic,Regular Day,4462.5,40.7,0,4.3
+584,2025-03-29,Accessories,Weekend Sale,6671.17,48.85,0,2.9
+585,2025-03-29,Men Casual,Regular Day,5759.11,32.33,0,5.0
+586,2025-03-30,Women Ethnic,Weekend Sale,1470.97,5.4,0,3.6
+587,2025-03-30,Men Casual,End of Reason Sale,3955.26,0.0,0,3.5
+588,2025-03-30,Beauty,Regular Day,6182.18,35.21,0,3.7
+589,2025-03-30,Beauty,Big Fashion Festival,4563.29,33.05,0,4.4
+590,2025-03-31,Kids Fashion,Weekend Sale,8332.23,57.81,0,3.8
+591,2025-03-31,Footwear,Regular Day,4636.27,11.49,0,4.3
+592,2025-04-01,Beauty,Weekend Sale,4177.33,53.49,0,4.3
+593,2025-04-01,Kids Fashion,Regular Day,9198.85,63.54,1,3.8
+594,2025-04-01,Beauty,Big Fashion Festival,6023.49,46.68,1,5.0
+595,2025-04-01,Beauty,Big Fashion Festival,2261.4,27.77,1,5.0
+596,2025-04-01,Beauty,End of Reason Sale,6976.4,50.62,0,3.4
+597,2025-04-01,Accessories,Big Fashion Festival,3939.86,36.8,1,4.7
+598,2025-04-01,Beauty,Regular Day,4603.68,36.34,1,4.7
+599,2025-04-01,Men Casual,Weekend Sale,3096.42,38.36,0,4.8
+600,2025-04-01,Accessories,Weekend Sale,4688.84,41.58,0,4.4
+601,2025-04-01,Beauty,End of Reason Sale,4162.05,29.04,1,4.2
+602,2025-04-02,Kids Fashion,Regular Day,6487.15,50.3,0,3.1
+603,2025-04-02,Men Casual,Regular Day,3893.76,21.02,1,4.1
+604,2025-04-02,Beauty,Regular Day,4476.05,30.61,0,3.8
+605,2025-04-02,Beauty,End of Reason Sale,4799.5,42.07,0,3.7
+606,2025-04-02,Kids Fashion,End of Reason Sale,9060.12,43.8,0,4.2
+607,2025-04-02,Kids Fashion,Weekend Sale,5045.86,43.97,1,4.2
+608,2025-04-02,Kids Fashion,End of Reason Sale,5385.68,27.95,1,4.7
+609,2025-04-02,Women Ethnic,End of Reason Sale,2906.74,0.0,0,4.2
+610,2025-04-02,Men Casual,Regular Day,4289.96,31.11,1,3.8
+611,2025-04-03,Accessories,End of Reason Sale,4772.09,32.57,0,4.4
+612,2025-04-03,Accessories,Regular Day,6021.17,33.93,0,3.5
+613,2025-04-03,Women Ethnic,End of Reason Sale,4211.17,34.61,0,3.5
+614,2025-04-03,Accessories,Weekend Sale,7830.94,61.49,1,4.0
+615,2025-04-03,Footwear,Regular Day,3912.32,21.55,1,4.8
+616,2025-04-04,Footwear,Regular Day,6444.01,28.21,1,4.4
+617,2025-04-04,Kids Fashion,Regular Day,9198.85,49.05,0,3.9
+618,2025-04-04,Kids Fashion,Regular Day,9198.85,25.94,0,3.3
+619,2025-04-04,Women Ethnic,Big Fashion Festival,3062.72,33.55,1,5.0
+620,2025-04-05,Accessories,Regular Day,3957.21,37.3,0,3.7
+621,2025-04-05,Accessories,Weekend Sale,8755.0,48.9,0,4.3
+622,2025-04-06,Kids Fashion,Regular Day,4370.11,42.95,0,3.2
+623,2025-04-06,Men Casual,End of Reason Sale,3185.33,15.11,0,2.8
+624,2025-04-06,Beauty,Big Fashion Festival,7253.15,37.73,0,4.1
+625,2025-04-06,Men Casual,Big Fashion Festival,4759.92,40.25,0,4.0
+626,2025-04-06,Accessories,Regular Day,6386.17,60.08,0,4.7
+627,2025-04-06,Women Ethnic,End of Reason Sale,2383.03,12.62,0,3.2
+628,2025-04-06,Accessories,End of Reason Sale,5591.67,56.8,0,4.1
+629,2025-04-07,Footwear,Big Fashion Festival,2800.74,52.22,0,3.9
+630,2025-04-07,Women Ethnic,Weekend Sale,3229.96,33.46,0,2.8
+631,2025-04-07,Accessories,End of Reason Sale,6103.15,35.87,0,3.2
+632,2025-04-07,Accessories,Weekend Sale,5252.5,48.97,1,4.9
+633,2025-04-07,Footwear,End of Reason Sale,6771.59,55.46,1,3.9
+634,2025-04-07,Beauty,End of Reason Sale,2676.82,27.56,0,4.3
+635,2025-04-07,Women Ethnic,End of Reason Sale,3128.57,25.03,0,2.9
+636,2025-04-07,Kids Fashion,End of Reason Sale,4393.73,24.4,0,4.2
+637,2025-04-08,Accessories,Regular Day,2617.99,24.36,0,3.4
+638,2025-04-08,Footwear,Regular Day,6538.08,40.03,0,4.4
+639,2025-04-08,Accessories,Weekend Sale,9198.85,49.17,0,4.1
+640,2025-04-08,Footwear,Regular Day,4723.25,42.45,1,5.0
+641,2025-04-08,Accessories,Regular Day,6719.72,42.91,0,2.4
+642,2025-04-08,Kids Fashion,Big Fashion Festival,8803.2,61.77,0,3.4
+643,2025-04-08,Accessories,End of Reason Sale,6169.05,23.91,0,3.7
+644,2025-04-09,Men Casual,End of Reason Sale,4861.03,31.06,0,4.1
+645,2025-04-09,Footwear,Big Fashion Festival,4140.27,29.65,0,4.7
+646,2025-04-09,Men Casual,Big Fashion Festival,5492.55,41.58,1,4.2
+647,2025-04-09,Men Casual,End of Reason Sale,2426.85,26.46,1,4.5
+648,2025-04-09,Women Ethnic,Weekend Sale,4853.65,15.96,0,3.7
+649,2025-04-09,Footwear,Big Fashion Festival,6371.05,54.01,0,4.4
+650,2025-04-09,Footwear,Big Fashion Festival,5910.25,27.66,0,3.1
+651,2025-04-09,Accessories,Big Fashion Festival,4683.83,42.76,0,4.0
+652,2025-04-09,Men Casual,Weekend Sale,3492.52,10.95,0,3.1
+653,2025-04-09,Footwear,Weekend Sale,4963.36,22.27,0,2.8
+654,2025-04-10,Kids Fashion,Big Fashion Festival,8154.54,58.06,0,4.9
+655,2025-04-10,Footwear,Weekend Sale,2965.49,55.04,1,5.0
+656,2025-04-10,Kids Fashion,Big Fashion Festival,6516.97,66.12,1,4.2
+657,2025-04-10,Footwear,Regular Day,498.7,19.27,0,3.5
+658,2025-04-11,Women Ethnic,Big Fashion Festival,3113.15,26.01,0,4.0
+659,2025-04-11,Beauty,End of Reason Sale,6546.42,78.39,1,4.4
+660,2025-04-11,Footwear,End of Reason Sale,4942.73,43.86,0,4.6
+661,2025-04-11,Women Ethnic,Big Fashion Festival,4684.77,70.71,0,4.1
+662,2025-04-12,Women Ethnic,Weekend Sale,3753.11,0.36,0,3.0
+663,2025-04-12,Women Ethnic,End of Reason Sale,1447.29,29.64,0,3.5
+664,2025-04-12,Women Ethnic,End of Reason Sale,4984.62,68.48,0,2.9
+665,2025-04-12,Kids Fashion,End of Reason Sale,9164.99,67.15,1,3.6
+666,2025-04-12,Footwear,Regular Day,4263.79,46.53,0,3.8
+667,2025-04-12,Kids Fashion,Regular Day,3949.59,44.12,0,4.3
+668,2025-04-12,Women Ethnic,Big Fashion Festival,1015.49,25.4,0,3.7
+669,2025-04-13,Accessories,Weekend Sale,6378.65,29.22,0,3.6
+670,2025-04-13,Women Ethnic,Weekend Sale,2748.15,31.73,0,4.2
+671,2025-04-13,Men Casual,Weekend Sale,4105.71,31.46,0,3.5
+672,2025-04-13,Men Casual,Regular Day,4498.92,58.42,0,4.4
+673,2025-04-13,Kids Fashion,Big Fashion Festival,5787.35,42.89,0,3.1
+674,2025-04-13,Men Casual,End of Reason Sale,4019.02,1.47,0,5.0
+675,2025-04-13,Footwear,End of Reason Sale,7377.59,50.78,0,3.8
+676,2025-04-13,Accessories,Weekend Sale,8967.34,43.79,1,4.9
+677,2025-04-14,Beauty,Regular Day,6038.02,42.82,0,4.0
+678,2025-04-14,Men Casual,Weekend Sale,3399.81,55.6,0,4.9
+679,2025-04-14,Men Casual,End of Reason Sale,4168.38,37.13,0,3.3
+680,2025-04-14,Beauty,Big Fashion Festival,3250.9,51.56,1,4.4
+681,2025-04-14,Accessories,Big Fashion Festival,4672.89,5.64,0,4.2
+682,2025-04-14,Kids Fashion,Weekend Sale,6607.28,58.37,0,3.4
+683,2025-04-14,Women Ethnic,Big Fashion Festival,4181.33,28.72,0,3.3
+684,2025-04-14,Women Ethnic,Regular Day,1469.4,26.64,0,4.4
+685,2025-04-15,Men Casual,End of Reason Sale,3088.84,49.02,0,5.0
+686,2025-04-15,Footwear,Regular Day,6625.78,37.37,0,4.3
+687,2025-04-15,Accessories,Regular Day,4845.1,47.21,0,3.1
+688,2025-04-15,Footwear,Big Fashion Festival,3568.97,18.67,0,3.8
+689,2025-04-15,Women Ethnic,Weekend Sale,2582.08,17.59,0,2.3
+690,2025-04-15,Beauty,Weekend Sale,3729.46,18.45,0,3.7
+691,2025-04-15,Accessories,Weekend Sale,3757.78,25.96,0,4.9
+692,2025-04-16,Accessories,Regular Day,6307.0,58.29,0,3.1
+693,2025-04-16,Accessories,Weekend Sale,8468.31,37.3,0,2.5
+694,2025-04-16,Men Casual,End of Reason Sale,6400.17,36.37,0,3.4
+695,2025-04-16,Women Ethnic,End of Reason Sale,3411.46,30.58,1,4.0
+696,2025-04-16,Women Ethnic,End of Reason Sale,4903.88,24.3,1,4.6
+697,2025-04-16,Beauty,Weekend Sale,2730.37,17.24,0,3.0
+698,2025-04-16,Women Ethnic,Regular Day,1228.31,41.01,0,3.4
+699,2025-04-16,Kids Fashion,Regular Day,5213.26,21.44,0,4.1
+700,2025-04-16,Women Ethnic,Weekend Sale,2351.04,25.22,0,4.8
+701,2025-04-17,Kids Fashion,Regular Day,7353.09,28.18,0,4.9
+702,2025-04-17,Women Ethnic,Weekend Sale,4092.46,36.69,0,3.3
+703,2025-04-17,Beauty,Weekend Sale,1880.96,31.74,0,5.0
+704,2025-04-17,Accessories,Weekend Sale,4111.18,37.6,0,3.3
+705,2025-04-17,Women Ethnic,Big Fashion Festival,3269.99,38.24,0,3.7
+706,2025-04-17,Women Ethnic,End of Reason Sale,2574.13,11.38,1,4.0
+707,2025-04-17,Women Ethnic,End of Reason Sale,2642.81,28.82,0,3.6
+708,2025-04-17,Women Ethnic,Weekend Sale,1832.84,10.42,0,4.6
+709,2025-04-17,Footwear,Weekend Sale,5881.66,38.24,0,4.4
+710,2025-04-17,Men Casual,End of Reason Sale,3665.88,64.21,1,3.7
+711,2025-04-18,Men Casual,Big Fashion Festival,4404.38,38.47,0,4.1
+712,2025-04-18,Men Casual,End of Reason Sale,1568.47,27.38,0,4.5
+713,2025-04-18,Beauty,End of Reason Sale,1925.0,23.02,0,4.2
+714,2025-04-18,Kids Fashion,Big Fashion Festival,4086.46,66.84,0,3.2
+715,2025-04-18,Footwear,End of Reason Sale,4289.05,37.75,1,3.0
+716,2025-04-18,Women Ethnic,Weekend Sale,3255.26,45.05,0,3.4
+717,2025-04-19,Accessories,Regular Day,6212.23,41.5,1,4.9
+718,2025-04-19,Kids Fashion,Big Fashion Festival,5492.42,30.92,0,3.5
+719,2025-04-19,Women Ethnic,End of Reason Sale,3836.41,21.08,1,4.6
+720,2025-04-19,Women Ethnic,Regular Day,2444.41,48.14,0,3.0
+721,2025-04-19,Beauty,Weekend Sale,7439.62,60.87,1,3.6
+722,2025-04-19,Women Ethnic,Weekend Sale,2973.41,37.6,0,3.0
+723,2025-04-20,Kids Fashion,Weekend Sale,9198.85,80.94,1,4.1
+724,2025-04-20,Footwear,Big Fashion Festival,3174.51,12.07,1,4.6
+725,2025-04-21,Kids Fashion,Regular Day,6532.36,43.19,1,5.0
+726,2025-04-21,Footwear,Weekend Sale,6350.39,27.11,1,3.5
+727,2025-04-21,Men Casual,Weekend Sale,3442.91,45.92,1,2.5
+728,2025-04-21,Men Casual,Big Fashion Festival,5134.46,6.75,0,3.5
+729,2025-04-21,Women Ethnic,Weekend Sale,2185.41,49.45,1,4.2
+730,2025-04-21,Beauty,End of Reason Sale,8324.88,31.05,1,5.0
+731,2025-04-22,Accessories,Regular Day,8218.03,82.5,0,4.1
+732,2025-04-22,Accessories,Regular Day,5763.4,47.6,1,3.4
+733,2025-04-22,Kids Fashion,Big Fashion Festival,9198.85,57.37,1,2.8
+734,2025-04-23,Women Ethnic,Big Fashion Festival,4326.32,18.02,0,4.2
+735,2025-04-23,Women Ethnic,Weekend Sale,4550.34,44.57,0,3.6
+736,2025-04-23,Women Ethnic,Regular Day,4228.99,41.72,0,3.1
+737,2025-04-23,Men Casual,Big Fashion Festival,3320.28,30.19,0,2.0
+738,2025-04-23,Beauty,Regular Day,5336.56,32.69,1,3.1
+739,2025-04-23,Accessories,End of Reason Sale,4765.94,47.5,1,4.1
+740,2025-04-23,Beauty,Regular Day,4479.51,5.05,0,4.3
+741,2025-04-23,Kids Fashion,Regular Day,9198.85,49.03,0,3.6
+742,2025-04-24,Women Ethnic,Regular Day,3852.58,37.62,0,4.8
+743,2025-04-24,Footwear,Weekend Sale,3446.34,25.36,1,3.8
+744,2025-04-24,Accessories,Weekend Sale,4463.98,38.68,0,3.6
+745,2025-04-24,Kids Fashion,Big Fashion Festival,5527.41,41.96,1,4.1
+746,2025-04-24,Kids Fashion,Weekend Sale,7623.04,58.39,0,3.9
+747,2025-04-24,Women Ethnic,Big Fashion Festival,2410.89,39.0,1,4.1
+748,2025-04-24,Accessories,Weekend Sale,5089.4,37.25,0,3.4
+749,2025-04-24,Kids Fashion,End of Reason Sale,8809.05,82.5,1,4.3
+750,2025-04-24,Beauty,Regular Day,3469.7,31.68,0,4.7
+751,2025-04-24,Women Ethnic,Weekend Sale,4346.58,46.04,0,3.4
+752,2025-04-25,Women Ethnic,Regular Day,3238.38,26.17,1,4.2
+753,2025-04-25,Accessories,End of Reason Sale,5501.65,22.27,1,5.0
+754,2025-04-25,Men Casual,End of Reason Sale,6255.29,46.39,0,2.7
+755,2025-04-25,Women Ethnic,Regular Day,4117.75,37.72,0,3.5
+756,2025-04-25,Women Ethnic,Weekend Sale,5479.43,49.62,0,4.8
+757,2025-04-25,Women Ethnic,End of Reason Sale,2154.74,33.97,1,4.2
+758,2025-04-26,Accessories,Regular Day,5706.41,10.8,0,5.0
+759,2025-04-26,Accessories,Big Fashion Festival,3046.53,36.54,0,4.3
+760,2025-04-26,Men Casual,Regular Day,4911.73,37.63,0,3.4
+761,2025-04-26,Footwear,Weekend Sale,6313.28,61.3,0,4.4
+762,2025-04-26,Women Ethnic,End of Reason Sale,1660.52,30.38,0,2.2
+763,2025-04-27,Women Ethnic,Big Fashion Festival,3637.62,22.49,0,5.0
+764,2025-04-27,Accessories,End of Reason Sale,3213.15,38.66,1,4.2
+765,2025-04-27,Beauty,Regular Day,6492.12,44.66,0,3.8
+766,2025-04-27,Beauty,Big Fashion Festival,4816.3,45.64,1,3.6
+767,2025-04-27,Beauty,End of Reason Sale,8324.66,55.47,0,3.1
+768,2025-04-27,Women Ethnic,Big Fashion Festival,3102.2,14.94,0,3.7
+769,2025-04-27,Accessories,End of Reason Sale,5662.08,28.73,1,3.4
+770,2025-04-28,Women Ethnic,Weekend Sale,3681.24,41.12,0,3.8
+771,2025-04-28,Kids Fashion,Weekend Sale,8233.03,66.12,1,4.4
+772,2025-04-28,Accessories,Regular Day,7202.39,44.93,0,3.5
+773,2025-04-28,Kids Fashion,Big Fashion Festival,5311.69,29.18,1,3.3
+774,2025-04-28,Beauty,Weekend Sale,5273.92,42.21,1,4.4
+775,2025-04-28,Kids Fashion,Big Fashion Festival,5407.02,44.2,1,4.2
+776,2025-04-28,Women Ethnic,Weekend Sale,2893.48,73.59,0,3.6
+777,2025-04-29,Kids Fashion,End of Reason Sale,7133.97,44.52,0,2.5
+778,2025-04-29,Women Ethnic,End of Reason Sale,2801.1,11.94,0,3.3
+779,2025-04-29,Men Casual,Weekend Sale,2355.77,24.65,0,3.9
+780,2025-04-29,Kids Fashion,Regular Day,6450.15,41.64,0,3.3
+781,2025-04-29,Accessories,Regular Day,6943.3,12.2,0,3.6
+782,2025-04-30,Women Ethnic,Regular Day,3940.17,19.88,0,3.6
+783,2025-04-30,Women Ethnic,Weekend Sale,2777.56,38.21,0,4.0
+784,2025-04-30,Men Casual,Regular Day,4704.03,57.25,0,3.4
+785,2025-04-30,Beauty,Regular Day,3863.02,33.82,0,3.0
+786,2025-04-30,Footwear,End of Reason Sale,3746.55,12.37,0,4.1
+787,2025-04-30,Beauty,End of Reason Sale,4644.89,4.86,0,4.2
+788,2025-04-30,Kids Fashion,End of Reason Sale,2993.93,9.43,0,4.8
+789,2025-05-01,Kids Fashion,End of Reason Sale,2491.87,25.98,1,3.1
+790,2025-05-01,Accessories,Regular Day,4960.75,23.96,0,3.8
+791,2025-05-01,Men Casual,Big Fashion Festival,3101.94,40.95,0,3.0
+792,2025-05-01,Footwear,Big Fashion Festival,2808.46,43.42,1,3.8
+793,2025-05-01,Accessories,End of Reason Sale,8973.79,65.09,0,4.4
+794,2025-05-01,Accessories,End of Reason Sale,4878.56,51.73,1,4.5
+795,2025-05-02,Kids Fashion,End of Reason Sale,4924.22,34.83,0,4.4
+796,2025-05-02,Accessories,End of Reason Sale,6073.86,49.19,0,3.5
+797,2025-05-02,Kids Fashion,Big Fashion Festival,7415.96,32.93,0,2.7
+798,2025-05-02,Beauty,End of Reason Sale,3907.25,45.2,1,4.6
+799,2025-05-02,Beauty,Big Fashion Festival,5291.13,38.62,0,3.3
+800,2025-05-02,Women Ethnic,Big Fashion Festival,4910.82,59.96,1,3.9
+801,2025-05-03,Footwear,End of Reason Sale,7108.4,82.5,0,4.4
+802,2025-05-03,Women Ethnic,Big Fashion Festival,2251.19,33.99,0,4.0
+803,2025-05-03,Footwear,End of Reason Sale,9198.85,72.46,1,5.0
+804,2025-05-03,Kids Fashion,Regular Day,7860.1,24.77,0,3.6
+805,2025-05-04,Women Ethnic,End of Reason Sale,2908.23,27.13,0,4.6
+806,2025-05-04,Men Casual,End of Reason Sale,4676.28,36.6,0,2.7
+807,2025-05-04,Kids Fashion,End of Reason Sale,9198.85,8.87,0,5.0
+808,2025-05-04,Footwear,Big Fashion Festival,2732.02,7.96,0,3.4
+809,2025-05-04,Men Casual,End of Reason Sale,3061.61,63.88,0,3.9
+810,2025-05-05,Footwear,Weekend Sale,738.92,18.21,0,4.5
+811,2025-05-05,Men Casual,Regular Day,7697.34,58.77,0,4.2
+812,2025-05-05,Kids Fashion,Big Fashion Festival,4661.16,26.68,0,3.2
+813,2025-05-05,Women Ethnic,Weekend Sale,2934.37,40.86,0,3.2
+814,2025-05-05,Kids Fashion,Weekend Sale,8223.06,49.12,1,5.0
+815,2025-05-05,Accessories,Regular Day,5858.06,35.29,1,4.7
+816,2025-05-05,Kids Fashion,Weekend Sale,3054.83,63.54,1,4.2
+817,2025-05-05,Women Ethnic,Big Fashion Festival,3739.45,38.53,0,5.0
+818,2025-05-05,Kids Fashion,Regular Day,5947.84,50.87,1,4.7
+819,2025-05-05,Kids Fashion,Weekend Sale,6417.79,48.45,0,3.6
+820,2025-05-05,Women Ethnic,End of Reason Sale,3299.82,37.58,0,4.5
+821,2025-05-05,Footwear,Big Fashion Festival,219.45,0.0,0,3.1
+822,2025-05-06,Footwear,Regular Day,3841.38,52.94,0,5.0
+823,2025-05-06,Accessories,End of Reason Sale,3830.94,47.92,0,3.8
+824,2025-05-06,Men Casual,Weekend Sale,3889.69,55.27,0,3.5
+825,2025-05-06,Footwear,Regular Day,2818.32,47.38,1,3.4
+826,2025-05-06,Men Casual,Big Fashion Festival,3013.34,44.35,1,4.3
+827,2025-05-06,Men Casual,Big Fashion Festival,2922.38,53.22,0,3.9
+828,2025-05-07,Women Ethnic,Big Fashion Festival,2279.8,24.09,0,4.8
+829,2025-05-07,Kids Fashion,Regular Day,4854.58,51.34,1,3.7
+830,2025-05-07,Footwear,Weekend Sale,2528.28,46.86,1,3.9
+831,2025-05-07,Men Casual,Big Fashion Festival,2735.8,36.53,0,3.3
+832,2025-05-07,Accessories,Regular Day,7979.35,29.06,1,5.0
+833,2025-05-07,Kids Fashion,Big Fashion Festival,8137.13,33.35,1,3.2
+834,2025-05-08,Kids Fashion,Big Fashion Festival,9198.85,50.77,0,3.3
+835,2025-05-08,Footwear,Big Fashion Festival,3256.67,29.69,0,3.8
+836,2025-05-08,Women Ethnic,Weekend Sale,3672.74,39.0,0,4.8
+837,2025-05-09,Men Casual,Big Fashion Festival,4370.56,10.6,0,3.6
+838,2025-05-09,Kids Fashion,End of Reason Sale,5814.49,52.98,0,2.1
+839,2025-05-09,Kids Fashion,End of Reason Sale,8793.57,52.09,1,4.4
+840,2025-05-09,Beauty,Weekend Sale,7118.3,42.53,0,3.9
+841,2025-05-10,Kids Fashion,Weekend Sale,7884.31,31.09,0,2.7
+842,2025-05-10,Women Ethnic,Big Fashion Festival,4438.26,22.55,1,3.1
+843,2025-05-10,Accessories,Weekend Sale,5263.41,35.98,1,3.9
+844,2025-05-10,Women Ethnic,Big Fashion Festival,621.0,19.84,0,4.3
+845,2025-05-10,Women Ethnic,Regular Day,2325.67,37.77,0,5.0
+846,2025-05-10,Women Ethnic,Weekend Sale,2896.84,37.19,0,5.0
+847,2025-05-10,Accessories,Big Fashion Festival,6397.92,40.12,1,3.2
+848,2025-05-11,Women Ethnic,End of Reason Sale,3893.56,25.94,0,4.1
+849,2025-05-11,Men Casual,End of Reason Sale,6351.4,29.71,0,3.6
+850,2025-05-11,Beauty,Big Fashion Festival,9198.85,81.29,0,3.6
+851,2025-05-11,Women Ethnic,Regular Day,2752.14,33.35,1,4.3
+852,2025-05-11,Kids Fashion,Regular Day,5067.4,46.95,0,3.8
+853,2025-05-11,Kids Fashion,Weekend Sale,6181.04,51.68,1,5.0
+854,2025-05-11,Men Casual,Weekend Sale,1103.35,2.06,1,4.3
+855,2025-05-12,Footwear,End of Reason Sale,3194.05,20.44,0,4.1
+856,2025-05-12,Kids Fashion,End of Reason Sale,6129.7,37.46,0,2.7
+857,2025-05-12,Men Casual,Weekend Sale,4402.57,29.1,0,3.8
+858,2025-05-12,Women Ethnic,End of Reason Sale,2405.46,82.5,0,4.3
+859,2025-05-12,Beauty,Regular Day,3265.81,52.44,1,4.6
+860,2025-05-12,Women Ethnic,Big Fashion Festival,4160.39,25.09,0,4.1
+861,2025-05-12,Accessories,End of Reason Sale,5936.95,56.66,1,3.9
+862,2025-05-13,Women Ethnic,Big Fashion Festival,1842.36,32.13,1,4.6
+863,2025-05-13,Beauty,Big Fashion Festival,7785.98,33.05,0,4.7
+864,2025-05-13,Men Casual,End of Reason Sale,4734.01,41.9,0,4.0
+865,2025-05-13,Kids Fashion,End of Reason Sale,9198.85,45.98,1,4.0
+866,2025-05-13,Accessories,End of Reason Sale,6576.34,47.39,1,3.9
+867,2025-05-13,Footwear,End of Reason Sale,4369.31,34.84,1,4.2
+868,2025-05-13,Women Ethnic,Regular Day,2777.65,36.48,0,4.1
+869,2025-05-14,Accessories,Regular Day,5605.14,31.84,1,4.9
+870,2025-05-14,Women Ethnic,End of Reason Sale,2886.01,46.23,1,4.6
+871,2025-05-14,Beauty,Regular Day,5108.13,51.95,0,3.2
+872,2025-05-14,Beauty,Big Fashion Festival,1371.64,29.39,0,3.9
+873,2025-05-14,Accessories,Big Fashion Festival,3431.33,3.06,0,3.9
+874,2025-05-15,Women Ethnic,Weekend Sale,2808.49,57.5,0,4.2
+875,2025-05-15,Beauty,Big Fashion Festival,5245.96,59.77,0,3.5
+876,2025-05-15,Women Ethnic,Big Fashion Festival,4254.14,34.69,0,3.4
+877,2025-05-15,Kids Fashion,Big Fashion Festival,1384.21,22.39,0,4.8
+878,2025-05-15,Men Casual,Weekend Sale,3151.86,21.56,0,3.1
+879,2025-05-15,Women Ethnic,Regular Day,2863.09,24.08,1,3.2
+880,2025-05-15,Women Ethnic,Weekend Sale,2703.47,0.0,0,3.5
+881,2025-05-15,Women Ethnic,Big Fashion Festival,1771.01,35.45,1,4.2
+882,2025-05-16,Beauty,Big Fashion Festival,6110.31,14.47,1,4.2
+883,2025-05-16,Beauty,End of Reason Sale,3819.98,59.56,0,4.7
+884,2025-05-16,Men Casual,Regular Day,5313.38,29.91,1,4.3
+885,2025-05-16,Beauty,Weekend Sale,6156.86,33.9,0,3.9
+886,2025-05-16,Women Ethnic,Regular Day,3546.21,39.58,0,3.4
+887,2025-05-16,Accessories,Big Fashion Festival,4981.67,51.58,0,2.8
+888,2025-05-16,Women Ethnic,End of Reason Sale,4217.16,52.78,0,3.2
+889,2025-05-16,Beauty,Big Fashion Festival,7700.78,42.94,0,3.9
+890,2025-05-16,Women Ethnic,Big Fashion Festival,3525.37,1.39,0,4.6
+891,2025-05-16,Beauty,Weekend Sale,5537.98,4.23,0,3.7
+892,2025-05-16,Beauty,Big Fashion Festival,5635.91,16.68,0,5.0
+893,2025-05-16,Women Ethnic,Regular Day,3956.82,47.92,1,3.2
+894,2025-05-16,Men Casual,Big Fashion Festival,5345.16,51.48,0,3.7
+895,2025-05-17,Footwear,Big Fashion Festival,4791.83,25.94,0,4.7
+896,2025-05-17,Men Casual,Regular Day,2300.7,30.74,0,4.6
+897,2025-05-17,Women Ethnic,End of Reason Sale,4835.94,64.17,1,5.0
+898,2025-05-17,Men Casual,Big Fashion Festival,905.85,41.66,0,3.1
+899,2025-05-17,Beauty,Regular Day,4912.83,39.35,1,3.9
+900,2025-05-17,Kids Fashion,Regular Day,2829.33,13.17,1,5.0
+901,2025-05-17,Women Ethnic,Regular Day,1429.18,8.57,0,4.6
+902,2025-05-17,Accessories,Regular Day,5664.1,34.2,0,3.9
+903,2025-05-17,Accessories,Big Fashion Festival,4646.54,27.04,0,3.1
+904,2025-05-18,Accessories,Big Fashion Festival,6174.36,36.64,1,3.7
+905,2025-05-18,Kids Fashion,Regular Day,2484.15,23.26,0,4.0
+906,2025-05-18,Men Casual,Weekend Sale,4849.74,22.3,0,4.0
+907,2025-05-18,Men Casual,End of Reason Sale,4402.64,33.87,0,4.3
+908,2025-05-18,Women Ethnic,Weekend Sale,2930.48,36.34,0,4.4
+909,2025-05-18,Kids Fashion,Regular Day,3442.46,68.64,0,4.2
+910,2025-05-18,Accessories,End of Reason Sale,5595.81,65.52,0,3.4
+911,2025-05-19,Beauty,Regular Day,4146.21,23.28,1,3.0
+912,2025-05-19,Footwear,Weekend Sale,4146.09,40.71,0,4.1
+913,2025-05-19,Women Ethnic,End of Reason Sale,3676.31,31.55,0,4.6
+914,2025-05-19,Women Ethnic,Big Fashion Festival,2786.13,27.98,1,3.5
+915,2025-05-20,Kids Fashion,Regular Day,7653.45,0.0,1,4.4
+916,2025-05-20,Men Casual,Big Fashion Festival,5384.35,42.35,0,4.3
+917,2025-05-20,Women Ethnic,Weekend Sale,2107.13,22.88,0,3.0
+918,2025-05-20,Accessories,Big Fashion Festival,4846.61,52.32,1,5.0
+919,2025-05-20,Women Ethnic,Big Fashion Festival,1839.34,26.71,0,4.3
+920,2025-05-20,Women Ethnic,Regular Day,4677.69,59.19,1,4.0
+921,2025-05-20,Footwear,Regular Day,6415.62,55.85,1,4.6
+922,2025-05-20,Women Ethnic,Weekend Sale,2534.78,25.03,1,5.0
+923,2025-05-21,Men Casual,End of Reason Sale,2024.65,23.38,0,4.1
+924,2025-05-21,Footwear,Weekend Sale,7018.96,33.19,0,3.6
+925,2025-05-21,Footwear,End of Reason Sale,4371.21,33.43,0,4.2
+926,2025-05-21,Women Ethnic,Weekend Sale,3133.58,57.26,1,4.7
+927,2025-05-21,Men Casual,Regular Day,4381.16,64.48,0,3.3
+928,2025-05-22,Kids Fashion,Weekend Sale,7037.61,35.68,1,4.1
+929,2025-05-22,Women Ethnic,Big Fashion Festival,3572.85,44.27,1,3.6
+930,2025-05-22,Footwear,Big Fashion Festival,4489.76,57.39,0,3.9
+931,2025-05-22,Kids Fashion,Regular Day,8555.33,34.15,0,3.3
+932,2025-05-22,Footwear,Regular Day,4775.62,19.4,0,3.3
+933,2025-05-22,Kids Fashion,Weekend Sale,4959.45,24.64,1,4.0
+934,2025-05-23,Kids Fashion,Regular Day,5888.93,63.71,0,3.3
+935,2025-05-23,Kids Fashion,End of Reason Sale,6051.61,50.7,0,2.8
+936,2025-05-23,Accessories,End of Reason Sale,6570.39,58.64,0,4.4
+937,2025-05-23,Beauty,Regular Day,5241.36,42.43,0,3.2
+938,2025-05-23,Footwear,End of Reason Sale,3926.37,41.82,1,5.0
+939,2025-05-24,Women Ethnic,Big Fashion Festival,2601.51,46.41,0,4.3
+940,2025-05-24,Men Casual,End of Reason Sale,3974.51,43.83,1,4.0
+941,2025-05-24,Women Ethnic,End of Reason Sale,2803.19,62.44,0,4.3
+942,2025-05-24,Accessories,Weekend Sale,3477.28,46.33,0,5.0
+943,2025-05-24,Women Ethnic,End of Reason Sale,3603.11,55.16,0,3.3
+944,2025-05-24,Women Ethnic,Regular Day,3244.26,5.04,1,3.0
+945,2025-05-25,Beauty,End of Reason Sale,9198.85,32.45,0,3.9
+946,2025-05-25,Footwear,Big Fashion Festival,2653.37,27.26,1,4.4
+947,2025-05-25,Beauty,Weekend Sale,5153.51,45.77,0,3.2
+948,2025-05-25,Footwear,Weekend Sale,6643.25,47.67,0,3.3
+949,2025-05-25,Accessories,Weekend Sale,8948.02,82.5,1,4.0
+950,2025-05-25,Beauty,Regular Day,4775.17,47.09,1,4.6
+951,2025-05-25,Footwear,Regular Day,4931.89,43.45,1,3.6
+952,2025-05-25,Women Ethnic,Regular Day,3647.69,19.48,0,5.0
+953,2025-05-25,Men Casual,End of Reason Sale,4883.75,27.7,1,5.0
+954,2025-05-26,Beauty,Weekend Sale,5216.94,40.57,1,3.3
+955,2025-05-26,Kids Fashion,Big Fashion Festival,4293.81,29.89,1,4.3
+956,2025-05-26,Men Casual,Big Fashion Festival,6108.43,23.88,0,4.3
+957,2025-05-26,Men Casual,Big Fashion Festival,4701.6,38.46,0,4.2
+958,2025-05-26,Beauty,Big Fashion Festival,7692.98,82.5,0,4.0
+959,2025-05-26,Women Ethnic,Regular Day,4037.26,41.31,0,3.3
+960,2025-05-27,Kids Fashion,Regular Day,5667.1,43.23,0,2.8
+961,2025-05-27,Kids Fashion,Weekend Sale,6940.83,40.94,1,4.4
+962,2025-05-27,Women Ethnic,Weekend Sale,2892.79,30.37,0,3.7
+963,2025-05-27,Accessories,Regular Day,9198.85,21.7,0,3.7
+964,2025-05-27,Kids Fashion,End of Reason Sale,7807.2,32.07,1,3.3
+965,2025-05-27,Accessories,End of Reason Sale,6590.48,39.46,0,5.0
+966,2025-05-28,Accessories,Regular Day,6671.33,27.97,0,3.8
+967,2025-05-28,Kids Fashion,Regular Day,1866.02,15.12,1,3.2
+968,2025-05-28,Footwear,Regular Day,1218.03,29.53,0,4.1
+969,2025-05-28,Men Casual,End of Reason Sale,4563.54,47.75,0,2.8
+970,2025-05-28,Men Casual,Weekend Sale,4019.48,31.4,0,2.4
+971,2025-05-29,Beauty,End of Reason Sale,7197.24,27.16,1,5.0
+972,2025-05-29,Kids Fashion,Regular Day,7672.14,29.87,1,4.8
+973,2025-05-29,Women Ethnic,Regular Day,2261.01,39.21,0,3.9
+974,2025-05-29,Beauty,End of Reason Sale,7643.76,41.48,0,3.2
+975,2025-05-29,Footwear,End of Reason Sale,2222.76,36.12,0,3.8
+976,2025-05-30,Men Casual,Regular Day,3684.95,29.62,0,4.3
+977,2025-05-30,Accessories,Weekend Sale,6730.3,42.28,1,4.5
+978,2025-05-30,Men Casual,Big Fashion Festival,3518.19,25.04,0,4.0
+979,2025-05-30,Accessories,Big Fashion Festival,7110.77,50.27,0,4.3
+980,2025-05-30,Accessories,Regular Day,3545.33,24.76,0,4.2
+981,2025-05-30,Women Ethnic,Big Fashion Festival,2684.31,8.6,1,3.9
+982,2025-05-30,Beauty,Big Fashion Festival,2155.61,37.88,0,3.6
+983,2025-05-30,Beauty,End of Reason Sale,4853.26,49.51,1,4.7
+984,2025-05-31,Footwear,Regular Day,6668.47,18.67,0,4.5
+985,2025-05-31,Kids Fashion,Regular Day,6444.29,50.33,0,4.0
+986,2025-05-31,Kids Fashion,End of Reason Sale,6026.12,26.82,0,4.4
+987,2025-05-31,Kids Fashion,Big Fashion Festival,2950.45,48.91,0,3.1
+988,2025-06-01,Women Ethnic,Regular Day,3031.53,36.35,1,2.8
+989,2025-06-01,Accessories,Weekend Sale,4916.03,63.36,0,4.6
+990,2025-06-01,Men Casual,Weekend Sale,2197.64,0.92,0,2.4
+991,2025-06-01,Accessories,End of Reason Sale,5416.21,43.65,1,4.8
+992,2025-06-01,Women Ethnic,Regular Day,6114.63,22.05,0,2.7
+993,2025-06-01,Beauty,Regular Day,5398.76,66.57,0,3.2
+994,2025-06-02,Footwear,End of Reason Sale,2463.68,10.32,1,4.3
+995,2025-06-02,Women Ethnic,Big Fashion Festival,3127.9,35.39,1,4.6
+996,2025-06-02,Accessories,End of Reason Sale,7172.29,36.83,1,4.0
+997,2025-06-02,Women Ethnic,End of Reason Sale,5119.84,74.76,1,3.7
+998,2025-06-02,Women Ethnic,Regular Day,2165.93,56.99,0,3.6
+999,2025-06-02,Women Ethnic,Big Fashion Festival,2518.41,42.62,1,4.1
+1000,2025-06-02,Footwear,Big Fashion Festival,5463.14,17.88,0,3.1
+1001,2025-06-02,Accessories,End of Reason Sale,6962.6,49.9,0,3.5
+1002,2025-06-03,Footwear,End of Reason Sale,4452.04,19.32,0,4.4
+1003,2025-06-03,Women Ethnic,Regular Day,3752.43,23.92,0,3.6
+1004,2025-06-03,Men Casual,Weekend Sale,4735.83,48.59,0,2.9
+1005,2025-06-03,Accessories,End of Reason Sale,6655.04,44.21,0,3.2
+1006,2025-06-03,Beauty,Regular Day,3962.84,52.0,0,2.8
+1007,2025-06-03,Men Casual,Big Fashion Festival,3072.47,74.32,0,4.8
+1008,2025-06-03,Beauty,Regular Day,4901.47,51.35,0,3.9
+1009,2025-06-03,Accessories,Weekend Sale,5302.52,47.74,0,3.6
+1010,2025-06-04,Men Casual,Regular Day,3482.84,34.89,1,4.3
+1011,2025-06-04,Women Ethnic,Weekend Sale,4112.99,53.97,0,4.2
+1012,2025-06-04,Women Ethnic,End of Reason Sale,506.57,38.39,1,3.3
+1013,2025-06-04,Men Casual,Weekend Sale,3870.45,47.68,0,3.6
+1014,2025-06-05,Kids Fashion,End of Reason Sale,1248.65,18.23,0,4.8
+1015,2025-06-05,Men Casual,Big Fashion Festival,3724.9,72.84,0,4.3
+1016,2025-06-05,Footwear,End of Reason Sale,3076.79,56.53,0,5.0
+1017,2025-06-05,Kids Fashion,Big Fashion Festival,6681.21,21.09,1,4.6
+1018,2025-06-05,Kids Fashion,Weekend Sale,5429.2,32.27,0,2.9
+1019,2025-06-05,Kids Fashion,Weekend Sale,6697.99,12.99,0,4.5
+1020,2025-06-05,Men Casual,Big Fashion Festival,2167.11,39.09,0,4.4
+1021,2025-06-06,Women Ethnic,Big Fashion Festival,2127.25,26.91,0,2.3
+1022,2025-06-06,Accessories,Big Fashion Festival,6803.77,41.53,0,4.5
+1023,2025-06-06,Men Casual,End of Reason Sale,4646.29,38.52,1,3.7
+1024,2025-06-06,Kids Fashion,Weekend Sale,8029.98,37.73,1,4.5
+1025,2025-06-06,Accessories,Big Fashion Festival,5616.62,18.48,0,4.5
+1026,2025-06-06,Women Ethnic,Weekend Sale,4312.53,1.02,0,3.5
+1027,2025-06-06,Women Ethnic,Weekend Sale,2731.94,41.81,0,3.2
+1028,2025-06-06,Accessories,End of Reason Sale,8727.85,59.33,0,3.2
+1029,2025-06-06,Kids Fashion,Regular Day,7347.89,82.5,0,4.0
+1030,2025-06-07,Beauty,End of Reason Sale,4192.13,51.8,1,4.2
+1031,2025-06-07,Beauty,End of Reason Sale,4296.74,53.67,0,3.6
+1032,2025-06-07,Footwear,Big Fashion Festival,5700.09,26.53,1,3.9
+1033,2025-06-07,Accessories,Weekend Sale,7600.83,48.76,1,3.6
+1034,2025-06-07,Kids Fashion,Big Fashion Festival,1321.85,25.49,0,5.0
+1035,2025-06-07,Footwear,Big Fashion Festival,2607.73,28.94,0,2.9
+1036,2025-06-07,Men Casual,Big Fashion Festival,4324.11,35.41,0,4.6
+1037,2025-06-07,Accessories,End of Reason Sale,4026.33,20.81,0,3.6
+1038,2025-06-07,Women Ethnic,Weekend Sale,1800.95,4.22,0,4.8
+1039,2025-06-07,Men Casual,Big Fashion Festival,2438.72,15.08,1,4.8
+1040,2025-06-07,Footwear,Regular Day,3447.75,17.63,0,4.1
+1041,2025-06-07,Men Casual,End of Reason Sale,4911.23,41.1,0,3.0
+1042,2025-06-08,Women Ethnic,End of Reason Sale,4425.19,76.35,0,4.2
+1043,2025-06-08,Beauty,Big Fashion Festival,3600.9,65.64,1,3.7
+1044,2025-06-08,Accessories,End of Reason Sale,4376.68,54.57,1,3.8
+1045,2025-06-08,Women Ethnic,Regular Day,2867.79,35.19,1,4.2
+1046,2025-06-08,Footwear,End of Reason Sale,5293.13,45.37,0,3.6
+1047,2025-06-08,Beauty,End of Reason Sale,9198.85,59.73,0,4.5
+1048,2025-06-08,Men Casual,Big Fashion Festival,2141.0,45.02,0,3.7
+1049,2025-06-08,Men Casual,Big Fashion Festival,2483.53,27.79,0,4.6
+1050,2025-06-09,Women Ethnic,Big Fashion Festival,3492.53,18.26,0,3.0
+1051,2025-06-09,Women Ethnic,Weekend Sale,3498.48,40.91,0,4.4
+1052,2025-06-09,Accessories,Regular Day,9198.85,55.11,0,4.5
+1053,2025-06-09,Women Ethnic,Weekend Sale,3690.57,45.32,1,4.1
+1054,2025-06-09,Beauty,End of Reason Sale,6252.53,37.5,0,3.3
+1055,2025-06-09,Kids Fashion,Weekend Sale,7250.75,61.55,0,3.2
+1056,2025-06-09,Accessories,Regular Day,3187.67,32.91,0,3.1
+1057,2025-06-09,Beauty,Regular Day,4251.82,45.36,1,3.3
+1058,2025-06-09,Kids Fashion,Regular Day,5754.01,11.03,0,3.4
+1059,2025-06-09,Men Casual,Big Fashion Festival,4855.05,21.88,0,4.7
+1060,2025-06-10,Kids Fashion,Weekend Sale,4265.13,40.81,1,3.6
+1061,2025-06-10,Accessories,Weekend Sale,4721.61,53.67,1,3.9
+1062,2025-06-10,Accessories,Weekend Sale,5140.29,14.54,0,3.9
+1063,2025-06-10,Men Casual,Big Fashion Festival,2162.78,46.55,0,3.1
+1064,2025-06-10,Beauty,Regular Day,3394.38,27.96,0,4.1
+1065,2025-06-10,Beauty,End of Reason Sale,6869.21,50.05,0,4.1
+1066,2025-06-10,Beauty,End of Reason Sale,3947.75,21.97,0,4.0
+1067,2025-06-10,Beauty,Regular Day,9159.83,59.79,0,2.2
+1068,2025-06-10,Kids Fashion,Big Fashion Festival,6674.03,50.04,0,4.0
+1069,2025-06-10,Women Ethnic,End of Reason Sale,3443.78,67.71,0,3.6
+1070,2025-06-10,Footwear,Weekend Sale,3282.83,10.9,0,4.2
+1071,2025-06-11,Beauty,End of Reason Sale,3017.95,26.52,0,4.7
+1072,2025-06-11,Women Ethnic,Big Fashion Festival,427.63,10.44,0,3.2
+1073,2025-06-11,Men Casual,End of Reason Sale,2955.1,23.67,0,5.0
+1074,2025-06-11,Footwear,End of Reason Sale,4292.4,43.14,0,4.3
+1075,2025-06-11,Kids Fashion,Big Fashion Festival,3653.39,24.12,0,4.5
+1076,2025-06-12,Men Casual,Big Fashion Festival,3192.06,21.49,0,3.3
+1077,2025-06-12,Kids Fashion,Weekend Sale,8581.41,62.18,1,3.5
+1078,2025-06-12,Footwear,Regular Day,2174.69,6.3,1,4.4
+1079,2025-06-12,Beauty,Regular Day,4989.59,49.64,1,4.3
+1080,2025-06-12,Accessories,Weekend Sale,5089.41,62.55,0,2.9
+1081,2025-06-12,Accessories,Weekend Sale,4049.24,58.64,1,3.6
+1082,2025-06-12,Footwear,Regular Day,4207.26,29.63,0,4.3
+1083,2025-06-13,Accessories,Regular Day,4539.28,43.23,0,3.1
+1084,2025-06-13,Beauty,End of Reason Sale,1632.11,56.19,0,4.1
+1085,2025-06-13,Beauty,Regular Day,6511.89,42.95,0,3.2
+1086,2025-06-13,Footwear,Regular Day,3949.24,52.01,0,5.0
+1087,2025-06-13,Men Casual,End of Reason Sale,4827.23,41.88,0,3.4
+1088,2025-06-13,Women Ethnic,Weekend Sale,2253.5,37.67,0,4.0
+1089,2025-06-13,Accessories,End of Reason Sale,7328.16,35.32,0,3.4
+1090,2025-06-14,Women Ethnic,Regular Day,2613.43,17.11,0,3.1
+1091,2025-06-14,Women Ethnic,Regular Day,3467.62,44.98,0,4.0
+1092,2025-06-14,Footwear,Weekend Sale,3216.14,27.72,0,5.0
+1093,2025-06-14,Accessories,Big Fashion Festival,4307.76,56.9,0,4.4
+1094,2025-06-14,Women Ethnic,Regular Day,3030.21,33.77,0,4.9
+1095,2025-06-14,Women Ethnic,Big Fashion Festival,3668.62,22.84,0,3.1
+1096,2025-06-14,Accessories,Big Fashion Festival,1777.78,60.71,0,3.8
+1097,2025-06-14,Men Casual,End of Reason Sale,5088.78,46.25,0,4.5
+1098,2025-06-14,Kids Fashion,Big Fashion Festival,7163.73,50.36,0,4.2
+1099,2025-06-14,Accessories,Big Fashion Festival,5990.37,70.65,1,4.4
+1100,2025-06-15,Footwear,End of Reason Sale,4220.14,16.36,0,4.2
+1101,2025-06-15,Footwear,End of Reason Sale,3545.0,34.69,0,2.3
+1102,2025-06-15,Men Casual,Big Fashion Festival,6554.33,49.26,0,3.5
+1103,2025-06-15,Women Ethnic,Regular Day,5547.66,48.95,0,3.0
+1104,2025-06-16,Accessories,Regular Day,9111.12,64.0,1,4.4
+1105,2025-06-16,Footwear,Big Fashion Festival,3625.89,41.18,0,4.2
+1106,2025-06-16,Beauty,Regular Day,4564.69,26.37,1,4.6
+1107,2025-06-16,Footwear,Weekend Sale,4884.09,46.14,1,4.8
+1108,2025-06-16,Footwear,Weekend Sale,4061.75,6.75,0,3.8
+1109,2025-06-16,Accessories,Big Fashion Festival,2608.97,45.33,0,2.5
+1110,2025-06-16,Men Casual,Regular Day,3934.43,14.48,1,3.6
+1111,2025-06-16,Kids Fashion,Regular Day,9198.85,33.28,0,3.3
+1112,2025-06-17,Beauty,End of Reason Sale,3245.67,43.83,1,4.4
+1113,2025-06-17,Footwear,Weekend Sale,2450.6,13.06,0,4.2
+1114,2025-06-17,Footwear,Regular Day,6790.31,77.75,0,3.6
+1115,2025-06-17,Women Ethnic,Regular Day,1992.57,58.39,1,3.7
+1116,2025-06-17,Men Casual,Big Fashion Festival,3620.83,16.69,0,4.4
+1117,2025-06-18,Kids Fashion,End of Reason Sale,9198.85,59.01,1,3.4
+1118,2025-06-18,Kids Fashion,End of Reason Sale,6655.93,71.84,1,5.0
+1119,2025-06-18,Women Ethnic,Weekend Sale,1875.54,7.43,0,4.0
+1120,2025-06-18,Accessories,Big Fashion Festival,6688.95,36.33,1,3.7
+1121,2025-06-18,Men Casual,End of Reason Sale,2868.1,54.15,1,3.4
+1122,2025-06-18,Men Casual,Weekend Sale,1689.17,42.96,0,3.7
+1123,2025-06-18,Beauty,Weekend Sale,4278.12,46.06,0,4.7
+1124,2025-06-18,Footwear,End of Reason Sale,5245.72,37.28,0,3.8
+1125,2025-06-18,Footwear,End of Reason Sale,5333.65,31.13,0,2.6
+1126,2025-06-18,Women Ethnic,Weekend Sale,931.42,8.59,1,4.8
+1127,2025-06-18,Women Ethnic,Regular Day,1656.98,27.78,1,4.8
+1128,2025-06-19,Beauty,Big Fashion Festival,5073.55,17.74,1,3.7
+1129,2025-06-19,Men Casual,Big Fashion Festival,4104.89,48.04,0,3.8
+1130,2025-06-19,Women Ethnic,Regular Day,4932.91,65.29,0,3.4
+1131,2025-06-19,Women Ethnic,Regular Day,2627.14,27.18,0,4.8
+1132,2025-06-19,Women Ethnic,Big Fashion Festival,3496.26,20.24,1,3.5
+1133,2025-06-19,Accessories,Weekend Sale,2874.38,26.86,1,3.8
+1134,2025-06-20,Men Casual,End of Reason Sale,4356.87,27.66,0,4.5
+1135,2025-06-20,Kids Fashion,Weekend Sale,7899.55,44.9,0,4.8
+1136,2025-06-20,Kids Fashion,Weekend Sale,4832.01,65.43,0,4.8
+1137,2025-06-20,Accessories,End of Reason Sale,4921.03,63.34,1,3.8
+1138,2025-06-20,Kids Fashion,Regular Day,1148.47,32.89,0,3.7
+1139,2025-06-20,Beauty,Regular Day,7305.76,53.45,0,4.6
+1140,2025-06-20,Kids Fashion,Big Fashion Festival,8690.24,71.96,1,4.0
+1141,2025-06-21,Accessories,Regular Day,5258.14,2.69,0,3.1
+1142,2025-06-21,Men Casual,Weekend Sale,3835.8,16.19,0,4.8
+1143,2025-06-21,Men Casual,Weekend Sale,5245.39,63.76,0,4.3
+1144,2025-06-22,Kids Fashion,Regular Day,9198.85,28.49,0,3.9
+1145,2025-06-22,Footwear,Weekend Sale,3479.77,31.58,0,3.9
+1146,2025-06-22,Footwear,Big Fashion Festival,2466.36,35.32,1,2.7
+1147,2025-06-23,Women Ethnic,Big Fashion Festival,3368.91,44.75,1,2.6
+1148,2025-06-23,Beauty,Regular Day,7995.31,58.67,1,3.1
+1149,2025-06-23,Kids Fashion,Regular Day,3395.17,32.74,0,3.3
+1150,2025-06-23,Kids Fashion,End of Reason Sale,7321.06,53.56,0,2.4
+1151,2025-06-23,Accessories,Big Fashion Festival,5000.57,53.93,0,4.0
+1152,2025-06-24,Kids Fashion,Big Fashion Festival,4441.59,0.0,0,3.7
+1153,2025-06-24,Women Ethnic,End of Reason Sale,3994.44,25.91,0,3.7
+1154,2025-06-24,Women Ethnic,Big Fashion Festival,3394.94,33.53,0,3.9
+1155,2025-06-24,Footwear,Regular Day,5192.25,43.77,1,5.0
+1156,2025-06-24,Women Ethnic,Weekend Sale,1170.38,15.92,1,4.3
+1157,2025-06-24,Kids Fashion,Big Fashion Festival,8877.73,19.38,0,2.5
+1158,2025-06-24,Men Casual,Regular Day,3773.24,36.42,0,4.6
+1159,2025-06-24,Accessories,End of Reason Sale,6730.21,57.91,0,3.6
+1160,2025-06-24,Women Ethnic,End of Reason Sale,3977.83,39.59,0,4.1
+1161,2025-06-24,Women Ethnic,Regular Day,2613.41,38.16,0,4.2
+1162,2025-06-25,Kids Fashion,Big Fashion Festival,9198.85,33.49,0,3.5
+1163,2025-06-25,Beauty,Regular Day,2170.69,33.43,0,3.6
+1164,2025-06-25,Beauty,Big Fashion Festival,4916.49,61.75,0,3.3
+1165,2025-06-25,Women Ethnic,Weekend Sale,3503.67,44.8,0,3.6
+1166,2025-06-25,Beauty,End of Reason Sale,5046.31,32.74,0,4.1
+1167,2025-06-25,Kids Fashion,Weekend Sale,7864.07,56.65,0,4.3
+1168,2025-06-25,Beauty,Weekend Sale,4618.47,38.59,0,3.2
+1169,2025-06-26,Women Ethnic,Big Fashion Festival,3463.73,31.57,0,4.4
+1170,2025-06-26,Men Casual,Regular Day,2799.95,40.64,0,5.0
+1171,2025-06-26,Beauty,Weekend Sale,4832.66,67.04,0,4.4
+1172,2025-06-26,Footwear,Big Fashion Festival,2687.6,15.19,0,3.2
+1173,2025-06-26,Men Casual,Regular Day,3289.06,18.3,0,3.9
+1174,2025-06-26,Accessories,Weekend Sale,8150.77,33.73,0,4.0
+1175,2025-06-26,Men Casual,Big Fashion Festival,4872.5,16.73,0,4.0
+1176,2025-06-27,Accessories,Weekend Sale,8087.48,57.72,0,3.3
+1177,2025-06-27,Kids Fashion,End of Reason Sale,4970.24,25.31,1,4.5
+1178,2025-06-27,Accessories,Regular Day,5817.0,34.12,1,3.6
+1179,2025-06-27,Footwear,Weekend Sale,5036.84,32.87,0,4.8
+1180,2025-06-27,Accessories,Weekend Sale,7712.66,48.75,0,3.8
+1181,2025-06-27,Beauty,Weekend Sale,6496.08,25.39,1,4.3
+1182,2025-06-27,Women Ethnic,Regular Day,4361.23,29.22,0,3.4
+1183,2025-06-28,Footwear,Big Fashion Festival,6539.23,67.65,0,3.7
+1184,2025-06-28,Beauty,Regular Day,3053.32,40.02,0,3.7
+1185,2025-06-28,Beauty,Big Fashion Festival,4725.79,32.17,1,4.0
+1186,2025-06-28,Beauty,Weekend Sale,4599.2,37.3,1,5.0
+1187,2025-06-28,Women Ethnic,Weekend Sale,2108.23,50.26,0,4.3
+1188,2025-06-28,Beauty,End of Reason Sale,4981.99,22.74,0,2.4
+1189,2025-06-28,Beauty,End of Reason Sale,6887.97,55.63,0,2.7
+1190,2025-06-28,Kids Fashion,Weekend Sale,8502.5,61.28,0,3.9
+1191,2025-06-28,Beauty,Regular Day,5496.64,56.03,1,4.4
+1192,2025-06-28,Beauty,Weekend Sale,6076.74,35.95,1,3.0
+1193,2025-06-29,Women Ethnic,Big Fashion Festival,3770.73,33.2,0,4.6
+1194,2025-06-29,Kids Fashion,Regular Day,5505.94,2.57,0,3.5
+1195,2025-06-29,Accessories,End of Reason Sale,7578.89,59.52,0,5.0
+1196,2025-06-29,Beauty,End of Reason Sale,7315.44,53.44,1,3.5
+1197,2025-06-29,Footwear,Regular Day,4526.58,34.89,0,4.0
+1198,2025-06-29,Kids Fashion,Big Fashion Festival,5181.75,21.01,1,3.7
+1199,2025-06-29,Accessories,Big Fashion Festival,5392.72,48.8,0,3.7
+1200,2025-06-29,Kids Fashion,Regular Day,9198.85,77.5,0,4.7
+1201,2025-06-30,Kids Fashion,Weekend Sale,7719.25,79.96,1,4.5
+1202,2025-06-30,Kids Fashion,Big Fashion Festival,8643.95,44.16,0,3.3
+1203,2025-06-30,Women Ethnic,Regular Day,4795.72,38.51,0,4.3
+1204,2025-06-30,Kids Fashion,Big Fashion Festival,7183.42,29.46,1,3.3
+1205,2025-06-30,Men Casual,End of Reason Sale,4410.07,28.57,0,3.6
+1206,2025-06-30,Beauty,Regular Day,5377.26,15.31,1,3.6
+1207,2025-07-01,Kids Fashion,Big Fashion Festival,3286.96,63.31,1,3.3
+1208,2025-07-01,Women Ethnic,Regular Day,2709.63,24.84,1,3.2
+1209,2025-07-01,Men Casual,End of Reason Sale,6133.76,39.45,0,3.5
+1210,2025-07-01,Accessories,Big Fashion Festival,9198.85,65.96,0,4.2
+1211,2025-07-01,Women Ethnic,End of Reason Sale,1455.21,28.67,0,4.0
+1212,2025-07-01,Women Ethnic,Regular Day,3459.78,55.56,1,4.1
+1213,2025-07-01,Kids Fashion,Big Fashion Festival,7362.23,41.73,0,3.8
+1214,2025-07-01,Footwear,Weekend Sale,3995.71,49.19,1,5.0
+1215,2025-07-01,Accessories,Big Fashion Festival,6808.56,36.1,0,4.4
+1216,2025-07-01,Men Casual,Weekend Sale,4405.11,46.2,1,3.4
+1217,2025-07-01,Accessories,End of Reason Sale,8408.85,58.35,0,3.9
+1218,2025-07-01,Beauty,Big Fashion Festival,9198.85,18.2,1,3.8
+1219,2025-07-01,Men Casual,Weekend Sale,2697.49,26.08,0,4.4
+1220,2025-07-02,Footwear,Weekend Sale,3301.14,53.8,0,3.4
+1221,2025-07-02,Men Casual,Regular Day,4062.71,37.86,0,4.4
+1222,2025-07-02,Beauty,End of Reason Sale,3890.9,14.96,0,4.9
+1223,2025-07-02,Kids Fashion,Weekend Sale,6157.5,38.32,1,5.0
+1224,2025-07-03,Footwear,End of Reason Sale,3737.1,44.03,0,4.8
+1225,2025-07-03,Accessories,Big Fashion Festival,5176.82,37.31,1,4.3
+1226,2025-07-03,Women Ethnic,Big Fashion Festival,3173.91,9.8,0,3.6
+1227,2025-07-03,Accessories,End of Reason Sale,5565.66,21.07,1,4.8
+1228,2025-07-03,Beauty,Weekend Sale,3528.85,24.88,1,3.8
+1229,2025-07-03,Beauty,Weekend Sale,4484.17,13.8,0,3.8
+1230,2025-07-03,Men Casual,Big Fashion Festival,6519.58,76.43,0,4.3
+1231,2025-07-04,Kids Fashion,Weekend Sale,4326.69,28.38,0,2.4
+1232,2025-07-04,Women Ethnic,Big Fashion Festival,2190.77,72.31,1,3.9
+1233,2025-07-04,Footwear,Regular Day,6015.16,33.3,0,3.6
+1234,2025-07-04,Kids Fashion,Regular Day,7272.58,25.9,0,3.3
+1235,2025-07-04,Men Casual,Regular Day,2418.65,0.0,1,2.0
+1236,2025-07-05,Men Casual,End of Reason Sale,5117.94,41.66,1,4.8
+1237,2025-07-05,Footwear,Weekend Sale,5754.34,30.2,0,3.6
+1238,2025-07-05,Kids Fashion,Big Fashion Festival,5704.01,43.3,0,4.1
+1239,2025-07-06,Kids Fashion,Regular Day,8227.5,57.57,1,4.2
+1240,2025-07-06,Beauty,End of Reason Sale,4664.51,38.15,0,3.5
+1241,2025-07-06,Footwear,Regular Day,2813.66,28.53,1,3.7
+1242,2025-07-06,Accessories,End of Reason Sale,4870.41,58.18,0,4.8
+1243,2025-07-06,Men Casual,End of Reason Sale,3722.2,62.02,0,3.8
+1244,2025-07-06,Accessories,Regular Day,7020.4,58.14,1,4.0
+1245,2025-07-06,Women Ethnic,End of Reason Sale,4698.11,33.85,1,4.9
+1246,2025-07-07,Men Casual,Regular Day,4680.9,26.68,0,4.1
+1247,2025-07-07,Women Ethnic,Big Fashion Festival,2599.83,56.81,0,3.3
+1248,2025-07-07,Accessories,Big Fashion Festival,8182.61,26.73,0,4.8
+1249,2025-07-07,Accessories,Big Fashion Festival,4604.11,62.0,0,3.9
+1250,2025-07-07,Men Casual,Regular Day,2521.14,36.56,0,3.2
+1251,2025-07-07,Men Casual,Big Fashion Festival,6519.18,34.66,1,4.4
+1252,2025-07-08,Women Ethnic,Weekend Sale,2839.94,40.56,1,4.1
+1253,2025-07-08,Beauty,Regular Day,5180.31,37.28,1,4.6
+1254,2025-07-08,Women Ethnic,Weekend Sale,883.85,11.31,1,3.6
+1255,2025-07-08,Women Ethnic,Regular Day,1609.16,5.15,0,5.0
+1256,2025-07-08,Accessories,Weekend Sale,7529.79,52.09,0,4.0
+1257,2025-07-08,Accessories,Regular Day,5210.61,47.97,1,3.5
+1258,2025-07-08,Kids Fashion,Regular Day,4752.64,39.17,0,4.7
+1259,2025-07-09,Kids Fashion,Big Fashion Festival,8175.21,46.94,0,4.6
+1260,2025-07-09,Kids Fashion,Regular Day,8050.67,49.1,0,3.3
+1261,2025-07-09,Kids Fashion,Weekend Sale,9198.85,62.12,1,4.0
+1262,2025-07-09,Accessories,End of Reason Sale,6713.25,29.81,0,2.7
+1263,2025-07-09,Men Casual,Regular Day,2409.41,39.9,0,3.6
+1264,2025-07-09,Accessories,End of Reason Sale,6032.68,44.53,0,4.0
+1265,2025-07-09,Beauty,Weekend Sale,5215.45,37.77,1,4.2
+1266,2025-07-09,Beauty,Regular Day,2639.21,46.05,1,4.9
+1267,2025-07-09,Women Ethnic,Regular Day,3654.31,43.3,1,3.3
+1268,2025-07-10,Women Ethnic,Regular Day,977.98,35.91,0,3.9
+1269,2025-07-10,Kids Fashion,End of Reason Sale,6170.9,61.72,0,4.6
+1270,2025-07-11,Kids Fashion,Regular Day,7492.64,52.6,0,4.6
+1271,2025-07-11,Accessories,Regular Day,5044.09,49.75,0,4.7
+1272,2025-07-11,Women Ethnic,Regular Day,3431.52,21.2,0,4.7
+1273,2025-07-11,Footwear,Regular Day,4904.79,62.46,0,4.5
+1274,2025-07-12,Men Casual,Weekend Sale,4621.91,43.67,0,3.9
+1275,2025-07-12,Men Casual,End of Reason Sale,5085.97,57.3,1,4.5
+1276,2025-07-12,Footwear,Regular Day,4473.75,27.2,1,3.4
+1277,2025-07-12,Kids Fashion,End of Reason Sale,6691.18,14.6,0,3.8
+1278,2025-07-12,Footwear,Weekend Sale,5244.16,35.29,0,4.6
+1279,2025-07-12,Accessories,Regular Day,6453.48,43.94,0,5.0
+1280,2025-07-13,Men Casual,Weekend Sale,3815.09,36.95,0,4.4
+1281,2025-07-13,Accessories,Weekend Sale,3907.46,49.92,0,3.4
+1282,2025-07-13,Accessories,Regular Day,4847.63,55.7,1,4.8
+1283,2025-07-13,Beauty,End of Reason Sale,4437.21,30.51,0,3.3
+1284,2025-07-13,Women Ethnic,Weekend Sale,3648.6,56.19,0,4.2
+1285,2025-07-13,Beauty,Big Fashion Festival,3589.14,34.04,0,4.0
+1286,2025-07-13,Kids Fashion,Regular Day,5367.86,43.02,1,4.3
+1287,2025-07-14,Footwear,Big Fashion Festival,4980.14,20.36,0,4.1
+1288,2025-07-14,Beauty,End of Reason Sale,4410.81,51.01,1,4.4
+1289,2025-07-15,Women Ethnic,Regular Day,2544.22,6.66,0,3.7
+1290,2025-07-15,Men Casual,Big Fashion Festival,3038.58,6.88,1,5.0
+1291,2025-07-15,Women Ethnic,End of Reason Sale,2819.58,20.38,0,5.0
+1292,2025-07-15,Kids Fashion,End of Reason Sale,8804.94,63.72,1,5.0
+1293,2025-07-15,Beauty,Weekend Sale,6591.35,21.95,0,4.8
+1294,2025-07-15,Footwear,Weekend Sale,4566.84,27.08,0,4.3
+1295,2025-07-16,Women Ethnic,Regular Day,3422.51,44.94,0,3.8
+1296,2025-07-16,Men Casual,Weekend Sale,4245.67,24.69,0,4.1
+1297,2025-07-16,Footwear,Regular Day,6809.05,68.81,0,4.1
+1298,2025-07-16,Kids Fashion,Regular Day,5980.12,40.34,0,3.6
+1299,2025-07-16,Accessories,Big Fashion Festival,5656.98,39.78,1,4.2
+1300,2025-07-16,Kids Fashion,Regular Day,5595.2,44.91,1,3.6
+1301,2025-07-16,Women Ethnic,Big Fashion Festival,2537.63,38.18,1,2.9
+1302,2025-07-16,Accessories,Big Fashion Festival,5382.69,26.8,1,4.0
+1303,2025-07-16,Accessories,Weekend Sale,8244.51,68.51,0,3.0
+1304,2025-07-17,Women Ethnic,Weekend Sale,5235.67,40.4,1,3.5
+1305,2025-07-17,Women Ethnic,Big Fashion Festival,3889.65,60.07,1,4.1
+1306,2025-07-17,Women Ethnic,Weekend Sale,3279.73,26.02,0,5.0
+1307,2025-07-17,Footwear,Big Fashion Festival,4275.58,26.23,0,4.3
+1308,2025-07-18,Kids Fashion,End of Reason Sale,2328.79,2.3,0,4.7
+1309,2025-07-18,Women Ethnic,Weekend Sale,1400.04,25.78,0,4.2
+1310,2025-07-18,Beauty,Big Fashion Festival,4479.28,23.07,0,3.3
+1311,2025-07-18,Women Ethnic,Weekend Sale,1810.55,38.04,0,4.2
+1312,2025-07-18,Women Ethnic,Weekend Sale,4059.57,34.61,0,4.5
+1313,2025-07-19,Women Ethnic,Weekend Sale,3502.25,44.08,1,3.8
+1314,2025-07-19,Men Casual,Regular Day,5691.69,43.35,1,4.2
+1315,2025-07-19,Footwear,Weekend Sale,7751.46,43.97,1,3.8
+1316,2025-07-19,Men Casual,Regular Day,4042.61,28.41,0,3.3
+1317,2025-07-19,Beauty,End of Reason Sale,3755.52,32.15,0,3.1
+1318,2025-07-20,Men Casual,End of Reason Sale,4251.8,37.32,0,4.0
+1319,2025-07-20,Footwear,Big Fashion Festival,4139.6,51.84,1,3.6
+1320,2025-07-20,Accessories,End of Reason Sale,4931.52,43.64,0,3.6
+1321,2025-07-20,Women Ethnic,Regular Day,5211.51,25.92,0,4.3
+1322,2025-07-20,Men Casual,Big Fashion Festival,3995.29,20.42,1,4.8
+1323,2025-07-20,Women Ethnic,Weekend Sale,3592.16,10.16,0,2.9
+1324,2025-07-20,Footwear,Regular Day,5738.55,37.43,1,4.3
+1325,2025-07-20,Kids Fashion,Regular Day,5080.75,30.56,1,4.3
+1326,2025-07-21,Men Casual,Regular Day,3799.42,47.77,1,4.2
+1327,2025-07-21,Men Casual,Weekend Sale,6148.74,56.71,0,3.0
+1328,2025-07-21,Kids Fashion,Big Fashion Festival,8295.06,33.38,1,4.1
+1329,2025-07-21,Footwear,Weekend Sale,1059.39,28.19,0,5.0
+1330,2025-07-21,Women Ethnic,End of Reason Sale,2848.7,18.52,0,4.2
+1331,2025-07-21,Footwear,Weekend Sale,2757.66,30.88,0,3.7
+1332,2025-07-21,Accessories,Regular Day,7460.13,58.93,1,4.4
+1333,2025-07-21,Accessories,End of Reason Sale,3909.39,31.91,1,3.0
+1334,2025-07-22,Kids Fashion,End of Reason Sale,6690.91,64.07,1,4.6
+1335,2025-07-22,Women Ethnic,Regular Day,2293.74,10.78,0,3.3
+1336,2025-07-22,Women Ethnic,Big Fashion Festival,963.04,0.0,0,4.0
+1337,2025-07-22,Accessories,Weekend Sale,5653.31,68.78,0,4.0
+1338,2025-07-22,Women Ethnic,End of Reason Sale,5184.19,46.07,1,4.9
+1339,2025-07-22,Footwear,Weekend Sale,3528.52,58.66,1,5.0
+1340,2025-07-22,Kids Fashion,Weekend Sale,6091.0,57.95,1,5.0
+1341,2025-07-23,Women Ethnic,Weekend Sale,3465.29,49.63,1,3.8
+1342,2025-07-23,Accessories,Regular Day,3957.85,44.24,0,3.9
+1343,2025-07-23,Accessories,Regular Day,6374.01,48.77,0,5.0
+1344,2025-07-23,Footwear,Weekend Sale,3895.81,50.8,0,5.0
+1345,2025-07-24,Women Ethnic,Weekend Sale,4774.5,53.15,0,4.2
+1346,2025-07-24,Women Ethnic,End of Reason Sale,2089.38,27.76,0,4.0
+1347,2025-07-24,Women Ethnic,End of Reason Sale,3063.55,26.26,1,4.5
+1348,2025-07-24,Women Ethnic,Regular Day,4774.18,48.36,0,4.6
+1349,2025-07-24,Women Ethnic,Weekend Sale,2913.89,10.86,0,4.2
+1350,2025-07-24,Women Ethnic,Big Fashion Festival,5956.02,51.7,1,3.8
+1351,2025-07-25,Accessories,End of Reason Sale,5488.57,60.02,1,3.9
+1352,2025-07-25,Footwear,Weekend Sale,4725.08,53.08,0,3.3
+1353,2025-07-25,Women Ethnic,Regular Day,5385.13,23.06,0,3.2
+1354,2025-07-25,Beauty,Regular Day,6371.55,56.67,0,3.3
+1355,2025-07-25,Beauty,End of Reason Sale,2897.12,25.57,1,3.4
+1356,2025-07-25,Kids Fashion,Weekend Sale,5389.96,0.0,0,3.6
+1357,2025-07-25,Women Ethnic,End of Reason Sale,4110.71,38.42,0,3.7
+1358,2025-07-25,Men Casual,Weekend Sale,5393.17,37.61,0,4.5
+1359,2025-07-25,Accessories,End of Reason Sale,6426.7,42.16,0,3.7
+1360,2025-07-25,Beauty,Big Fashion Festival,5075.72,20.38,0,3.3
+1361,2025-07-25,Women Ethnic,Weekend Sale,3315.47,23.23,0,3.6
+1362,2025-07-25,Women Ethnic,Weekend Sale,3814.61,7.1,0,4.6
+1363,2025-07-25,Women Ethnic,Regular Day,3870.71,27.84,0,4.6
+1364,2025-07-26,Kids Fashion,End of Reason Sale,2819.27,36.66,0,3.3
+1365,2025-07-26,Women Ethnic,Big Fashion Festival,2020.02,42.44,0,4.2
+1366,2025-07-26,Men Casual,Regular Day,2456.6,50.28,1,3.6
+1367,2025-07-26,Accessories,Regular Day,5585.7,21.07,0,4.2
+1368,2025-07-26,Women Ethnic,End of Reason Sale,4449.21,32.9,0,4.7
+1369,2025-07-26,Men Casual,End of Reason Sale,3944.42,48.23,0,4.1
+1370,2025-07-26,Women Ethnic,Weekend Sale,1970.38,37.14,0,3.5
+1371,2025-07-26,Accessories,Regular Day,6097.02,38.32,0,3.7
+1372,2025-07-27,Footwear,Weekend Sale,2432.94,30.35,0,4.9
+1373,2025-07-27,Accessories,End of Reason Sale,6653.63,30.2,0,3.8
+1374,2025-07-27,Men Casual,Big Fashion Festival,2248.65,1.15,0,4.0
+1375,2025-07-27,Accessories,End of Reason Sale,4233.33,54.11,0,4.2
+1376,2025-07-27,Men Casual,End of Reason Sale,1334.23,19.87,0,4.2
+1377,2025-07-27,Beauty,End of Reason Sale,6722.55,62.25,1,4.5
+1378,2025-07-27,Kids Fashion,Regular Day,9198.85,42.4,0,2.4
+1379,2025-07-27,Beauty,End of Reason Sale,1363.44,26.09,0,3.3
+1380,2025-07-28,Men Casual,Regular Day,4865.16,31.06,0,4.6
+1381,2025-07-28,Beauty,End of Reason Sale,4479.89,40.45,0,2.9
+1382,2025-07-28,Beauty,End of Reason Sale,4890.05,29.64,0,4.4
+1383,2025-07-28,Women Ethnic,Weekend Sale,1603.33,20.4,0,3.3
+1384,2025-07-28,Women Ethnic,End of Reason Sale,4894.27,12.24,0,4.5
+1385,2025-07-29,Men Casual,Weekend Sale,4953.85,53.78,0,2.1
+1386,2025-07-29,Men Casual,Big Fashion Festival,2943.56,31.41,0,4.4
+1387,2025-07-29,Beauty,Weekend Sale,1612.87,28.33,0,4.0
+1388,2025-07-29,Accessories,Regular Day,8047.17,32.52,0,4.8
+1389,2025-07-29,Beauty,Big Fashion Festival,8225.71,44.16,0,4.5
+1390,2025-07-29,Women Ethnic,Weekend Sale,2754.36,14.28,0,3.5
+1391,2025-07-29,Accessories,Big Fashion Festival,3768.68,64.03,0,3.9
+1392,2025-07-29,Footwear,Regular Day,4228.02,40.72,1,4.0
+1393,2025-07-30,Footwear,End of Reason Sale,4182.71,29.03,0,4.4
+1394,2025-07-30,Accessories,Weekend Sale,7175.08,14.94,0,4.7
+1395,2025-07-30,Accessories,Big Fashion Festival,6754.21,55.63,0,4.7
+1396,2025-07-30,Beauty,Big Fashion Festival,4100.71,54.37,0,4.2
+1397,2025-07-31,Women Ethnic,Regular Day,4557.34,78.61,0,4.2
+1398,2025-07-31,Men Casual,Weekend Sale,1695.17,37.37,0,4.0
+1399,2025-07-31,Accessories,Big Fashion Festival,6563.46,49.47,1,3.6
+1400,2025-07-31,Men Casual,Weekend Sale,3225.0,26.21,0,3.8
+1401,2025-07-31,Men Casual,End of Reason Sale,2527.16,26.37,0,3.9
+1402,2025-07-31,Kids Fashion,Weekend Sale,7541.06,43.24,0,4.5
+1403,2025-07-31,Women Ethnic,Weekend Sale,2551.48,43.89,0,3.3
+1404,2025-08-01,Men Casual,Big Fashion Festival,3400.31,29.71,0,3.6
+1405,2025-08-01,Kids Fashion,Big Fashion Festival,5798.49,33.61,1,3.6
+1406,2025-08-01,Women Ethnic,Weekend Sale,1572.43,40.09,1,4.1
+1407,2025-08-02,Kids Fashion,Weekend Sale,5251.59,40.31,0,3.3
+1408,2025-08-02,Accessories,End of Reason Sale,7543.19,71.89,0,4.9
+1409,2025-08-02,Kids Fashion,Weekend Sale,6027.16,45.92,0,4.1
+1410,2025-08-02,Beauty,Weekend Sale,1694.26,13.43,0,4.1
+1411,2025-08-02,Men Casual,End of Reason Sale,4318.77,26.62,0,4.1
+1412,2025-08-02,Women Ethnic,End of Reason Sale,2889.21,13.3,0,4.1
+1413,2025-08-03,Kids Fashion,Weekend Sale,6320.42,46.21,0,3.9
+1414,2025-08-03,Beauty,Big Fashion Festival,3044.44,55.98,1,4.9
+1415,2025-08-03,Women Ethnic,Regular Day,1778.94,16.88,0,3.7
+1416,2025-08-03,Men Casual,Big Fashion Festival,2366.28,13.99,1,3.7
+1417,2025-08-04,Kids Fashion,End of Reason Sale,4517.73,49.88,0,4.6
+1418,2025-08-04,Kids Fashion,Weekend Sale,3157.15,10.71,0,5.0
+1419,2025-08-04,Beauty,Big Fashion Festival,2477.03,28.56,1,5.0
+1420,2025-08-04,Footwear,End of Reason Sale,6556.86,71.14,0,4.3
+1421,2025-08-04,Women Ethnic,Regular Day,2200.22,9.23,0,4.1
+1422,2025-08-04,Men Casual,Weekend Sale,3883.66,63.08,0,3.1
+1423,2025-08-04,Women Ethnic,Regular Day,3779.94,29.62,0,2.7
+1424,2025-08-04,Kids Fashion,Big Fashion Festival,8002.72,56.56,1,3.6
+1425,2025-08-04,Accessories,End of Reason Sale,6044.64,2.8,0,4.0
+1426,2025-08-04,Beauty,Regular Day,5579.37,43.13,0,4.6
+1427,2025-08-05,Footwear,Weekend Sale,6005.58,14.7,1,4.9
+1428,2025-08-05,Accessories,End of Reason Sale,7270.11,59.77,0,3.1
+1429,2025-08-05,Footwear,End of Reason Sale,2419.56,33.0,1,4.5
+1430,2025-08-05,Men Casual,Weekend Sale,5183.01,30.13,0,4.2
+1431,2025-08-05,Women Ethnic,Regular Day,3637.17,34.76,1,3.7
+1432,2025-08-05,Beauty,Big Fashion Festival,8169.69,60.72,0,3.9
+1433,2025-08-05,Beauty,Big Fashion Festival,3560.1,56.06,1,4.6
+1434,2025-08-05,Men Casual,Big Fashion Festival,3033.95,53.15,0,3.5
+1435,2025-08-05,Footwear,Big Fashion Festival,6016.51,33.03,0,4.3
+1436,2025-08-05,Women Ethnic,Weekend Sale,3391.41,32.8,1,3.7
+1437,2025-08-05,Beauty,Weekend Sale,5816.27,25.44,0,2.9
+1438,2025-08-05,Kids Fashion,Weekend Sale,5349.09,52.9,0,3.8
+1439,2025-08-05,Kids Fashion,End of Reason Sale,7461.91,74.34,1,4.7
+1440,2025-08-05,Women Ethnic,Weekend Sale,3620.9,1.24,0,3.8
+1441,2025-08-05,Footwear,Regular Day,7574.21,82.5,1,3.9
+1442,2025-08-05,Kids Fashion,Weekend Sale,2095.77,19.42,1,3.8
+1443,2025-08-06,Kids Fashion,Weekend Sale,1951.07,38.62,0,4.3
+1444,2025-08-06,Beauty,Weekend Sale,6134.27,45.43,1,3.9
+1445,2025-08-06,Beauty,Weekend Sale,5631.02,46.41,0,4.7
+1446,2025-08-06,Men Casual,End of Reason Sale,3589.67,66.1,0,3.4
+1447,2025-08-06,Women Ethnic,End of Reason Sale,3190.01,14.86,1,4.4
+1448,2025-08-07,Women Ethnic,Big Fashion Festival,1079.02,24.96,1,4.1
+1449,2025-08-07,Beauty,Big Fashion Festival,4142.3,55.45,1,3.1
+1450,2025-08-07,Men Casual,Big Fashion Festival,2231.54,35.67,0,4.1
+1451,2025-08-07,Footwear,Regular Day,4537.26,42.15,1,4.1
+1452,2025-08-07,Kids Fashion,End of Reason Sale,7457.72,36.01,0,3.8
+1453,2025-08-08,Men Casual,Weekend Sale,4511.63,37.98,0,3.8
+1454,2025-08-08,Kids Fashion,Big Fashion Festival,3593.19,42.1,0,2.9
+1455,2025-08-08,Men Casual,Weekend Sale,4641.76,57.39,0,3.1
+1456,2025-08-08,Women Ethnic,Weekend Sale,4102.29,55.42,0,4.8
+1457,2025-08-08,Women Ethnic,End of Reason Sale,2241.31,19.88,0,3.3
+1458,2025-08-08,Footwear,Big Fashion Festival,7118.72,53.86,0,4.1
+1459,2025-08-08,Women Ethnic,Weekend Sale,4939.62,13.85,1,5.0
+1460,2025-08-08,Women Ethnic,End of Reason Sale,2234.16,36.35,1,4.8
+1461,2025-08-08,Kids Fashion,Weekend Sale,219.45,5.98,1,4.1
+1462,2025-08-08,Accessories,End of Reason Sale,3709.92,48.07,1,4.3
+1463,2025-08-09,Men Casual,Weekend Sale,3370.13,42.54,0,5.0
+1464,2025-08-09,Beauty,Big Fashion Festival,7079.23,57.64,0,3.2
+1465,2025-08-09,Footwear,Big Fashion Festival,6056.11,48.14,0,3.4
+1466,2025-08-09,Accessories,Big Fashion Festival,7938.47,47.35,1,5.0
+1467,2025-08-09,Footwear,End of Reason Sale,5821.22,34.88,0,3.4
+1468,2025-08-09,Men Casual,Big Fashion Festival,4316.09,38.14,0,3.7
+1469,2025-08-10,Women Ethnic,Big Fashion Festival,3629.15,38.93,0,3.8
+1470,2025-08-10,Accessories,Weekend Sale,7037.86,48.76,0,4.0
+1471,2025-08-10,Kids Fashion,Weekend Sale,9198.85,37.96,1,3.4
+1472,2025-08-10,Accessories,Weekend Sale,4707.92,14.42,0,3.7
+1473,2025-08-10,Women Ethnic,End of Reason Sale,969.8,9.79,1,3.4
+1474,2025-08-10,Women Ethnic,Weekend Sale,3260.36,32.52,0,3.7
+1475,2025-08-11,Women Ethnic,Weekend Sale,2875.62,40.73,0,3.8
+1476,2025-08-11,Kids Fashion,Big Fashion Festival,8571.17,61.19,0,4.1
+1477,2025-08-11,Kids Fashion,Big Fashion Festival,9198.85,69.28,1,4.6
+1478,2025-08-11,Kids Fashion,Big Fashion Festival,8051.46,42.16,1,2.9
+1479,2025-08-11,Beauty,End of Reason Sale,6584.07,55.98,0,4.5
+1480,2025-08-12,Kids Fashion,Weekend Sale,5927.9,25.51,0,4.4
+1481,2025-08-12,Beauty,Weekend Sale,6634.59,29.84,1,4.1
+1482,2025-08-12,Women Ethnic,Regular Day,2409.91,31.77,1,3.9
+1483,2025-08-12,Footwear,Big Fashion Festival,4180.65,29.77,0,3.3
+1484,2025-08-12,Accessories,Regular Day,8568.22,53.7,0,4.7
+1485,2025-08-12,Footwear,Weekend Sale,2157.91,44.22,1,3.5
+1486,2025-08-12,Beauty,Weekend Sale,3693.06,41.26,0,3.2
+1487,2025-08-13,Footwear,End of Reason Sale,4370.88,35.77,0,4.7
+1488,2025-08-13,Women Ethnic,Weekend Sale,3734.64,27.27,1,3.1
+1489,2025-08-13,Women Ethnic,Weekend Sale,1754.9,27.88,0,4.6
+1490,2025-08-13,Kids Fashion,End of Reason Sale,8473.51,66.95,0,3.7
+1491,2025-08-13,Women Ethnic,Weekend Sale,2948.73,33.59,0,4.8
+1492,2025-08-13,Footwear,Weekend Sale,6422.47,30.26,0,4.0
+1493,2025-08-13,Footwear,Big Fashion Festival,4160.09,47.09,0,3.9
+1494,2025-08-14,Accessories,Weekend Sale,6522.38,6.37,1,5.0
+1495,2025-08-14,Kids Fashion,Regular Day,7945.68,44.08,0,4.8
+1496,2025-08-14,Beauty,Regular Day,7684.12,35.63,0,2.7
+1497,2025-08-14,Footwear,Big Fashion Festival,5847.04,32.79,0,3.4
+1498,2025-08-14,Footwear,Regular Day,5051.82,9.95,0,3.7
+1499,2025-08-14,Kids Fashion,Weekend Sale,6668.67,68.46,0,3.8
+1500,2025-08-14,Accessories,End of Reason Sale,5862.2,51.17,0,4.7
+1501,2025-08-14,Beauty,Regular Day,3776.14,23.58,0,3.9
+1502,2025-08-15,Kids Fashion,Weekend Sale,6554.22,48.84,0,3.5
+1503,2025-08-15,Footwear,Big Fashion Festival,2183.63,28.7,0,4.6
+1504,2025-08-15,Men Casual,Big Fashion Festival,2540.45,25.21,0,3.0
+1505,2025-08-15,Footwear,Big Fashion Festival,4603.01,48.18,1,4.6
+1506,2025-08-15,Beauty,Regular Day,5809.64,34.79,1,4.1
+1507,2025-08-15,Kids Fashion,End of Reason Sale,6822.07,42.83,1,4.0
+1508,2025-08-15,Footwear,Regular Day,1671.51,2.84,1,3.9
+1509,2025-08-15,Women Ethnic,Big Fashion Festival,2586.9,19.48,0,4.2
+1510,2025-08-16,Women Ethnic,Weekend Sale,3308.99,14.74,0,4.1
+1511,2025-08-16,Women Ethnic,Weekend Sale,2402.74,61.15,0,4.3
+1512,2025-08-16,Footwear,End of Reason Sale,4048.18,17.34,1,5.0
+1513,2025-08-16,Women Ethnic,Weekend Sale,2783.01,0.0,0,3.9
+1514,2025-08-16,Kids Fashion,Big Fashion Festival,8020.31,47.26,0,4.0
+1515,2025-08-16,Kids Fashion,Big Fashion Festival,9198.85,61.01,1,3.9
+1516,2025-08-16,Kids Fashion,Big Fashion Festival,9198.85,72.05,1,3.9
+1517,2025-08-16,Men Casual,End of Reason Sale,2938.39,45.8,0,4.1
+1518,2025-08-17,Men Casual,Weekend Sale,1223.69,57.27,1,4.3
+1519,2025-08-17,Women Ethnic,Weekend Sale,3604.1,32.8,0,5.0
+1520,2025-08-17,Women Ethnic,End of Reason Sale,3695.71,29.08,1,4.6
+1521,2025-08-17,Beauty,Big Fashion Festival,5008.31,35.11,0,4.3
+1522,2025-08-17,Kids Fashion,End of Reason Sale,1016.19,35.19,0,3.1
+1523,2025-08-17,Accessories,End of Reason Sale,6592.08,28.76,0,2.8
+1524,2025-08-17,Footwear,End of Reason Sale,4133.87,10.91,0,3.1
+1525,2025-08-17,Footwear,End of Reason Sale,3770.04,23.24,1,4.0
+1526,2025-08-17,Men Casual,End of Reason Sale,1823.36,43.77,1,4.2
+1527,2025-08-17,Beauty,Big Fashion Festival,6673.45,43.61,0,3.9
+1528,2025-08-18,Men Casual,Big Fashion Festival,3659.92,42.97,1,5.0
+1529,2025-08-18,Women Ethnic,Regular Day,1413.46,23.72,1,3.0
+1530,2025-08-18,Beauty,Big Fashion Festival,2414.94,27.29,1,5.0
+1531,2025-08-18,Women Ethnic,Big Fashion Festival,2860.23,45.23,1,3.3
+1532,2025-08-19,Accessories,Big Fashion Festival,5316.39,8.63,1,4.2
+1533,2025-08-19,Women Ethnic,Big Fashion Festival,3992.91,37.09,0,3.3
+1534,2025-08-19,Accessories,End of Reason Sale,3852.43,50.07,0,3.9
+1535,2025-08-19,Accessories,End of Reason Sale,3534.13,53.31,0,3.7
+1536,2025-08-20,Accessories,Big Fashion Festival,5380.7,63.96,1,3.6
+1537,2025-08-20,Women Ethnic,Regular Day,4557.31,11.7,0,3.1
+1538,2025-08-20,Footwear,Big Fashion Festival,5162.44,15.91,0,4.1
+1539,2025-08-21,Women Ethnic,Weekend Sale,2498.06,24.03,0,4.3
+1540,2025-08-21,Kids Fashion,End of Reason Sale,6386.55,54.8,1,4.1
+1541,2025-08-21,Women Ethnic,Regular Day,2857.84,14.89,0,4.3
+1542,2025-08-21,Footwear,End of Reason Sale,4551.2,55.82,1,4.2
+1543,2025-08-22,Kids Fashion,Weekend Sale,7493.11,45.1,0,3.6
+1544,2025-08-22,Beauty,Weekend Sale,6248.8,18.18,0,3.6
+1545,2025-08-22,Footwear,Regular Day,4611.13,28.49,0,2.7
+1546,2025-08-22,Men Casual,Weekend Sale,5262.04,39.77,1,5.0
+1547,2025-08-22,Accessories,End of Reason Sale,4500.53,36.42,0,3.6
+1548,2025-08-22,Accessories,Big Fashion Festival,3395.93,63.85,0,5.0
+1549,2025-08-22,Kids Fashion,Weekend Sale,7127.07,41.41,0,4.0
+1550,2025-08-22,Women Ethnic,Regular Day,331.55,21.28,0,4.4
+1551,2025-08-22,Accessories,Weekend Sale,6310.79,13.96,0,3.8
+1552,2025-08-22,Women Ethnic,End of Reason Sale,3138.08,14.81,0,3.4
+1553,2025-08-23,Footwear,Weekend Sale,7102.35,38.24,0,3.5
+1554,2025-08-23,Accessories,Regular Day,5948.45,8.35,0,3.8
+1555,2025-08-23,Kids Fashion,Regular Day,3989.08,43.51,1,3.5
+1556,2025-08-23,Beauty,Regular Day,5894.53,29.0,1,2.8
+1557,2025-08-23,Accessories,Big Fashion Festival,5417.76,2.51,1,4.5
+1558,2025-08-24,Accessories,Big Fashion Festival,6017.2,58.51,0,5.0
+1559,2025-08-24,Beauty,Weekend Sale,5532.15,55.64,1,3.9
+1560,2025-08-24,Women Ethnic,Weekend Sale,3292.5,19.41,1,3.9
+1561,2025-08-24,Women Ethnic,Regular Day,1998.42,46.57,1,3.8
+1562,2025-08-24,Kids Fashion,Big Fashion Festival,3162.53,52.65,0,3.8
+1563,2025-08-24,Men Casual,End of Reason Sale,4417.65,39.58,0,4.2
+1564,2025-08-24,Men Casual,Weekend Sale,2427.75,35.77,1,4.3
+1565,2025-08-24,Footwear,Weekend Sale,6521.15,44.23,1,3.7
+1566,2025-08-24,Men Casual,Regular Day,4171.77,14.32,1,5.0
+1567,2025-08-24,Footwear,End of Reason Sale,2248.61,14.33,0,4.1
+1568,2025-08-25,Accessories,Big Fashion Festival,5692.67,11.47,0,3.9
+1569,2025-08-25,Men Casual,Regular Day,3275.03,49.22,1,4.7
+1570,2025-08-25,Men Casual,Big Fashion Festival,2174.06,50.23,0,4.1
+1571,2025-08-25,Men Casual,Weekend Sale,1423.23,52.24,1,4.9
+1572,2025-08-25,Men Casual,Weekend Sale,5351.64,42.66,0,3.8
+1573,2025-08-25,Women Ethnic,Big Fashion Festival,2916.71,0.5,0,4.2
+1574,2025-08-26,Kids Fashion,End of Reason Sale,7993.37,0.0,0,4.3
+1575,2025-08-26,Footwear,Regular Day,3919.67,21.35,1,4.1
+1576,2025-08-26,Men Casual,Regular Day,4460.51,35.56,1,4.4
+1577,2025-08-26,Footwear,Regular Day,2075.03,5.28,0,3.7
+1578,2025-08-26,Beauty,End of Reason Sale,6581.25,32.34,0,2.6
+1579,2025-08-26,Men Casual,Weekend Sale,3616.34,60.0,0,4.5
+1580,2025-08-27,Women Ethnic,Weekend Sale,3896.53,23.25,0,5.0
+1581,2025-08-27,Accessories,Regular Day,3643.34,26.88,0,3.1
+1582,2025-08-27,Women Ethnic,End of Reason Sale,1480.34,24.27,1,4.1
+1583,2025-08-27,Men Casual,End of Reason Sale,3784.02,58.08,0,2.6
+1584,2025-08-27,Men Casual,Regular Day,4361.54,51.51,0,3.6
+1585,2025-08-27,Beauty,End of Reason Sale,3401.8,21.18,0,4.9
+1586,2025-08-27,Men Casual,Big Fashion Festival,2621.32,23.4,0,5.0
+1587,2025-08-27,Women Ethnic,Big Fashion Festival,3021.84,60.78,0,3.7
+1588,2025-08-27,Beauty,Regular Day,6968.17,21.49,0,4.1
+1589,2025-08-28,Men Casual,End of Reason Sale,4364.0,22.39,0,3.6
+1590,2025-08-28,Women Ethnic,End of Reason Sale,3632.25,2.68,0,3.4
+1591,2025-08-28,Women Ethnic,Big Fashion Festival,3825.13,57.0,1,4.7
+1592,2025-08-28,Accessories,End of Reason Sale,4207.49,48.64,0,4.3
+1593,2025-08-28,Women Ethnic,Weekend Sale,3903.07,49.79,1,4.9
+1594,2025-08-29,Beauty,Weekend Sale,4404.96,28.27,0,2.3
+1595,2025-08-29,Women Ethnic,Big Fashion Festival,1532.22,47.29,0,4.1
+1596,2025-08-29,Beauty,Big Fashion Festival,4230.69,39.98,0,3.9
+1597,2025-08-29,Women Ethnic,Regular Day,3708.46,47.82,1,2.9
+1598,2025-08-30,Footwear,Regular Day,4029.93,21.57,0,4.2
+1599,2025-08-30,Accessories,Big Fashion Festival,3852.62,53.68,1,4.6
+1600,2025-08-30,Men Casual,End of Reason Sale,4162.65,40.96,0,4.3
+1601,2025-08-30,Men Casual,End of Reason Sale,2066.19,51.92,0,4.3
+1602,2025-08-30,Women Ethnic,Weekend Sale,1451.93,25.26,0,4.2
+1603,2025-08-30,Accessories,Big Fashion Festival,4629.84,48.46,0,4.2
+1604,2025-08-30,Accessories,Weekend Sale,8269.44,51.49,0,4.1
+1605,2025-08-30,Footwear,Big Fashion Festival,2748.17,45.53,0,5.0
+1606,2025-08-30,Men Casual,End of Reason Sale,3734.57,38.87,0,4.9
+1607,2025-08-30,Beauty,Weekend Sale,5224.17,32.78,0,2.7
+1608,2025-08-31,Men Casual,Weekend Sale,4542.7,13.63,0,3.5
+1609,2025-08-31,Footwear,Weekend Sale,4257.64,34.46,0,4.6
+1610,2025-08-31,Kids Fashion,Weekend Sale,3878.03,32.97,1,3.1
+1611,2025-08-31,Kids Fashion,Regular Day,5392.62,51.23,1,4.2
+1612,2025-08-31,Kids Fashion,Regular Day,9186.98,30.86,0,3.8
+1613,2025-08-31,Footwear,End of Reason Sale,3202.91,27.73,1,4.3
+1614,2025-09-01,Women Ethnic,End of Reason Sale,3999.98,28.61,0,3.4
+1615,2025-09-01,Accessories,Regular Day,5680.81,33.93,0,5.0
+1616,2025-09-01,Footwear,Big Fashion Festival,2723.25,12.8,0,4.6
+1617,2025-09-02,Accessories,Weekend Sale,8867.66,42.89,1,4.9
+1618,2025-09-02,Beauty,Weekend Sale,6659.46,48.39,0,2.5
+1619,2025-09-02,Footwear,Regular Day,6001.51,40.18,0,4.2
+1620,2025-09-02,Kids Fashion,Big Fashion Festival,9198.85,82.5,1,4.6
+1621,2025-09-02,Women Ethnic,Weekend Sale,2776.54,24.28,0,4.2
+1622,2025-09-02,Accessories,Weekend Sale,6414.69,53.17,0,4.0
+1623,2025-09-03,Men Casual,End of Reason Sale,3261.96,38.31,0,4.3
+1624,2025-09-03,Women Ethnic,Regular Day,2384.93,37.83,0,4.1
+1625,2025-09-03,Women Ethnic,Weekend Sale,2361.68,33.2,1,4.5
+1626,2025-09-03,Accessories,Regular Day,2774.56,29.76,0,3.3
+1627,2025-09-04,Footwear,End of Reason Sale,7490.09,54.07,0,4.1
+1628,2025-09-04,Footwear,End of Reason Sale,4665.09,8.42,0,2.7
+1629,2025-09-04,Beauty,End of Reason Sale,5772.0,20.14,0,4.3
+1630,2025-09-04,Beauty,Big Fashion Festival,3910.8,28.88,0,4.7
+1631,2025-09-04,Beauty,Weekend Sale,1736.18,17.1,0,3.7
+1632,2025-09-04,Men Casual,Regular Day,5093.73,24.89,0,4.5
+1633,2025-09-04,Accessories,Weekend Sale,6003.66,42.5,1,4.7
+1634,2025-09-04,Women Ethnic,End of Reason Sale,3788.13,30.45,0,3.8
+1635,2025-09-04,Footwear,Big Fashion Festival,4471.51,30.88,1,5.0
+1636,2025-09-05,Footwear,End of Reason Sale,4920.34,47.73,1,4.8
+1637,2025-09-05,Beauty,Big Fashion Festival,4633.27,28.35,0,3.6
+1638,2025-09-05,Men Casual,End of Reason Sale,5939.72,50.51,0,3.7
+1639,2025-09-05,Footwear,Weekend Sale,1389.73,14.93,0,4.1
+1640,2025-09-05,Women Ethnic,End of Reason Sale,2119.29,10.98,0,4.2
+1641,2025-09-05,Men Casual,Regular Day,3895.69,26.23,0,3.5
+1642,2025-09-06,Footwear,Weekend Sale,2730.91,23.19,0,2.5
+1643,2025-09-06,Beauty,End of Reason Sale,6721.53,70.24,0,4.0
+1644,2025-09-06,Kids Fashion,Weekend Sale,2161.34,10.24,0,3.4
+1645,2025-09-06,Beauty,End of Reason Sale,7815.1,25.18,0,3.9
+1646,2025-09-06,Accessories,Regular Day,5898.42,54.54,1,3.4
+1647,2025-09-07,Women Ethnic,End of Reason Sale,3211.35,57.43,0,3.5
+1648,2025-09-07,Kids Fashion,Big Fashion Festival,8185.44,56.15,0,4.2
+1649,2025-09-07,Women Ethnic,End of Reason Sale,2692.23,49.24,0,2.5
+1650,2025-09-08,Women Ethnic,Regular Day,2742.89,21.11,0,4.2
+1651,2025-09-08,Accessories,End of Reason Sale,6071.05,51.35,0,3.9
+1652,2025-09-08,Footwear,Regular Day,3340.64,45.97,0,4.5
+1653,2025-09-08,Beauty,Weekend Sale,3906.77,30.39,0,4.7
+1654,2025-09-08,Kids Fashion,Weekend Sale,6300.53,38.64,0,4.1
+1655,2025-09-08,Footwear,Big Fashion Festival,7115.89,34.5,1,4.1
+1656,2025-09-08,Men Casual,Weekend Sale,3781.29,14.44,1,3.2
+1657,2025-09-08,Women Ethnic,Regular Day,3285.27,32.59,1,3.1
+1658,2025-09-08,Men Casual,Weekend Sale,1852.9,7.9,0,4.6
+1659,2025-09-09,Men Casual,Weekend Sale,4518.19,66.64,1,4.1
+1660,2025-09-09,Beauty,End of Reason Sale,6303.92,35.57,1,4.9
+1661,2025-09-09,Kids Fashion,End of Reason Sale,5557.97,27.96,0,3.7
+1662,2025-09-09,Accessories,Big Fashion Festival,6560.75,46.15,0,4.1
+1663,2025-09-09,Beauty,Big Fashion Festival,6285.33,45.08,0,4.7
+1664,2025-09-09,Beauty,Big Fashion Festival,6436.94,55.04,1,4.6
+1665,2025-09-09,Accessories,Big Fashion Festival,5798.88,77.03,0,4.1
+1666,2025-09-09,Footwear,Weekend Sale,2858.73,9.52,0,5.0
+1667,2025-09-10,Women Ethnic,End of Reason Sale,3709.5,31.02,0,3.4
+1668,2025-09-10,Men Casual,Big Fashion Festival,2898.97,18.47,0,3.6
+1669,2025-09-10,Footwear,Weekend Sale,4630.4,62.11,1,5.0
+1670,2025-09-10,Men Casual,Regular Day,4900.33,51.41,1,4.4
+1671,2025-09-10,Women Ethnic,Regular Day,3245.9,14.53,0,3.7
+1672,2025-09-10,Footwear,Big Fashion Festival,4489.96,34.56,0,4.1
+1673,2025-09-10,Women Ethnic,End of Reason Sale,3480.34,32.59,0,2.8
+1674,2025-09-10,Women Ethnic,Regular Day,3988.63,42.49,0,3.7
+1675,2025-09-10,Beauty,Big Fashion Festival,4644.31,32.0,1,4.4
+1676,2025-09-11,Beauty,End of Reason Sale,6142.69,28.07,1,3.6
+1677,2025-09-11,Beauty,End of Reason Sale,6705.92,55.56,0,3.6
+1678,2025-09-11,Kids Fashion,Weekend Sale,7120.4,56.75,0,3.7
+1679,2025-09-11,Women Ethnic,Regular Day,2395.02,14.9,1,5.0
+1680,2025-09-11,Men Casual,End of Reason Sale,4836.54,38.47,0,5.0
+1681,2025-09-11,Men Casual,End of Reason Sale,3062.79,41.88,0,4.1
+1682,2025-09-11,Footwear,Weekend Sale,3871.32,26.45,1,4.4
+1683,2025-09-11,Accessories,End of Reason Sale,7844.51,39.38,1,5.0
+1684,2025-09-11,Footwear,End of Reason Sale,6938.45,39.65,0,4.2
+1685,2025-09-11,Kids Fashion,Weekend Sale,8943.66,35.38,1,3.7
+1686,2025-09-11,Beauty,Big Fashion Festival,5005.88,63.66,1,3.8
+1687,2025-09-12,Accessories,Weekend Sale,6700.7,23.32,0,3.3
+1688,2025-09-12,Men Casual,Weekend Sale,3935.36,66.3,0,4.1
+1689,2025-09-12,Footwear,End of Reason Sale,3239.89,11.65,0,4.4
+1690,2025-09-12,Women Ethnic,Regular Day,2496.59,23.3,1,3.7
+1691,2025-09-12,Beauty,End of Reason Sale,3969.92,47.27,1,4.0
+1692,2025-09-13,Kids Fashion,End of Reason Sale,6217.89,30.34,0,3.7
+1693,2025-09-13,Men Casual,Regular Day,2390.51,40.1,1,3.8
+1694,2025-09-13,Footwear,Weekend Sale,6582.99,43.33,0,4.5
+1695,2025-09-13,Beauty,Regular Day,5479.81,25.47,1,5.0
+1696,2025-09-14,Kids Fashion,Regular Day,5685.27,70.52,0,4.4
+1697,2025-09-14,Footwear,End of Reason Sale,2227.56,14.19,0,4.0
+1698,2025-09-14,Beauty,End of Reason Sale,5542.45,5.86,0,3.5
+1699,2025-09-15,Beauty,End of Reason Sale,4937.42,47.34,0,5.0
+1700,2025-09-15,Footwear,End of Reason Sale,5508.05,20.03,0,4.0
+1701,2025-09-15,Footwear,End of Reason Sale,4912.03,60.15,0,4.1
+1702,2025-09-15,Accessories,Big Fashion Festival,4761.0,63.85,0,3.7
+1703,2025-09-15,Men Casual,End of Reason Sale,4187.06,18.39,0,3.5
+1704,2025-09-15,Accessories,Regular Day,7239.15,39.89,1,4.4
+1705,2025-09-15,Footwear,End of Reason Sale,5459.04,49.58,1,4.0
+1706,2025-09-16,Beauty,Big Fashion Festival,6270.83,33.39,1,4.8
+1707,2025-09-16,Men Casual,Regular Day,6312.56,34.91,0,4.0
+1708,2025-09-16,Women Ethnic,Regular Day,3114.73,18.21,0,2.6
+1709,2025-09-16,Men Casual,Regular Day,3776.14,38.3,1,4.0
+1710,2025-09-16,Beauty,Regular Day,6557.07,46.76,0,4.5
+1711,2025-09-16,Women Ethnic,Regular Day,2670.7,8.96,0,3.8
+1712,2025-09-17,Women Ethnic,Regular Day,4817.72,24.81,0,4.2
+1713,2025-09-17,Beauty,Big Fashion Festival,6151.17,29.08,0,3.8
+1714,2025-09-17,Beauty,Big Fashion Festival,4088.91,25.09,0,3.6
+1715,2025-09-17,Beauty,Big Fashion Festival,7012.15,8.49,0,5.0
+1716,2025-09-17,Accessories,Regular Day,5459.32,17.2,0,3.8
+1717,2025-09-17,Accessories,Big Fashion Festival,7914.94,64.12,1,4.6
+1718,2025-09-17,Women Ethnic,Regular Day,1690.05,55.19,0,3.9
+1719,2025-09-18,Kids Fashion,Regular Day,7091.52,29.3,0,4.2
+1720,2025-09-18,Accessories,Weekend Sale,4978.0,59.3,0,4.0
+1721,2025-09-18,Women Ethnic,Regular Day,2015.28,46.91,1,4.0
+1722,2025-09-18,Accessories,Weekend Sale,9198.85,51.65,0,3.7
+1723,2025-09-18,Accessories,Weekend Sale,3864.51,6.99,1,4.2
+1724,2025-09-18,Women Ethnic,Big Fashion Festival,2443.69,51.61,0,4.7
+1725,2025-09-18,Footwear,Big Fashion Festival,4825.16,56.69,1,3.8
+1726,2025-09-18,Women Ethnic,Weekend Sale,2947.53,43.37,0,3.2
+1727,2025-09-19,Women Ethnic,Regular Day,3002.48,54.51,1,4.1
+1728,2025-09-19,Women Ethnic,Regular Day,3083.96,14.45,0,3.8
+1729,2025-09-19,Women Ethnic,Big Fashion Festival,1762.49,43.9,1,5.0
+1730,2025-09-19,Accessories,End of Reason Sale,5143.29,44.37,0,3.5
+1731,2025-09-19,Beauty,Regular Day,5661.04,50.17,1,4.3
+1732,2025-09-19,Footwear,Big Fashion Festival,4500.74,49.08,1,3.6
+1733,2025-09-19,Kids Fashion,End of Reason Sale,8886.54,50.14,0,4.4
+1734,2025-09-20,Women Ethnic,Regular Day,1677.64,25.78,1,4.8
+1735,2025-09-20,Women Ethnic,Big Fashion Festival,1152.23,46.18,0,3.5
+1736,2025-09-20,Women Ethnic,End of Reason Sale,4760.46,39.63,0,3.5
+1737,2025-09-20,Beauty,Weekend Sale,5550.46,37.65,0,2.9
+1738,2025-09-20,Men Casual,Weekend Sale,4110.75,24.2,0,3.4
+1739,2025-09-20,Women Ethnic,Regular Day,2947.26,20.53,0,5.0
+1740,2025-09-21,Footwear,Regular Day,3794.36,43.61,0,4.2
+1741,2025-09-21,Beauty,End of Reason Sale,2697.75,23.76,0,3.3
+1742,2025-09-21,Men Casual,Regular Day,4693.02,65.63,0,3.7
+1743,2025-09-21,Beauty,Big Fashion Festival,4561.77,23.52,0,3.6
+1744,2025-09-21,Kids Fashion,Regular Day,4533.79,47.64,1,4.2
+1745,2025-09-21,Footwear,Big Fashion Festival,5588.41,15.28,0,4.7
+1746,2025-09-21,Accessories,Weekend Sale,4747.89,58.47,0,3.7
+1747,2025-09-22,Kids Fashion,End of Reason Sale,3405.49,19.35,0,4.2
+1748,2025-09-22,Women Ethnic,Weekend Sale,574.42,9.63,0,5.0
+1749,2025-09-22,Women Ethnic,Regular Day,2983.22,29.77,0,4.2
+1750,2025-09-22,Footwear,Regular Day,4909.13,27.26,1,4.2
+1751,2025-09-22,Kids Fashion,End of Reason Sale,9198.85,34.81,0,3.9
+1752,2025-09-22,Accessories,Regular Day,6660.63,26.52,1,3.6
+1753,2025-09-22,Kids Fashion,Weekend Sale,7415.59,49.2,0,4.1
+1754,2025-09-22,Women Ethnic,Regular Day,3584.37,26.84,0,3.3
+1755,2025-09-22,Accessories,Weekend Sale,7290.21,41.14,1,3.3
+1756,2025-09-22,Women Ethnic,Big Fashion Festival,3718.15,33.52,0,4.5
+1757,2025-09-22,Women Ethnic,End of Reason Sale,1168.72,58.76,0,4.1
+1758,2025-09-23,Beauty,Weekend Sale,8606.76,82.5,1,3.5
+1759,2025-09-23,Beauty,End of Reason Sale,6753.98,57.4,0,5.0
+1760,2025-09-23,Accessories,Big Fashion Festival,6981.73,56.53,1,4.5
+1761,2025-09-23,Accessories,Regular Day,6540.26,37.9,0,3.4
+1762,2025-09-23,Accessories,Weekend Sale,3178.47,16.83,1,4.9
+1763,2025-09-24,Footwear,Regular Day,3636.94,17.63,0,3.0
+1764,2025-09-24,Men Casual,Regular Day,1441.49,27.82,1,4.0
+1765,2025-09-24,Footwear,Regular Day,4375.57,27.61,1,3.4
+1766,2025-09-24,Kids Fashion,Regular Day,3958.41,34.31,1,4.2
+1767,2025-09-24,Women Ethnic,Regular Day,4054.21,32.49,0,2.5
+1768,2025-09-24,Kids Fashion,Regular Day,4595.74,31.43,1,4.9
+1769,2025-09-24,Kids Fashion,Regular Day,3695.81,41.81,1,3.5
+1770,2025-09-25,Men Casual,End of Reason Sale,3743.44,40.03,0,3.8
+1771,2025-09-25,Men Casual,Big Fashion Festival,3595.35,19.98,0,4.6
+1772,2025-09-25,Accessories,Big Fashion Festival,7674.14,41.9,0,5.0
+1773,2025-09-25,Footwear,Regular Day,5155.68,52.18,1,3.7
+1774,2025-09-25,Beauty,End of Reason Sale,4735.89,35.14,0,3.7
+1775,2025-09-25,Women Ethnic,Regular Day,1432.22,35.73,1,3.5
+1776,2025-09-26,Accessories,Regular Day,6603.74,37.86,0,3.1
+1777,2025-09-26,Women Ethnic,End of Reason Sale,2840.61,29.27,0,3.1
+1778,2025-09-26,Accessories,Weekend Sale,5382.48,39.93,0,3.4
+1779,2025-09-26,Kids Fashion,Big Fashion Festival,5828.42,35.59,0,3.5
+1780,2025-09-26,Footwear,Regular Day,5559.1,34.98,1,4.9
+1781,2025-09-26,Men Casual,Big Fashion Festival,3656.33,18.99,1,3.4
+1782,2025-09-27,Kids Fashion,Weekend Sale,5332.37,40.82,1,4.1
+1783,2025-09-27,Footwear,Weekend Sale,3305.61,45.82,0,2.7
+1784,2025-09-27,Kids Fashion,Regular Day,7176.87,62.51,1,4.5
+1785,2025-09-27,Women Ethnic,End of Reason Sale,3730.92,39.13,0,5.0
+1786,2025-09-27,Women Ethnic,Regular Day,2354.01,25.15,0,4.2
+1787,2025-09-27,Kids Fashion,End of Reason Sale,8265.62,72.87,0,4.7
+1788,2025-09-27,Women Ethnic,Big Fashion Festival,2501.4,46.13,0,4.0
+1789,2025-09-27,Footwear,Weekend Sale,2256.6,23.05,0,4.3
+1790,2025-09-27,Women Ethnic,Weekend Sale,3129.9,0.0,1,3.4
+1791,2025-09-28,Accessories,End of Reason Sale,5385.61,27.7,1,3.7
+1792,2025-09-28,Men Casual,Big Fashion Festival,2919.19,33.66,0,3.6
+1793,2025-09-28,Men Casual,Regular Day,3101.48,52.73,0,5.0
+1794,2025-09-28,Kids Fashion,End of Reason Sale,5410.97,48.04,1,3.9
+1795,2025-09-28,Accessories,Big Fashion Festival,5982.08,49.81,0,2.6
+1796,2025-09-29,Kids Fashion,Weekend Sale,7532.94,35.71,0,4.0
+1797,2025-09-29,Beauty,End of Reason Sale,8523.3,42.31,0,4.3
+1798,2025-09-29,Footwear,End of Reason Sale,5510.32,53.53,1,3.3
+1799,2025-09-29,Women Ethnic,Weekend Sale,3304.15,29.87,0,4.4
+1800,2025-09-30,Accessories,Weekend Sale,7196.76,28.1,0,4.9
+1801,2025-09-30,Footwear,End of Reason Sale,6129.65,13.96,0,1.6
+1802,2025-09-30,Beauty,Big Fashion Festival,4567.94,50.21,0,4.4
+1803,2025-09-30,Footwear,Weekend Sale,3644.21,28.19,0,2.9
+1804,2025-10-01,Accessories,Weekend Sale,5244.51,24.77,0,3.7
+1805,2025-10-01,Women Ethnic,Big Fashion Festival,1719.67,0.0,0,4.5
+1806,2025-10-01,Footwear,Weekend Sale,4189.74,81.9,0,4.7
+1807,2025-10-01,Footwear,End of Reason Sale,3598.89,43.28,0,3.9
+1808,2025-10-03,Footwear,Weekend Sale,6201.99,19.55,0,4.4
+1809,2025-10-03,Beauty,Regular Day,3069.25,22.09,1,4.5
+1810,2025-10-03,Accessories,Big Fashion Festival,7722.32,15.73,0,3.6
+1811,2025-10-03,Kids Fashion,End of Reason Sale,6993.58,37.74,0,3.6
+1812,2025-10-03,Kids Fashion,Weekend Sale,4799.26,29.52,1,4.7
+1813,2025-10-03,Accessories,Big Fashion Festival,5995.84,53.69,0,3.4
+1814,2025-10-03,Footwear,Weekend Sale,6806.22,63.91,0,3.6
+1815,2025-10-03,Footwear,Regular Day,3754.06,36.2,0,4.5
+1816,2025-10-03,Women Ethnic,Weekend Sale,2068.4,19.22,0,3.5
+1817,2025-10-04,Beauty,Big Fashion Festival,5282.02,20.77,0,3.1
+1818,2025-10-04,Women Ethnic,Weekend Sale,3798.38,29.49,0,4.0
+1819,2025-10-04,Women Ethnic,Regular Day,4277.79,21.22,0,3.0
+1820,2025-10-05,Footwear,Regular Day,4941.35,53.35,0,2.3
+1821,2025-10-05,Women Ethnic,Weekend Sale,3923.47,14.48,0,5.0
+1822,2025-10-05,Men Casual,End of Reason Sale,5085.3,46.0,1,5.0
+1823,2025-10-05,Accessories,Big Fashion Festival,4565.45,60.03,1,4.2
+1824,2025-10-06,Women Ethnic,Big Fashion Festival,4269.08,24.23,0,3.3
+1825,2025-10-06,Kids Fashion,Weekend Sale,5569.06,30.18,0,3.7
+1826,2025-10-06,Men Casual,End of Reason Sale,4384.29,69.83,0,4.0
+1827,2025-10-06,Footwear,Weekend Sale,3585.66,25.18,0,3.9
+1828,2025-10-07,Men Casual,Weekend Sale,3286.12,24.53,0,4.2
+1829,2025-10-07,Accessories,Regular Day,6589.59,24.51,0,4.2
+1830,2025-10-07,Kids Fashion,Regular Day,7550.54,74.67,0,4.0
+1831,2025-10-08,Kids Fashion,End of Reason Sale,1946.22,28.84,0,4.0
+1832,2025-10-08,Kids Fashion,Regular Day,7644.32,48.4,0,3.9
+1833,2025-10-08,Accessories,Regular Day,5889.7,37.52,0,3.3
+1834,2025-10-08,Footwear,Weekend Sale,3721.97,31.69,0,3.0
+1835,2025-10-08,Footwear,Regular Day,7630.24,25.03,1,4.1
+1836,2025-10-08,Kids Fashion,Weekend Sale,4446.55,38.98,1,2.8
+1837,2025-10-09,Men Casual,Weekend Sale,5370.64,30.09,1,4.3
+1838,2025-10-09,Men Casual,Regular Day,6325.51,54.16,0,4.9
+1839,2025-10-09,Accessories,Big Fashion Festival,4051.48,39.03,1,4.0
+1840,2025-10-09,Men Casual,Big Fashion Festival,4815.92,25.09,0,3.6
+1841,2025-10-09,Women Ethnic,Regular Day,2543.74,16.35,1,2.5
+1842,2025-10-09,Footwear,End of Reason Sale,5117.11,41.12,0,3.5
+1843,2025-10-09,Kids Fashion,Regular Day,6121.39,26.98,1,4.3
+1844,2025-10-09,Kids Fashion,End of Reason Sale,5303.21,48.08,0,3.7
+1845,2025-10-09,Beauty,Big Fashion Festival,5783.12,25.52,0,3.8
+1846,2025-10-09,Beauty,Regular Day,5017.18,30.44,0,4.7
+1847,2025-10-09,Footwear,Big Fashion Festival,7389.16,23.18,0,4.0
+1848,2025-10-09,Footwear,Regular Day,2939.6,28.1,0,3.6
+1849,2025-10-10,Accessories,Big Fashion Festival,3791.08,31.67,0,4.1
+1850,2025-10-10,Accessories,Big Fashion Festival,7585.21,55.26,0,2.7
+1851,2025-10-10,Accessories,Regular Day,4521.1,40.79,0,4.5
+1852,2025-10-10,Men Casual,Big Fashion Festival,4250.11,30.76,1,4.6
+1853,2025-10-10,Men Casual,Big Fashion Festival,3028.65,20.48,1,4.2
+1854,2025-10-10,Footwear,Weekend Sale,3166.35,31.97,0,3.5
+1855,2025-10-10,Women Ethnic,End of Reason Sale,3369.35,13.89,0,3.3
+1856,2025-10-10,Accessories,Weekend Sale,5935.1,34.12,0,3.7
+1857,2025-10-10,Women Ethnic,Weekend Sale,3282.6,18.72,1,3.4
+1858,2025-10-10,Men Casual,Big Fashion Festival,5507.11,8.24,0,4.8
+1859,2025-10-10,Footwear,Weekend Sale,3427.18,16.88,0,3.8
+1860,2025-10-11,Beauty,Regular Day,3217.02,32.54,0,4.1
+1861,2025-10-11,Women Ethnic,Weekend Sale,4747.12,51.56,1,3.2
+1862,2025-10-11,Women Ethnic,Weekend Sale,2401.39,30.56,0,4.7
+1863,2025-10-12,Accessories,End of Reason Sale,6439.19,42.36,1,3.6
+1864,2025-10-12,Women Ethnic,Regular Day,3715.94,45.37,0,4.3
+1865,2025-10-12,Beauty,Big Fashion Festival,4210.0,36.19,0,4.7
+1866,2025-10-12,Women Ethnic,Regular Day,2427.76,52.68,1,4.1
+1867,2025-10-12,Footwear,Weekend Sale,4367.39,54.08,0,4.0
+1868,2025-10-12,Accessories,Regular Day,7010.01,41.9,0,3.4
+1869,2025-10-13,Accessories,End of Reason Sale,6923.19,16.32,0,4.6
+1870,2025-10-13,Kids Fashion,End of Reason Sale,6744.47,52.83,0,3.9
+1871,2025-10-13,Women Ethnic,End of Reason Sale,2001.43,61.48,1,4.3
+1872,2025-10-13,Footwear,End of Reason Sale,2593.3,44.48,1,4.3
+1873,2025-10-13,Kids Fashion,Weekend Sale,4350.71,44.59,0,3.7
+1874,2025-10-13,Men Casual,Big Fashion Festival,1790.04,0.0,0,3.1
+1875,2025-10-13,Women Ethnic,End of Reason Sale,3808.97,72.35,0,5.0
+1876,2025-10-13,Men Casual,Big Fashion Festival,3283.95,16.55,0,3.0
+1877,2025-10-14,Kids Fashion,Big Fashion Festival,8632.5,53.53,0,2.7
+1878,2025-10-14,Accessories,Regular Day,4923.4,26.8,0,5.0
+1879,2025-10-14,Footwear,Regular Day,5509.91,22.94,0,2.9
+1880,2025-10-14,Men Casual,Regular Day,3494.36,44.71,1,4.0
+1881,2025-10-14,Women Ethnic,End of Reason Sale,2191.97,40.12,1,4.9
+1882,2025-10-14,Footwear,Regular Day,3525.65,30.52,0,4.1
+1883,2025-10-14,Beauty,Weekend Sale,2903.51,39.11,0,3.5
+1884,2025-10-14,Kids Fashion,Regular Day,8129.79,35.41,0,3.6
+1885,2025-10-14,Women Ethnic,End of Reason Sale,2035.26,40.39,0,3.6
+1886,2025-10-14,Beauty,Regular Day,7736.2,56.92,0,3.6
+1887,2025-10-15,Women Ethnic,End of Reason Sale,2645.98,33.82,1,3.0
+1888,2025-10-15,Footwear,Big Fashion Festival,2366.53,12.81,0,4.5
+1889,2025-10-15,Footwear,Regular Day,2711.68,31.6,1,4.9
+1890,2025-10-15,Footwear,Weekend Sale,2885.28,63.1,0,4.5
+1891,2025-10-16,Women Ethnic,Regular Day,3290.8,30.09,0,3.0
+1892,2025-10-16,Accessories,End of Reason Sale,6445.62,64.42,0,3.3
+1893,2025-10-16,Women Ethnic,Weekend Sale,4504.57,55.26,1,4.3
+1894,2025-10-16,Kids Fashion,Big Fashion Festival,5919.49,29.61,1,4.5
+1895,2025-10-16,Beauty,Big Fashion Festival,2896.71,45.61,1,3.2
+1896,2025-10-16,Women Ethnic,Big Fashion Festival,2560.99,18.95,1,4.3
+1897,2025-10-17,Beauty,Big Fashion Festival,7156.86,46.24,0,3.6
+1898,2025-10-17,Beauty,End of Reason Sale,6352.48,27.5,0,2.4
+1899,2025-10-17,Kids Fashion,Regular Day,7020.06,51.88,0,3.4
+1900,2025-10-17,Women Ethnic,End of Reason Sale,3366.84,29.56,0,2.6
+1901,2025-10-17,Men Casual,End of Reason Sale,4263.93,50.14,0,4.0
+1902,2025-10-17,Women Ethnic,Weekend Sale,3757.38,53.61,0,3.8
+1903,2025-10-18,Women Ethnic,Regular Day,2791.89,43.99,0,4.0
+1904,2025-10-18,Accessories,Weekend Sale,9198.85,82.2,0,3.3
+1905,2025-10-18,Beauty,Weekend Sale,5922.55,62.53,0,3.5
+1906,2025-10-19,Kids Fashion,Big Fashion Festival,8126.77,60.65,0,3.6
+1907,2025-10-19,Beauty,Regular Day,219.45,60.49,0,3.8
+1908,2025-10-19,Kids Fashion,Regular Day,8399.67,47.7,0,2.8
+1909,2025-10-19,Kids Fashion,End of Reason Sale,8026.67,38.69,1,3.3
+1910,2025-10-19,Beauty,Weekend Sale,3103.82,27.78,0,3.3
+1911,2025-10-19,Women Ethnic,Weekend Sale,2946.93,31.11,0,4.0
+1912,2025-10-19,Men Casual,End of Reason Sale,4856.52,33.26,0,4.2
+1913,2025-10-19,Beauty,Big Fashion Festival,2986.81,29.92,0,3.7
+1914,2025-10-20,Beauty,Regular Day,7013.17,38.69,0,4.1
+1915,2025-10-20,Men Casual,End of Reason Sale,6321.52,40.79,0,4.1
+1916,2025-10-20,Women Ethnic,Regular Day,3152.45,40.06,0,4.2
+1917,2025-10-20,Kids Fashion,Regular Day,5622.13,32.02,0,4.4
+1918,2025-10-20,Accessories,Weekend Sale,6547.87,37.7,0,3.3
+1919,2025-10-20,Kids Fashion,Big Fashion Festival,4999.09,30.35,0,4.1
+1920,2025-10-20,Accessories,End of Reason Sale,5513.24,37.35,0,3.0
+1921,2025-10-21,Kids Fashion,Weekend Sale,2117.66,0.0,1,2.8
+1922,2025-10-21,Footwear,End of Reason Sale,6134.13,42.86,0,3.2
+1923,2025-10-21,Men Casual,Big Fashion Festival,3218.16,40.07,0,4.1
+1924,2025-10-21,Kids Fashion,Weekend Sale,9198.85,70.12,0,2.5
+1925,2025-10-21,Beauty,End of Reason Sale,7701.53,37.36,0,2.9
+1926,2025-10-21,Men Casual,Regular Day,5139.87,56.87,0,3.3
+1927,2025-10-21,Men Casual,Regular Day,3563.28,36.41,0,4.5
+1928,2025-10-21,Kids Fashion,Big Fashion Festival,6307.58,35.13,0,4.0
+1929,2025-10-21,Beauty,End of Reason Sale,5827.3,50.46,0,4.3
+1930,2025-10-21,Women Ethnic,End of Reason Sale,219.45,0.0,1,2.5
+1931,2025-10-22,Women Ethnic,Big Fashion Festival,3321.64,33.49,0,3.4
+1932,2025-10-22,Kids Fashion,Weekend Sale,8694.34,80.39,0,3.4
+1933,2025-10-22,Accessories,Regular Day,4930.25,59.24,0,3.9
+1934,2025-10-22,Footwear,Weekend Sale,3768.52,17.79,0,3.6
+1935,2025-10-22,Kids Fashion,Big Fashion Festival,6815.98,56.49,0,2.5
+1936,2025-10-23,Women Ethnic,Regular Day,3007.6,23.08,0,3.3
+1937,2025-10-23,Women Ethnic,Regular Day,2318.29,18.55,0,4.3
+1938,2025-10-23,Women Ethnic,Weekend Sale,3736.03,18.48,0,4.4
+1939,2025-10-23,Accessories,Weekend Sale,2371.09,69.17,1,4.0
+1940,2025-10-23,Beauty,Big Fashion Festival,6292.37,64.63,1,4.8
+1941,2025-10-23,Women Ethnic,Big Fashion Festival,2147.71,11.84,0,3.3
+1942,2025-10-23,Accessories,End of Reason Sale,7699.75,51.9,0,3.9
+1943,2025-10-24,Footwear,Weekend Sale,8815.63,36.4,0,4.2
+1944,2025-10-24,Accessories,Big Fashion Festival,7468.86,48.27,0,4.5
+1945,2025-10-24,Accessories,End of Reason Sale,6610.02,44.16,1,4.8
+1946,2025-10-24,Accessories,Weekend Sale,3722.37,19.55,0,5.0
+1947,2025-10-25,Kids Fashion,Regular Day,8906.26,41.78,1,4.1
+1948,2025-10-25,Beauty,Regular Day,6023.39,10.53,0,2.9
+1949,2025-10-25,Accessories,Regular Day,5885.07,61.74,0,3.6
+1950,2025-10-25,Beauty,Weekend Sale,8751.66,66.22,1,3.4
+1951,2025-10-26,Beauty,End of Reason Sale,5214.4,49.51,0,3.0
+1952,2025-10-26,Women Ethnic,End of Reason Sale,4404.92,40.48,0,4.4
+1953,2025-10-26,Accessories,End of Reason Sale,4136.26,46.19,1,4.9
+1954,2025-10-26,Accessories,End of Reason Sale,6308.88,21.8,0,4.2
+1955,2025-10-26,Beauty,Regular Day,5505.83,43.79,0,3.7
+1956,2025-10-26,Men Casual,Big Fashion Festival,2476.17,16.25,0,3.8
+1957,2025-10-26,Women Ethnic,Big Fashion Festival,3139.32,27.53,1,3.8
+1958,2025-10-27,Beauty,Big Fashion Festival,4425.05,40.53,0,4.8
+1959,2025-10-27,Men Casual,Regular Day,5947.28,38.22,1,3.8
+1960,2025-10-27,Accessories,Regular Day,8875.18,82.5,0,3.8
+1961,2025-10-27,Kids Fashion,Weekend Sale,2752.69,76.56,1,3.6
+1962,2025-10-27,Footwear,End of Reason Sale,6455.53,36.0,1,4.0
+1963,2025-10-27,Footwear,Weekend Sale,5259.02,62.35,1,4.7
+1964,2025-10-27,Accessories,Regular Day,7054.84,34.86,1,4.4
+1965,2025-10-27,Accessories,Big Fashion Festival,7319.87,12.79,0,3.4
+1966,2025-10-28,Kids Fashion,End of Reason Sale,4999.19,62.77,0,3.4
+1967,2025-10-28,Kids Fashion,Big Fashion Festival,5745.33,38.92,1,4.8
+1968,2025-10-28,Footwear,Regular Day,3829.09,14.67,0,3.5
+1969,2025-10-28,Footwear,Weekend Sale,2610.52,44.64,0,3.7
+1970,2025-10-28,Accessories,Weekend Sale,7413.92,20.28,0,3.5
+1971,2025-10-29,Accessories,Big Fashion Festival,6057.47,53.37,1,3.8
+1972,2025-10-29,Women Ethnic,Regular Day,3690.04,68.75,0,4.6
+1973,2025-10-29,Men Casual,End of Reason Sale,3179.66,0.0,0,3.5
+1974,2025-10-29,Beauty,Big Fashion Festival,6954.91,47.56,0,3.2
+1975,2025-10-29,Accessories,Regular Day,6715.7,41.62,1,4.2
+1976,2025-10-29,Kids Fashion,Weekend Sale,5983.56,34.16,1,4.8
+1977,2025-10-29,Kids Fashion,Regular Day,8509.44,62.44,0,4.9
+1978,2025-10-29,Footwear,Regular Day,4690.97,54.54,1,4.0
+1979,2025-10-29,Men Casual,Weekend Sale,4972.48,38.45,0,4.1
+1980,2025-10-29,Footwear,Weekend Sale,5241.26,22.9,0,3.6
+1981,2025-10-30,Women Ethnic,Big Fashion Festival,2953.11,22.32,0,4.4
+1982,2025-10-30,Accessories,Regular Day,3203.54,43.74,1,4.4
+1983,2025-10-30,Men Casual,End of Reason Sale,4779.9,27.89,0,4.3
+1984,2025-10-30,Beauty,End of Reason Sale,2574.87,63.6,1,2.8
+1985,2025-10-30,Footwear,End of Reason Sale,6820.03,68.77,1,2.9
+1986,2025-10-30,Beauty,Regular Day,2175.83,0.0,0,5.0
+1987,2025-10-30,Kids Fashion,Big Fashion Festival,7654.23,17.28,1,3.7
+1988,2025-10-30,Kids Fashion,Big Fashion Festival,5870.39,40.4,0,4.1
+1989,2025-10-30,Women Ethnic,Big Fashion Festival,2375.37,23.47,1,2.7
+1990,2025-10-30,Footwear,Big Fashion Festival,5570.87,22.52,0,3.8
+1991,2025-10-31,Accessories,Regular Day,2470.08,22.99,0,3.6
+1992,2025-10-31,Footwear,Weekend Sale,3645.02,53.0,1,4.7
+1993,2025-10-31,Men Casual,End of Reason Sale,4769.54,29.26,0,4.1
+1994,2025-10-31,Women Ethnic,Big Fashion Festival,5699.01,39.57,0,3.8
+1995,2025-10-31,Women Ethnic,Big Fashion Festival,2710.28,34.3,1,3.6
+1996,2025-10-31,Kids Fashion,Big Fashion Festival,5410.6,41.03,1,3.0
+1997,2025-10-31,Accessories,Weekend Sale,2924.19,44.14,1,3.5
+1998,2025-10-31,Accessories,End of Reason Sale,8656.65,32.13,0,3.7
+1999,2025-11-01,Footwear,End of Reason Sale,2479.64,26.15,1,5.0
+2000,2025-11-01,Kids Fashion,Big Fashion Festival,9198.85,51.48,0,3.4
+2001,2025-11-01,Accessories,Weekend Sale,9198.85,82.5,1,3.7
+2002,2025-11-01,Accessories,End of Reason Sale,3514.82,26.6,0,4.4
+2003,2025-11-01,Footwear,Big Fashion Festival,7698.8,25.55,1,3.6
+2004,2025-11-02,Footwear,Big Fashion Festival,5773.94,66.52,0,3.4
+2005,2025-11-02,Women Ethnic,Regular Day,2426.06,49.14,0,4.0
+2006,2025-11-02,Kids Fashion,Regular Day,9124.85,20.92,0,4.8
+2007,2025-11-02,Footwear,Big Fashion Festival,2355.64,28.04,0,4.6
+2008,2025-11-02,Kids Fashion,End of Reason Sale,8452.72,53.05,1,3.1
+2009,2025-11-02,Accessories,Weekend Sale,4687.03,43.68,1,2.9
+2010,2025-11-02,Beauty,Regular Day,5271.69,62.88,0,3.9
+2011,2025-11-03,Footwear,Big Fashion Festival,3796.77,20.6,1,3.1
+2012,2025-11-03,Kids Fashion,Regular Day,4500.37,25.81,0,3.1
+2013,2025-11-03,Women Ethnic,Regular Day,3490.01,43.94,1,4.0
+2014,2025-11-03,Women Ethnic,Big Fashion Festival,4393.05,56.51,1,3.3
+2015,2025-11-03,Women Ethnic,Big Fashion Festival,3906.08,47.34,0,3.1
+2016,2025-11-03,Kids Fashion,Big Fashion Festival,8318.93,56.91,1,4.7
+2017,2025-11-03,Footwear,Big Fashion Festival,3504.57,25.64,0,4.3
+2018,2025-11-03,Women Ethnic,Regular Day,1881.16,23.87,0,5.0
+2019,2025-11-03,Accessories,Weekend Sale,7727.54,25.8,0,3.4
+2020,2025-11-03,Women Ethnic,End of Reason Sale,4959.37,40.65,0,3.6
+2021,2025-11-03,Accessories,Big Fashion Festival,3165.02,15.36,1,3.6
+2022,2025-11-03,Footwear,End of Reason Sale,5890.05,25.18,0,4.2
+2023,2025-11-04,Accessories,Big Fashion Festival,5997.79,57.77,1,3.8
+2024,2025-11-04,Accessories,Regular Day,6533.48,73.44,0,4.0
+2025,2025-11-04,Beauty,Big Fashion Festival,4343.42,39.96,1,4.1
+2026,2025-11-04,Beauty,Weekend Sale,6376.38,71.19,0,3.5
+2027,2025-11-05,Kids Fashion,End of Reason Sale,7791.15,49.06,1,3.6
+2028,2025-11-05,Beauty,Weekend Sale,3570.28,15.28,0,2.5
+2029,2025-11-05,Beauty,End of Reason Sale,4443.65,45.12,0,4.3
+2030,2025-11-05,Beauty,Regular Day,6909.32,39.42,1,4.0
+2031,2025-11-05,Footwear,Regular Day,4898.28,26.57,0,4.5
+2032,2025-11-05,Men Casual,End of Reason Sale,3457.65,31.31,0,3.7
+2033,2025-11-05,Accessories,Regular Day,2036.08,24.29,0,2.8
+2034,2025-11-05,Footwear,Regular Day,5204.93,35.81,1,3.2
+2035,2025-11-05,Women Ethnic,Regular Day,5484.3,36.72,1,4.1
+2036,2025-11-05,Accessories,Weekend Sale,7192.48,49.09,0,4.1
+2037,2025-11-05,Men Casual,End of Reason Sale,5443.21,39.42,0,4.3
+2038,2025-11-05,Beauty,Big Fashion Festival,5409.53,44.44,0,3.9
+2039,2025-11-05,Kids Fashion,Weekend Sale,8793.15,38.02,0,4.1
+2040,2025-11-06,Footwear,End of Reason Sale,3650.52,37.12,0,3.8
+2041,2025-11-06,Women Ethnic,End of Reason Sale,3681.06,16.94,0,3.0
+2042,2025-11-06,Women Ethnic,Big Fashion Festival,1773.74,25.79,0,3.5
+2043,2025-11-06,Women Ethnic,Big Fashion Festival,1316.35,22.76,0,2.9
+2044,2025-11-07,Accessories,Big Fashion Festival,4139.47,31.73,1,2.5
+2045,2025-11-07,Beauty,Big Fashion Festival,4016.78,24.16,0,4.2
+2046,2025-11-07,Women Ethnic,End of Reason Sale,3902.86,28.41,0,3.5
+2047,2025-11-07,Men Casual,Weekend Sale,4677.61,28.17,1,4.1
+2048,2025-11-07,Men Casual,Big Fashion Festival,4707.74,8.65,1,4.2
+2049,2025-11-07,Beauty,End of Reason Sale,6577.64,48.9,1,4.5
+2050,2025-11-07,Accessories,End of Reason Sale,5229.26,28.92,0,4.6
+2051,2025-11-08,Women Ethnic,Big Fashion Festival,2760.15,17.63,0,4.0
+2052,2025-11-08,Women Ethnic,Big Fashion Festival,2704.75,45.9,1,4.4
+2053,2025-11-08,Kids Fashion,End of Reason Sale,8097.25,43.47,1,5.0
+2054,2025-11-08,Accessories,End of Reason Sale,6278.03,37.42,0,4.9
+2055,2025-11-08,Beauty,Weekend Sale,5613.27,69.16,0,3.6
+2056,2025-11-08,Women Ethnic,Big Fashion Festival,3831.36,44.14,0,3.6
+2057,2025-11-08,Beauty,Big Fashion Festival,4602.83,35.83,1,4.7
+2058,2025-11-08,Beauty,Big Fashion Festival,6174.36,60.29,0,3.8
+2059,2025-11-09,Women Ethnic,End of Reason Sale,2180.37,49.14,0,3.4
+2060,2025-11-09,Accessories,Weekend Sale,2465.35,23.57,0,3.5
+2061,2025-11-09,Beauty,Big Fashion Festival,4003.87,34.27,0,2.8
+2062,2025-11-09,Beauty,End of Reason Sale,2589.12,6.77,0,4.4
+2063,2025-11-09,Men Casual,Big Fashion Festival,3784.39,23.18,0,5.0
+2064,2025-11-09,Accessories,Weekend Sale,4444.88,39.75,1,4.1
+2065,2025-11-09,Accessories,Big Fashion Festival,4289.71,34.24,1,4.6
+2066,2025-11-10,Footwear,Big Fashion Festival,5102.91,31.55,0,4.3
+2067,2025-11-10,Beauty,Weekend Sale,2874.47,48.38,0,3.0
+2068,2025-11-11,Accessories,Big Fashion Festival,5035.52,13.09,1,4.9
+2069,2025-11-11,Footwear,Regular Day,4841.14,36.22,1,4.3
+2070,2025-11-11,Kids Fashion,Big Fashion Festival,6777.64,15.5,0,3.7
+2071,2025-11-11,Beauty,End of Reason Sale,6395.74,35.69,0,4.4
+2072,2025-11-11,Footwear,Weekend Sale,4455.33,64.42,0,3.1
+2073,2025-11-11,Accessories,End of Reason Sale,6408.85,68.22,0,3.1
+2074,2025-11-12,Beauty,Big Fashion Festival,3215.69,38.49,0,3.3
+2075,2025-11-12,Accessories,Big Fashion Festival,5455.13,30.59,1,3.4
+2076,2025-11-12,Accessories,Big Fashion Festival,4417.76,22.33,1,5.0
+2077,2025-11-12,Women Ethnic,Big Fashion Festival,3082.5,13.17,0,3.6
+2078,2025-11-12,Kids Fashion,Big Fashion Festival,2830.78,40.66,0,4.2
+2079,2025-11-12,Kids Fashion,Weekend Sale,8106.6,51.09,0,4.6
+2080,2025-11-12,Kids Fashion,End of Reason Sale,4045.14,46.68,1,4.1
+2081,2025-11-12,Footwear,End of Reason Sale,4584.74,49.16,0,4.2
+2082,2025-11-12,Kids Fashion,Weekend Sale,4140.1,38.43,0,3.7
+2083,2025-11-12,Beauty,Regular Day,5822.59,37.03,1,4.7
+2084,2025-11-13,Footwear,Regular Day,6192.24,45.48,0,4.5
+2085,2025-11-13,Footwear,End of Reason Sale,1984.38,6.0,0,3.3
+2086,2025-11-13,Accessories,Regular Day,9198.85,45.0,0,4.6
+2087,2025-11-13,Women Ethnic,End of Reason Sale,3443.89,42.27,0,3.5
+2088,2025-11-13,Footwear,Regular Day,3163.31,32.05,0,4.2
+2089,2025-11-13,Men Casual,Big Fashion Festival,5042.41,36.05,0,4.2
+2090,2025-11-13,Men Casual,Weekend Sale,6498.18,57.21,0,3.5
+2091,2025-11-13,Men Casual,Big Fashion Festival,4659.57,39.45,0,4.2
+2092,2025-11-14,Beauty,Big Fashion Festival,6033.2,64.59,0,4.2
+2093,2025-11-14,Kids Fashion,Regular Day,6673.05,40.86,0,5.0
+2094,2025-11-14,Men Casual,End of Reason Sale,4894.47,22.76,1,4.1
+2095,2025-11-14,Beauty,Regular Day,7066.08,82.5,1,3.9
+2096,2025-11-14,Accessories,Weekend Sale,7995.49,58.82,1,3.5
+2097,2025-11-14,Beauty,Big Fashion Festival,5025.93,48.93,0,3.1
+2098,2025-11-15,Kids Fashion,Weekend Sale,6168.24,30.41,0,5.0
+2099,2025-11-15,Accessories,End of Reason Sale,4019.76,47.33,1,4.4
+2100,2025-11-15,Footwear,Big Fashion Festival,5693.04,33.8,1,5.0
+2101,2025-11-16,Kids Fashion,Weekend Sale,6247.32,38.31,0,3.7
+2102,2025-11-16,Beauty,End of Reason Sale,4430.04,53.49,0,3.3
+2103,2025-11-16,Kids Fashion,Regular Day,6858.49,72.24,0,2.0
+2104,2025-11-16,Kids Fashion,End of Reason Sale,5185.49,25.88,0,4.8
+2105,2025-11-16,Accessories,Regular Day,2438.85,47.6,0,5.0
+2106,2025-11-16,Women Ethnic,End of Reason Sale,3803.07,51.3,0,4.5
+2107,2025-11-16,Men Casual,Weekend Sale,5128.62,36.27,0,3.9
+2108,2025-11-16,Beauty,Big Fashion Festival,5926.48,64.94,0,3.8
+2109,2025-11-17,Accessories,Regular Day,5368.53,64.7,0,4.3
+2110,2025-11-17,Beauty,End of Reason Sale,5375.41,48.18,1,5.0
+2111,2025-11-17,Footwear,Big Fashion Festival,5572.08,69.15,0,3.2
+2112,2025-11-18,Beauty,End of Reason Sale,3859.24,24.55,1,4.9
+2113,2025-11-18,Women Ethnic,Regular Day,3743.04,32.48,0,4.6
+2114,2025-11-18,Men Casual,Big Fashion Festival,3968.86,13.23,0,3.6
+2115,2025-11-18,Men Casual,Big Fashion Festival,4771.63,22.14,0,3.6
+2116,2025-11-18,Women Ethnic,Big Fashion Festival,3425.86,37.87,0,3.7
+2117,2025-11-18,Beauty,Regular Day,5147.63,39.25,1,5.0
+2118,2025-11-18,Kids Fashion,Big Fashion Festival,2172.48,34.57,0,4.0
+2119,2025-11-18,Footwear,Weekend Sale,5601.65,10.97,0,3.4
+2120,2025-11-18,Footwear,Big Fashion Festival,4490.79,11.7,0,4.5
+2121,2025-11-18,Women Ethnic,End of Reason Sale,999.92,33.67,0,2.7
+2122,2025-11-19,Footwear,End of Reason Sale,6013.01,55.59,1,2.9
+2123,2025-11-19,Accessories,Weekend Sale,7287.53,65.74,0,4.7
+2124,2025-11-19,Women Ethnic,Big Fashion Festival,4180.77,13.6,0,3.1
+2125,2025-11-19,Women Ethnic,Regular Day,3378.92,42.78,0,3.8
+2126,2025-11-19,Beauty,Regular Day,6655.47,24.03,0,3.2
+2127,2025-11-19,Women Ethnic,Big Fashion Festival,1353.43,38.43,0,4.4
+2128,2025-11-19,Men Casual,Regular Day,4722.4,31.01,1,4.3
+2129,2025-11-19,Women Ethnic,Weekend Sale,3514.43,17.0,0,3.0
+2130,2025-11-20,Kids Fashion,Weekend Sale,6695.64,16.17,0,4.0
+2131,2025-11-20,Men Casual,End of Reason Sale,1270.57,39.97,0,4.1
+2132,2025-11-20,Kids Fashion,Weekend Sale,5505.26,49.5,1,4.6
+2133,2025-11-20,Kids Fashion,Weekend Sale,4583.7,59.73,0,3.5
+2134,2025-11-20,Accessories,End of Reason Sale,6766.7,51.01,1,4.0
+2135,2025-11-20,Accessories,Big Fashion Festival,4837.01,4.22,0,4.1
+2136,2025-11-20,Beauty,End of Reason Sale,5156.67,28.07,1,4.4
+2137,2025-11-20,Kids Fashion,End of Reason Sale,6056.52,38.06,1,4.2
+2138,2025-11-20,Beauty,Weekend Sale,3950.94,34.99,0,4.1
+2139,2025-11-20,Beauty,Regular Day,4333.74,22.02,0,3.9
+2140,2025-11-20,Beauty,Big Fashion Festival,5081.14,21.05,0,3.0
+2141,2025-11-21,Women Ethnic,Regular Day,3124.36,20.65,0,4.0
+2142,2025-11-21,Men Casual,Big Fashion Festival,2617.7,54.79,0,4.0
+2143,2025-11-21,Beauty,Big Fashion Festival,6583.58,29.78,1,3.8
+2144,2025-11-21,Kids Fashion,Weekend Sale,6218.23,8.55,0,3.8
+2145,2025-11-21,Men Casual,Weekend Sale,3321.38,29.98,1,5.0
+2146,2025-11-21,Beauty,End of Reason Sale,4824.99,39.45,0,4.4
+2147,2025-11-21,Women Ethnic,End of Reason Sale,655.03,27.04,0,3.8
+2148,2025-11-21,Accessories,Big Fashion Festival,6218.53,18.45,1,3.8
+2149,2025-11-22,Footwear,Big Fashion Festival,4455.85,21.31,1,4.1
+2150,2025-11-22,Accessories,Big Fashion Festival,8167.89,17.43,0,4.2
+2151,2025-11-22,Women Ethnic,Weekend Sale,1731.17,39.81,0,2.9
+2152,2025-11-22,Women Ethnic,End of Reason Sale,4152.91,19.05,0,4.8
+2153,2025-11-22,Kids Fashion,Big Fashion Festival,3986.33,68.43,1,4.3
+2154,2025-11-22,Accessories,Regular Day,6870.13,54.35,0,5.0
+2155,2025-11-22,Women Ethnic,End of Reason Sale,4518.28,33.65,0,4.3
+2156,2025-11-23,Women Ethnic,End of Reason Sale,4037.46,19.73,0,2.5
+2157,2025-11-23,Accessories,Weekend Sale,4276.58,47.64,0,4.3
+2158,2025-11-23,Beauty,Regular Day,6676.36,32.93,0,3.3
+2159,2025-11-23,Kids Fashion,Weekend Sale,5859.31,44.39,0,4.5
+2160,2025-11-23,Men Casual,End of Reason Sale,2980.81,49.42,0,4.0
+2161,2025-11-23,Men Casual,Big Fashion Festival,4347.13,63.74,0,4.3
+2162,2025-11-23,Footwear,Weekend Sale,3939.78,32.75,1,3.1
+2163,2025-11-23,Women Ethnic,Regular Day,2464.13,12.56,1,3.8
+2164,2025-11-23,Kids Fashion,Regular Day,6757.32,22.12,0,4.0
+2165,2025-11-24,Men Casual,Weekend Sale,5654.24,31.44,0,3.0
+2166,2025-11-24,Women Ethnic,Regular Day,3573.29,31.83,0,4.5
+2167,2025-11-24,Women Ethnic,Big Fashion Festival,1625.69,34.57,0,3.2
+2168,2025-11-25,Accessories,Regular Day,7429.03,32.64,0,4.2
+2169,2025-11-25,Footwear,Regular Day,4899.63,0.0,0,4.9
+2170,2025-11-25,Kids Fashion,Regular Day,6263.15,33.41,1,4.6
+2171,2025-11-25,Footwear,Regular Day,7521.4,33.62,1,4.0
+2172,2025-11-25,Men Casual,Weekend Sale,5021.72,31.28,0,4.0
+2173,2025-11-25,Men Casual,End of Reason Sale,3785.81,26.25,0,3.7
+2174,2025-11-25,Kids Fashion,Weekend Sale,7534.28,35.36,0,3.7
+2175,2025-11-25,Beauty,Big Fashion Festival,3703.84,32.75,0,3.4
+2176,2025-11-26,Kids Fashion,Big Fashion Festival,4300.12,38.45,0,4.1
+2177,2025-11-26,Men Casual,Big Fashion Festival,2253.44,14.92,0,4.4
+2178,2025-11-26,Kids Fashion,End of Reason Sale,9003.16,62.76,0,3.6
+2179,2025-11-26,Men Casual,End of Reason Sale,4079.69,32.61,0,3.0
+2180,2025-11-26,Women Ethnic,Regular Day,3477.29,33.48,1,3.4
+2181,2025-11-27,Men Casual,End of Reason Sale,1490.05,14.19,1,4.4
+2182,2025-11-27,Women Ethnic,End of Reason Sale,1761.53,24.93,0,4.7
+2183,2025-11-27,Beauty,End of Reason Sale,5375.04,39.29,1,4.5
+2184,2025-11-27,Women Ethnic,End of Reason Sale,2938.29,50.6,0,5.0
+2185,2025-11-27,Men Casual,Weekend Sale,4475.04,60.72,0,3.1
+2186,2025-11-27,Beauty,End of Reason Sale,4156.64,51.84,0,4.4
+2187,2025-11-27,Beauty,Regular Day,6604.66,65.4,1,3.5
+2188,2025-11-27,Accessories,End of Reason Sale,5306.91,13.07,0,4.8
+2189,2025-11-27,Women Ethnic,End of Reason Sale,3968.54,42.14,0,3.5
+2190,2025-11-27,Footwear,Regular Day,3803.92,14.12,0,3.9
+2191,2025-11-27,Accessories,Regular Day,8037.86,57.23,1,3.2
+2192,2025-11-27,Beauty,Regular Day,4905.56,34.12,0,3.3
+2193,2025-11-27,Women Ethnic,End of Reason Sale,3131.22,37.02,1,5.0
+2194,2025-11-28,Beauty,Weekend Sale,4710.51,27.21,0,4.4
+2195,2025-11-28,Kids Fashion,End of Reason Sale,7069.45,61.57,0,3.3
+2196,2025-11-29,Accessories,Big Fashion Festival,7052.95,40.24,1,3.8
+2197,2025-11-29,Men Casual,End of Reason Sale,4368.37,35.73,0,3.6
+2198,2025-11-29,Kids Fashion,Big Fashion Festival,6482.34,31.17,1,4.5
+2199,2025-11-29,Beauty,Regular Day,4682.31,36.86,1,3.6
+2200,2025-11-29,Beauty,End of Reason Sale,6880.16,38.95,0,4.9
+2201,2025-11-29,Kids Fashion,Regular Day,6838.9,32.81,0,3.6
+2202,2025-11-29,Men Casual,End of Reason Sale,5004.72,31.47,0,4.1
+2203,2025-11-29,Footwear,Regular Day,3539.33,48.4,0,5.0
+2204,2025-11-30,Women Ethnic,Weekend Sale,3829.33,68.62,1,4.4
+2205,2025-11-30,Footwear,Weekend Sale,5552.99,43.91,0,4.1
+2206,2025-11-30,Accessories,Big Fashion Festival,8661.78,5.81,0,4.5
+2207,2025-11-30,Men Casual,Weekend Sale,3364.75,34.66,0,4.2
+2208,2025-11-30,Men Casual,Regular Day,3650.58,26.1,0,3.8
+2209,2025-11-30,Kids Fashion,Regular Day,7209.92,7.7,0,2.8
+2210,2025-11-30,Women Ethnic,Weekend Sale,2904.58,44.67,0,3.7
+2211,2025-12-01,Beauty,Big Fashion Festival,6724.72,40.17,0,3.9
+2212,2025-12-01,Kids Fashion,End of Reason Sale,4215.36,43.51,1,4.1
+2213,2025-12-01,Men Casual,Regular Day,2741.73,30.4,0,4.4
+2214,2025-12-01,Kids Fashion,Big Fashion Festival,4255.25,43.0,1,3.6
+2215,2025-12-01,Men Casual,Big Fashion Festival,2938.44,30.61,0,2.9
+2216,2025-12-02,Accessories,Weekend Sale,5212.14,49.02,1,4.1
+2217,2025-12-02,Kids Fashion,Regular Day,9198.85,45.94,1,3.7
+2218,2025-12-02,Footwear,Regular Day,5797.98,27.4,0,4.8
+2219,2025-12-02,Kids Fashion,Regular Day,9198.85,30.86,0,3.8
+2220,2025-12-02,Footwear,Regular Day,1360.86,29.3,0,3.7
+2221,2025-12-03,Women Ethnic,Weekend Sale,3674.16,52.96,1,3.7
+2222,2025-12-03,Kids Fashion,End of Reason Sale,3510.21,13.74,0,3.6
+2223,2025-12-03,Beauty,Big Fashion Festival,5232.27,29.83,1,4.3
+2224,2025-12-03,Footwear,Big Fashion Festival,8086.63,53.22,0,3.3
+2225,2025-12-03,Women Ethnic,End of Reason Sale,4341.48,24.74,1,4.0
+2226,2025-12-03,Beauty,Big Fashion Festival,3330.32,54.68,0,4.3
+2227,2025-12-03,Men Casual,End of Reason Sale,2516.73,32.09,0,4.8
+2228,2025-12-04,Beauty,Regular Day,5403.59,48.26,0,4.2
+2229,2025-12-04,Accessories,End of Reason Sale,4625.6,20.36,0,4.0
+2230,2025-12-04,Accessories,Weekend Sale,8770.93,69.08,1,4.9
+2231,2025-12-04,Women Ethnic,Weekend Sale,3972.36,43.38,0,4.5
+2232,2025-12-04,Footwear,Big Fashion Festival,4558.36,43.32,0,3.8
+2233,2025-12-04,Accessories,Regular Day,3541.8,14.58,1,4.8
+2234,2025-12-04,Kids Fashion,Big Fashion Festival,9198.85,49.92,1,3.5
+2235,2025-12-04,Footwear,Regular Day,5281.49,70.35,1,3.1
+2236,2025-12-05,Accessories,Weekend Sale,3247.58,24.8,0,4.1
+2237,2025-12-05,Women Ethnic,End of Reason Sale,5552.62,65.95,0,3.9
+2238,2025-12-05,Beauty,Regular Day,8800.32,34.01,0,4.1
+2239,2025-12-05,Women Ethnic,Big Fashion Festival,3858.37,0.0,0,4.2
+2240,2025-12-05,Women Ethnic,End of Reason Sale,3028.28,56.35,0,3.9
+2241,2025-12-05,Women Ethnic,Big Fashion Festival,4482.6,21.54,0,3.1
+2242,2025-12-05,Men Casual,Regular Day,6082.66,49.78,0,4.5
+2243,2025-12-06,Kids Fashion,Regular Day,4824.88,53.9,0,3.9
+2244,2025-12-06,Footwear,End of Reason Sale,4077.9,30.43,0,5.0
+2245,2025-12-06,Men Casual,Big Fashion Festival,4759.78,53.33,1,3.5
+2246,2025-12-06,Accessories,End of Reason Sale,4308.72,60.16,1,5.0
+2247,2025-12-06,Beauty,Weekend Sale,3700.62,15.15,1,3.3
+2248,2025-12-06,Women Ethnic,End of Reason Sale,3057.52,43.1,0,3.9
+2249,2025-12-06,Accessories,End of Reason Sale,2124.11,37.94,1,5.0
+2250,2025-12-06,Women Ethnic,End of Reason Sale,3005.27,24.91,0,4.2
+2251,2025-12-06,Footwear,End of Reason Sale,2402.45,32.99,1,4.8
+2252,2025-12-07,Women Ethnic,Weekend Sale,4782.44,30.72,1,4.1
+2253,2025-12-07,Footwear,Regular Day,3634.75,72.04,0,3.6
+2254,2025-12-07,Women Ethnic,Big Fashion Festival,1236.47,44.32,0,3.5
+2255,2025-12-07,Men Casual,Big Fashion Festival,5204.06,72.04,0,3.7
+2256,2025-12-07,Women Ethnic,Big Fashion Festival,3324.73,29.0,1,4.2
+2257,2025-12-07,Kids Fashion,Weekend Sale,8029.44,41.01,0,4.1
+2258,2025-12-07,Women Ethnic,Weekend Sale,1407.87,10.63,0,2.9
+2259,2025-12-07,Beauty,Weekend Sale,4667.35,67.38,1,5.0
+2260,2025-12-07,Accessories,Weekend Sale,4448.79,45.89,0,3.5
+2261,2025-12-07,Men Casual,Big Fashion Festival,3602.59,67.41,0,4.6
+2262,2025-12-08,Accessories,End of Reason Sale,5704.89,36.98,0,3.5
+2263,2025-12-08,Accessories,Weekend Sale,5271.66,19.26,0,4.0
+2264,2025-12-08,Women Ethnic,End of Reason Sale,2884.45,43.52,1,4.3
+2265,2025-12-08,Women Ethnic,Regular Day,3567.37,25.4,0,4.0
+2266,2025-12-09,Women Ethnic,Regular Day,3548.83,31.96,0,3.3
+2267,2025-12-09,Footwear,Big Fashion Festival,6603.17,45.94,0,3.2
+2268,2025-12-09,Footwear,Regular Day,5530.83,21.33,0,2.3
+2269,2025-12-10,Footwear,End of Reason Sale,3065.59,32.55,0,3.6
+2270,2025-12-10,Kids Fashion,Big Fashion Festival,2219.34,54.04,1,3.0
+2271,2025-12-10,Footwear,End of Reason Sale,5067.67,37.02,0,4.8
+2272,2025-12-10,Women Ethnic,Big Fashion Festival,5631.37,25.23,0,5.0
+2273,2025-12-10,Footwear,Regular Day,4061.49,26.92,0,4.1
+2274,2025-12-10,Men Casual,Weekend Sale,6520.85,40.74,1,4.4
+2275,2025-12-11,Accessories,End of Reason Sale,4692.31,23.9,0,3.6
+2276,2025-12-11,Accessories,Weekend Sale,7244.87,46.31,1,3.4
+2277,2025-12-11,Beauty,Big Fashion Festival,6388.7,28.42,1,4.3
+2278,2025-12-11,Men Casual,Big Fashion Festival,3272.04,20.82,1,3.9
+2279,2025-12-11,Kids Fashion,Big Fashion Festival,5352.36,57.01,0,3.9
+2280,2025-12-12,Accessories,Regular Day,6533.38,66.88,1,4.6
+2281,2025-12-12,Women Ethnic,Weekend Sale,3425.47,16.65,1,4.1
+2282,2025-12-12,Men Casual,Regular Day,6169.58,47.7,1,4.1
+2283,2025-12-12,Women Ethnic,End of Reason Sale,2576.7,42.5,0,3.2
+2284,2025-12-12,Women Ethnic,End of Reason Sale,1598.12,33.1,0,4.1
+2285,2025-12-12,Beauty,Big Fashion Festival,4515.23,54.08,1,3.0
+2286,2025-12-12,Kids Fashion,End of Reason Sale,6448.34,23.7,0,4.1
+2287,2025-12-12,Footwear,Big Fashion Festival,1377.08,27.91,0,2.9
+2288,2025-12-12,Accessories,Weekend Sale,7153.63,20.04,0,2.8
+2289,2025-12-13,Footwear,Big Fashion Festival,4766.55,6.48,0,3.8
+2290,2025-12-13,Men Casual,Big Fashion Festival,3945.4,34.23,0,3.0
+2291,2025-12-13,Women Ethnic,Big Fashion Festival,4172.9,11.79,0,4.4
+2292,2025-12-13,Women Ethnic,Big Fashion Festival,3057.07,34.72,0,2.9
+2293,2025-12-14,Beauty,End of Reason Sale,5205.88,54.31,0,4.4
+2294,2025-12-14,Footwear,Big Fashion Festival,1358.46,11.57,0,4.2
+2295,2025-12-14,Kids Fashion,Big Fashion Festival,2304.99,28.92,0,2.6
+2296,2025-12-14,Women Ethnic,Regular Day,1854.23,24.9,0,4.2
+2297,2025-12-14,Accessories,Regular Day,7512.97,40.82,0,4.5
+2298,2025-12-15,Accessories,Weekend Sale,9198.85,59.74,0,4.8
+2299,2025-12-15,Kids Fashion,Regular Day,1800.9,25.5,0,4.6
+2300,2025-12-15,Men Casual,Big Fashion Festival,919.02,57.82,1,4.7
+2301,2025-12-15,Kids Fashion,Big Fashion Festival,9198.85,28.31,0,3.2
+2302,2025-12-15,Beauty,Big Fashion Festival,5273.62,54.85,0,3.6
+2303,2025-12-15,Women Ethnic,Regular Day,2722.35,38.16,0,4.6
+2304,2025-12-16,Beauty,Big Fashion Festival,4214.49,40.18,0,3.2
+2305,2025-12-16,Beauty,Regular Day,5883.3,53.84,1,2.8
+2306,2025-12-16,Beauty,End of Reason Sale,4992.47,59.38,0,4.2
+2307,2025-12-16,Kids Fashion,End of Reason Sale,6482.25,38.61,0,4.7
+2308,2025-12-17,Beauty,Regular Day,6551.89,35.83,0,3.9
+2309,2025-12-17,Accessories,Big Fashion Festival,5263.46,36.73,0,4.2
+2310,2025-12-17,Women Ethnic,End of Reason Sale,2883.04,54.78,1,2.1
+2311,2025-12-17,Kids Fashion,Weekend Sale,6927.81,82.5,0,3.9
+2312,2025-12-17,Men Casual,Weekend Sale,4300.46,39.63,0,4.0
+2313,2025-12-17,Women Ethnic,Regular Day,3219.81,22.74,0,4.3
+2314,2025-12-17,Footwear,Regular Day,3873.59,44.93,0,5.0
+2315,2025-12-17,Accessories,End of Reason Sale,3479.06,61.07,0,4.1
+2316,2025-12-17,Women Ethnic,Weekend Sale,1094.68,19.63,0,2.9
+2317,2025-12-17,Men Casual,End of Reason Sale,1247.46,17.98,0,3.4
+2318,2025-12-17,Women Ethnic,Regular Day,4969.21,44.27,1,3.9
+2319,2025-12-18,Men Casual,Regular Day,4151.01,54.45,0,3.8
+2320,2025-12-18,Kids Fashion,End of Reason Sale,6393.36,37.51,0,3.6
+2321,2025-12-18,Accessories,Regular Day,5478.14,48.88,0,3.9
+2322,2025-12-18,Kids Fashion,End of Reason Sale,1128.9,3.09,0,2.9
+2323,2025-12-18,Men Casual,Regular Day,921.58,19.98,0,4.2
+2324,2025-12-18,Footwear,Big Fashion Festival,4554.6,25.48,0,4.3
+2325,2025-12-18,Kids Fashion,End of Reason Sale,9198.85,78.61,0,4.2
+2326,2025-12-18,Women Ethnic,Regular Day,4357.83,51.33,1,3.1
+2327,2025-12-18,Beauty,End of Reason Sale,2346.48,27.69,1,4.8
+2328,2025-12-19,Women Ethnic,Weekend Sale,1670.04,0.0,0,4.9
+2329,2025-12-19,Kids Fashion,End of Reason Sale,5415.68,59.74,0,4.1
+2330,2025-12-19,Women Ethnic,Big Fashion Festival,3602.88,23.91,0,4.6
+2331,2025-12-19,Accessories,Regular Day,8285.25,43.44,1,3.5
+2332,2025-12-19,Accessories,Regular Day,6059.56,59.95,0,3.8
+2333,2025-12-19,Footwear,End of Reason Sale,3967.95,20.0,0,2.9
+2334,2025-12-19,Accessories,Weekend Sale,4705.44,41.94,0,3.7
+2335,2025-12-19,Footwear,Big Fashion Festival,3011.7,57.14,0,3.9
+2336,2025-12-19,Men Casual,End of Reason Sale,5358.09,38.7,0,3.5
+2337,2025-12-20,Footwear,Regular Day,1875.13,25.34,1,3.8
+2338,2025-12-20,Women Ethnic,Big Fashion Festival,2670.93,36.66,0,5.0
+2339,2025-12-20,Footwear,End of Reason Sale,6051.4,32.5,1,2.4
+2340,2025-12-20,Kids Fashion,Weekend Sale,9029.13,71.46,0,4.3
+2341,2025-12-21,Men Casual,Regular Day,4211.89,32.65,0,4.7
+2342,2025-12-21,Accessories,End of Reason Sale,7025.14,43.24,0,4.0
+2343,2025-12-21,Footwear,Weekend Sale,3969.61,28.99,0,3.9
+2344,2025-12-21,Accessories,Regular Day,5334.7,39.89,1,4.5
+2345,2025-12-21,Women Ethnic,End of Reason Sale,1566.76,20.31,1,4.3
+2346,2025-12-21,Accessories,Regular Day,4005.63,37.13,0,3.9
+2347,2025-12-21,Men Casual,Regular Day,3544.27,25.04,0,3.8
+2348,2025-12-21,Men Casual,End of Reason Sale,4645.56,23.05,1,4.1
+2349,2025-12-22,Kids Fashion,Weekend Sale,7472.23,42.91,1,4.3
+2350,2025-12-22,Women Ethnic,End of Reason Sale,4052.2,46.61,0,3.8
+2351,2025-12-22,Women Ethnic,Regular Day,1207.47,39.02,0,2.9
+2352,2025-12-22,Kids Fashion,End of Reason Sale,6082.26,40.81,1,4.5
+2353,2025-12-22,Women Ethnic,End of Reason Sale,2946.11,51.06,1,4.6
+2354,2025-12-22,Men Casual,Big Fashion Festival,4126.48,33.04,0,3.2
+2355,2025-12-22,Kids Fashion,Weekend Sale,4292.97,24.25,1,4.6
+2356,2025-12-22,Kids Fashion,Weekend Sale,4991.29,46.03,1,3.6
+2357,2025-12-23,Women Ethnic,End of Reason Sale,2881.32,27.02,1,3.4
+2358,2025-12-23,Accessories,Big Fashion Festival,9092.86,21.34,0,5.0
+2359,2025-12-23,Women Ethnic,Big Fashion Festival,1824.3,5.69,0,2.8
+2360,2025-12-23,Beauty,Big Fashion Festival,6232.57,23.41,0,3.4
+2361,2025-12-23,Accessories,Weekend Sale,3630.87,23.93,0,3.1
+2362,2025-12-24,Footwear,Big Fashion Festival,3743.83,57.57,0,4.1
+2363,2025-12-24,Men Casual,End of Reason Sale,4865.57,39.31,1,3.8
+2364,2025-12-24,Kids Fashion,Regular Day,4748.0,70.09,1,5.0
+2365,2025-12-26,Men Casual,Regular Day,1751.97,44.84,0,2.6
+2366,2025-12-26,Men Casual,Regular Day,3757.8,21.12,0,3.0
+2367,2025-12-26,Accessories,End of Reason Sale,6417.09,40.18,1,3.9
+2368,2025-12-26,Beauty,Big Fashion Festival,9077.4,41.73,0,3.4
+2369,2025-12-26,Men Casual,Regular Day,2765.69,25.82,0,5.0
+2370,2025-12-27,Women Ethnic,Big Fashion Festival,3150.27,13.87,0,5.0
+2371,2025-12-27,Kids Fashion,End of Reason Sale,8375.16,58.91,1,3.5
+2372,2025-12-27,Women Ethnic,Weekend Sale,3929.87,31.15,0,2.0
+2373,2025-12-27,Accessories,Weekend Sale,5023.08,27.07,0,3.3
+2374,2025-12-27,Beauty,Regular Day,2809.4,26.95,1,4.4
+2375,2025-12-27,Footwear,End of Reason Sale,3252.17,4.11,0,3.2
+2376,2025-12-27,Women Ethnic,End of Reason Sale,3283.39,35.69,1,3.6
+2377,2025-12-27,Footwear,Regular Day,7662.9,48.48,0,3.3
+2378,2025-12-28,Beauty,End of Reason Sale,8111.01,32.88,1,2.8
+2379,2025-12-28,Beauty,Weekend Sale,5603.49,40.88,0,4.2
+2380,2025-12-28,Men Casual,Big Fashion Festival,2972.0,0.0,1,5.0
+2381,2025-12-28,Women Ethnic,Big Fashion Festival,2848.59,52.23,0,4.0
+2382,2025-12-28,Footwear,Weekend Sale,6009.6,53.71,1,4.7
+2383,2025-12-28,Beauty,Big Fashion Festival,6434.14,53.48,1,4.2
+2384,2025-12-28,Accessories,Weekend Sale,5324.95,26.19,1,4.9
+2385,2025-12-28,Footwear,Regular Day,5726.02,27.89,1,4.5
+2386,2025-12-29,Men Casual,Weekend Sale,3021.24,56.26,0,4.4
+2387,2025-12-29,Men Casual,Big Fashion Festival,5266.91,39.95,0,3.6
+2388,2025-12-29,Kids Fashion,Weekend Sale,8395.79,61.48,1,4.0
+2389,2025-12-29,Women Ethnic,End of Reason Sale,1444.64,20.71,0,3.0
+2390,2025-12-29,Men Casual,End of Reason Sale,3796.8,56.27,1,3.5
+2391,2025-12-29,Women Ethnic,Weekend Sale,3823.36,25.26,0,4.9
+2392,2025-12-29,Women Ethnic,Big Fashion Festival,3661.8,29.04,0,3.9
+2393,2025-12-29,Women Ethnic,End of Reason Sale,918.27,13.87,0,4.7
+2394,2025-12-30,Accessories,Big Fashion Festival,5790.12,5.28,0,3.4
+2395,2025-12-30,Women Ethnic,Big Fashion Festival,3780.31,33.97,0,3.6
+2396,2025-12-30,Kids Fashion,Big Fashion Festival,4663.85,40.82,0,4.0
+2397,2025-12-31,Footwear,End of Reason Sale,5555.57,34.71,0,4.9
+2398,2025-12-31,Kids Fashion,End of Reason Sale,8139.67,70.84,0,3.0
+2399,2025-12-31,Beauty,Big Fashion Festival,7622.07,46.08,0,4.4
+2400,2025-12-31,Beauty,Weekend Sale,3668.02,20.87,0,4.0
